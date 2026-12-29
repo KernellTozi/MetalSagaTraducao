@@ -1,0 +1,182 @@
+# Histórico técnico
+
+Registros de cada etapa da tradução, do reconhecimento dos arquivos até a v070. Servem para quem quer estudar o processo. **Para jogar, você não precisa de nada daqui:** veja [como instalar](../INSTALACAO.md).
+
+Quando um destes documentos fala em "versão atual", refere-se à versão da época. Os atalhos `.cmd` que eles citam na raiz ficam hoje em [`atalhos/`](../../atalhos).
+
+## Interface, por versão
+
+- [Interface v001 — Satcom, mensagens e menus](interface-v001.md)
+- [Interface v002 — lote ampliado](interface-v002.md)
+- [Interface v003 — sistema, diário e estatísticas](interface-v003.md)
+- [Interface v004 — ajuda do Satcom e armamento](interface-v004.md)
+- [Interface v005 — índice da ajuda](interface-v005.md)
+- [Interface v006 — primeiro lote gráfico](interface-v006.md)
+- [Interface v007 — fonte própria dos botões do Satcom](interface-v007.md)
+- [Interface v008 — linha de base do Satcom](interface-v008.md)
+- [Interface v009 — tela inicial](interface-v009.md)
+- [Interface v010 — nomeação e legendas dos botões](interface-v010.md)
+- [Interface v011 — desenho do R e crédito de tradução](interface-v011.md)
+- [Interface v013 — título nativo e assinatura](interface-v013.md)
+- [Interface v014 — arte completa aprovada aplicada](interface-v014.md)
+- [Interface v015 — inventário, personagem, lojas e serviços](interface-v015.md)
+- [Interface v016 — mensagens do Satcom e fichas de procurados](interface-v016.md)
+- [Interface v017 — descrições de equipamentos e organização](interface-v017.md)
+- [Interface v018 — lote amplo de descrições](interface-v018.md)
+- [Interface v019 — recuperação ampla das descrições adiadas](interface-v019.md)
+- [Interface v020 — três blocos consolidados](interface-v020.md)
+- [Interface v021 — cinco frentes e mensagens do sistema](interface-v021.md)
+- [Interface v022 — equipamentos e proteções](interface-v022.md)
+- [Interface v023 — consumíveis e acessórios](interface-v023.md)
+- [Interface v024 — continuação regular](interface-v024.md)
+- [Interface v025 — dezessete nomes revisados](interface-v025.md)
+- [Interface v026 — expansão consolidada de batalha e interações](interface-v026.md)
+- [Interface v028 — conclusão das descrições conhecidas](interface-v028.md)
+- [Interface v029 — painel de senha e navegação na entrada de nomes](interface-v029.md)
+- [Interface v030 e MAP v031 — serviços e conclusão da entrada de nomes](interface-v030.md)
+- [Interface v031 / MAP v032 — sucata para construção de tanques](interface-v031.md)
+- [Interface v032 — títulos do personagem e recompensas de minijogo](interface-v032.md)
+- [Interface v038 — legendas de pintura](interface-v038.md)
+- [Interface v039 — créditos finais](interface-v039.md)
+- [Interface v040 — Carregando](interface-v040.md)
+- [Interface v041 — seis botões de pintura](interface-v041.md)
+- [Interface v042 — revisão humana dos itens e primeira escolha](interface-v042.md)
+- [Interface v043 — nomes aprovados, acentos compatíveis e percepção](interface-v043.md)
+- [Interface v045 — quatorze nomes pendentes resolvidos](interface-v045.md)
+- [Interface v046 — saída da nomeação e destinos genéricos](interface-v046.md)
+- [Interface v047 — instruções e sobras da pintura](interface-v047.md)
+- [Interface v052 — exceção autorizada e avanço dos nomes dinâmicos](interface-v052.md)
+- [Interface v053 — seis nomes aprovados e ações correspondentes](interface-v053.md)
+- [Interface v054 — nove revisões restantes de nomes](interface-v054.md)
+- [Interface v055 — comandos reais da batalha](interface-v055.md)
+- [Interface v056 — lacunas observadas no Satcom e nas saídas](interface-v056.md)
+- [Interface v058 — lote completo de armas aprovado](interface-v058.md)
+- [Interface v059 — efeitos e atributos de batalha](interface-v059.md)
+- [Interface v060 — nomes padrão de NPCs e alinhamento das escolhas](interface-v060.md)
+- [Interface v061 — lacunas observadas durante a partida](interface-v061.md)
+- [Interface v062 — reboque, habilidades, blindagem e música](interface-v062.md)
+- [Interface v063 — revisão das capturas e Renascimento](interface-v063.md)
+- [Interface v064 — Vendas, Carregar e crédito independente](interface-v064.md)
+- [Interface v065 — legibilidade do crédito](interface-v065.md)
+- [Interface v066 — tanque, LOVE Machine, locais e bebida](interface-v066.md)
+- [Interface v067 — relatos da partida e MC Hamir](interface-v067.md)
+- [Interface v068 — localização dos minigames](interface-v068.md)
+- [Interface v069 — terminologia brasileira dos jogos de cartas](interface-v069.md)
+- [Metal Saga PT-BR — candidata final v070](interface-v070.md)
+
+## Diálogos, por versão
+
+- [Diálogos v033 — controles restantes, texto nativo e auditoria consolidada](dialogos-v033.md)
+- [Diálogos v034 — funções dos falantes](dialogos-v034.md)
+- [Diálogos v035 — rótulos maiores com folga interna](dialogos-v035.md)
+- [Diálogos v036 — rótulos em posições de byte](dialogos-v036.md)
+- [Diálogos v037 — revisão de funções e separadores de escolhas](dialogos-v037.md)
+- [MAP v041 / interface v048 — oito avisos nativos](dialogos-v041.md)
+- [MAP v042 / interface v049 — rótulos completos e revisão de redação](dialogos-v042.md)
+- [Rótulos do Exército Blueberry — MAP v043 / interface v050](dialogos-v043.md)
+- [Revisão contextual — MAP v044 / interface v051](dialogos-v044.md)
+
+## Regiões do jogo, por versão
+
+- [Região inicial — lote consolidado v002](regiao-inicial-v002.md)
+- [Região inicial — lote consolidado v003](regiao-inicial-v003.md)
+- [Região inicial — lote consolidado v004](regiao-inicial-v004.md)
+- [Região inicial — lote consolidado v005](regiao-inicial-v005.md)
+- [Região inicial — lote consolidado v006](regiao-inicial-v006.md)
+- [Região inicial — lote consolidado v007](regiao-inicial-v007.md)
+- [Região inicial — lote consolidado v008](regiao-inicial-v008.md)
+- [Região inicial — lote ampliado v009](regiao-inicial-v009.md)
+- [Região inicial — lote ampliado v010](regiao-inicial-v010.md)
+- [Lote consolidado v011](regiao-inicial-v011.md)
+- [Lote consolidado v012 — resposta ASCII e nova rodada](regiao-inicial-v012.md)
+- [Lote consolidado v013 — ampliação por offsets anteriores](regiao-inicial-v013.md)
+- [Lote ampliado v014](regiao-inicial-v014.md)
+- [Lote ampliado v015](regiao-inicial-v015.md)
+- [Lote ampliado v016](regiao-inicial-v016.md)
+- [Lote ampliado v017](regiao-inicial-v017.md)
+- [Lote ampliado v018](regiao-inicial-v018.md)
+- [Lote ampliado v019](regiao-inicial-v019.md)
+- [Lote ampliado v020](regiao-inicial-v020.md)
+- [Lote consolidado v021](regiao-inicial-v021.md)
+- [Revisão consolidada v022](regiao-inicial-v022.md)
+- [Lote consolidado v023 — perguntas e opções nomeadas](regiao-inicial-v023.md)
+- [Lote v024 — construção e reforma de tanques](regiao-inicial-v024.md)
+- [Lote v025 — preços, hospedagem e ônibus](regiao-inicial-v025.md)
+- [Lote v026 — ofertas, casa, inscrição e balsas](regiao-inicial-v026.md)
+- [Lote v027 — despedidas com referência dinâmica](regiao-inicial-v027.md)
+- [Lote v028 — equipamento, combate e presentes](regiao-inicial-v028.md)
+- [Lote v029 — hospedagem e nomes dinâmicos de veículos](regiao-inicial-v029.md)
+- [MAP v030 — consistência de MAIN/SUB/SE](regiao-inicial-v030.md)
+
+## Códigos de controle do texto
+
+- [Referência I0 — política v010](controle-i0-v010.md)
+- [Referência indireta N0 — política v011](controle-n0-v011.md)
+- [Referência T0 — política v009](controle-t0-v009.md)
+- [Controle B15 — política de reinserção v006](controles-b15-v006.md)
+- [Variável numérica 1 — política v007](controles-numericos-v007.md)
+- [Variável numérica 15 — política v008](controles-numericos-v008.md)
+
+## Extração e descoberta de textos
+
+- [Descoberta das 365 entradas desconhecidas](descoberta-desconhecidos-v001.md)
+- [Continuação da descoberta: animações, modelos e som](descoberta-desconhecidos-v002.md)
+- [Descoberta consolidada do catálogo restante](descoberta-v001.md)
+- [Piloto de diálogo: pergunta sobre ser Hunter](dialogo-inicial.md)
+- [Escolhas nomeadas — investigação v001](escolhas-nomeadas-investigacao-v001.md)
+- [Consolidação da extração MAP.MCT — v002](extracao-v002.md)
+- [Missão 03 — consolidação avançada](extracao-v003.md)
+- [Extrator local de diálogos v003](extrator-dialogos.md)
+- [Reconhecimento técnico — 21/10/2026](reconhecimento.md)
+
+## Reinserção, layout e fontes
+
+- [Experimento de acentuação v001](acentuacao.md)
+- [Espaçamento PT-BR v003 — correção experimental no cache de glifos](espacamento-v003.md)
+- [Fontes PT-BR v002 — revisão experimental](fontes-v002.md)
+- [Layout PT-BR v004 — primeiro experimento de métricas](layout-v004.md)
+- [Layout PT-BR v005 — desenho de caracteres individuais](layout-v005.md)
+- [Análise de N3 — preservar nomes de tanques](n3-preservacao-v001.md)
+- [Primeiro lote contextual da cena inicial](piloto-inicial-v001.md)
+- [Preparação dos mecanismos e triagem gráfica](preparacao-edicao-v001.md)
+- [Missão 04 — reinserção em lotes v004](reinsercao-v004.md)
+- [Reinserção v005 — escolhas nomeadas](reinsercao-v005.md)
+
+## Nomes e falantes
+
+- [Auditoria humana completa de nomes de itens](auditoria-nomes-itens.md)
+- [Buffers dos nomes de itens — investigação v002](buffers-nomes-v002.md)
+- [Nove nomes restantes — geometria dos primeiros painéis](caixas-nomes-v001.md)
+- [Capacidade dos nomes aprovados — investigação v001](capacidade-nomes-v001.md)
+- [Consistência contextual dos nomes — interface v044](consistencia-nomes-v001.md)
+- [Backup v059 e protótipo dos 13 nomes de falantes](falantes-lookup-v001.md)
+- [Nomes de itens: entradas e emissor de caracteres v003](fluxo-nomes-v003.md)
+- [Fontes dos nomes dinâmicos — investigação v005](fontes-nomes-v005.md)
+- [Equipamento e categorias de caça — pesquisa sem aplicação](menus-equipamento-limites-v001.md)
+- [Revisão completa de nomes de armas](revisao-armas-v001.md)
+- [Sugestões dos nomes restantes — revisão pendente](revisao-nomes-restantes-v001.md)
+
+## Gráficos
+
+- [Arte completa das palavras do título — proposta v001](arte-titulo-v001.md)
+- [Atlas de interface — preparação de cinco conjuntos](atlas-interface-v001.md)
+- [Rótulos FBS com recortes GANM vinculados](graficos-interface-v003.md)
+- [Pintura — comparação visual e preparo de composição](pintura-graficos-proposta-v001.md)
+- [Pacote de texturas de interface — transporte sem perda](texturas-interface-v002.md)
+
+## Patches e entregas
+
+- [Alpha v001 preservada](alpha-v001.md)
+- [Patch local da tradução — formato v001](patch-local-v001.md)
+- [Publicação da tradução como patch — v070](publicacao-patch-v070.md)
+- [Retenção de ISOs](retencao-isos.md)
+
+## Planejamento e referências
+
+- [Ambiente isolado e roteiro de teste](ambiente-de-testes.md)
+- [Auditoria local de cobertura](auditoria-cobertura.md)
+- [Metal Saga PS2 — passagem para o projeto de inventário 128](passagem-inventario-128.md)
+- [Plano para concluir a tradução](plano-conclusao.md)
+- [Próximas etapas — menus de personagem e lojas](proximas-etapas-interface.md)
+- [Próximos passos e cobertura — base v025](proximos-passos-v025.md)
+- [Referências públicas e comparação com Metal Saga](referencias-tecnicas.md)

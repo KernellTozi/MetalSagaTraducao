@@ -1,5 +1,15 @@
 # Metal Saga — Projeto de Tradução PT-BR
 
+## Pastas reorganizadas — 29/12/2026
+
+- Por ordem do usuário, os documentos das etapas até a v070 foram para
+  `docs/historico/`, com índice próprio. Na raiz de `docs/` ficam o guia de
+  instalação, o glossário, as pendências, o guia local e os manuais da v071.
+- Os iniciadores `.cmd` da raiz foram para `atalhos/` e continuam executando a
+  partir da raiz do projeto. Capa e capturas públicas ficam em `imagens/`.
+- O usuário autorizou publicar o ZIP v071 em Releases. Versões futuras exigem
+  nova ordem. Relatórios antigos em `reports/` conservam os caminhos da época.
+
 ## Organização pública do repositório — 07/11/2026
 
 - O usuário autorizou tornar `KernellTozi/MetalSagaTraducao` público.
@@ -67,7 +77,7 @@
   VCDIFF, aplicador offline, decoder oficial e licenças/instruções. Não publicar
   ISO, BIOS ou recursos originais. ZIP/binários/delta ficam fora do Git.
 - Ferramenta `tools/build_public_patch.py`, aplicadores em `release/`;
-  documentação `docs/publicacao-patch-v070.md`, evidência
+  documentação `docs/historico/publicacao-patch-v070.md`, evidência
   `reports/patch-interface-v070.json`. Validar SHA da origem, do target,
   arquivo oficial do xdelta, patch, decoder e reconstrução completa.
 - Xdelta 3.2.2 oficial, Apache-2.0, com licenças das dependências. Usar
@@ -83,7 +93,7 @@
 
 - Atual `translations/interface-v070.json`, pai v069 integral, MAP v048
   sobre v047, layout v005. Atalhos apontam para `work/interface-v070/MetalSaga-ptbr-interface-v070.iso`.
-  Manual `docs/interface-v070.md`, manifesto `translations/candidata-final-v001.json`.
+  Manual `docs/historico/interface-v070.md`, manifesto `translations/candidata-final-v001.json`.
 - Pedido atual encerra a pausa de relatos e autoriza corrigir as pendências
   listadas, incluindo Minério ignoto→Minério pequeno. Não manter essa troca
   em espera por causa das instruções históricas anteriores.
@@ -122,7 +132,7 @@
 - Usar Royal Flush, Straight Flush, Full House e Flush. Preservar quadra,
   trinca, sequência, pares, quina e comandos comuns em português. Títulos
   Poker e Blackjack. Não introduzir regras ou ações de Texas Hold'em neste
-  vídeo poker. Referências brasileiras em `docs/interface-v069.md`.
+  vídeo poker. Referências brasileiras em `docs/historico/interface-v069.md`.
 - Política `brazilian-card-terms-fixed-planes-v001`, ferramenta
   `tools/card_terms_review.py`, manifesto `translations/termos-cartas-v001.json`.
   Revisar somente sete planos NDATA e dois literais herdados, com mesmos
@@ -139,7 +149,7 @@
   próprios de músicas/sapos continuam preservados. Minério pequeno permanece
   em espera; esta rodada não libera essa alteração.
 - Atual: `translations/interface-v068.json`, pai v067 exato, MAP v047 e
-  `ptbr-layout-v005` mantidos. Manual `docs/interface-v068.md`, catálogo
+  `ptbr-layout-v005` mantidos. Manual `docs/historico/interface-v068.md`, catálogo
   `reports/minigames-cobertura-v001.json`. São 53 planos de textura, 200
   rótulos, 17 novos painéis, três inscrições de mesa e 27 literais ELF;
   seis painéis anteriores em português preservados. Total UI 4640; MAP
@@ -307,16 +317,16 @@ Não iniciar uma tradução em massa antes de validar tecnicamente o processo.
 
 - Ferramentas próprias em `tools/`, testes em `tests/`, documentação em `docs/`.
 - Metadados reproduzíveis em `reports/`; textos extraídos e binários experimentais em `work/`, fora do Git.
-- Consultar `docs/reconhecimento.md` para estruturas comprovadas, limitações e comandos.
+- Consultar `docs/historico/reconhecimento.md` para estruturas comprovadas, limitações e comandos.
 - Antes de reinserir, verificar hash de origem, tamanho dos slots e tokens de controle.
 - Nunca confundir round-trip binário ou geração de ISO com teste de execução no PCSX2.
 - Não assumir suporte a acentos; preservar bytes desconhecidos até identificar o mapeamento.
 - Em testes futuros do emulador, usar cópias isoladas dos recursos mutáveis e preservar os dados existentes.
-- O mapeamento de acentos em `docs/acentuacao.md` é uma extensão experimental das fontes; não é CP932 padrão. Os dois diálogos de Nina receberam validação visual preliminar pelo usuário, sem aprovação geral de tipografia ou outros contextos. Preservar os bancos ASCII e exigir fonte compatível com os bytes reinseridos.
+- O mapeamento de acentos em `docs/historico/acentuacao.md` é uma extensão experimental das fontes; não é CP932 padrão. Os dois diálogos de Nina receberam validação visual preliminar pelo usuário, sem aprovação geral de tipografia ou outros contextos. Preservar os bancos ASCII e exigir fonte compatível com os bytes reinseridos.
 - Priorizar o extrator local `Extrair-Dialogos.cmd`; não investigar ajustes visuais menores das fontes enquanto a prioridade for infraestrutura de extração. Não usar IA/APIs para análise binária repetitiva.
-- Consultar `docs/extracao-v002.md` para os parsers msg/msgn e as quatro classes de extração. Validação estrutural não libera edição dos perfis v002. Preservar o fingerprint dos 2.049 registros v001, bytes de controles opacos, segunda string de msgn e intervalos de zeros; não promover registros com contexto incompleto somente para aumentar contagens.
-- A v003 acrescenta limites SSD e onze layouts em `docs/extracao-v003.md`. Preservar também os 6.140 registros v002 por fingerprint. Enquadramento atualizado fica no wrapper `validation` e em `contexto-ssd.jsonl`, sem apagar evidência histórica. A cobertura de 13 famílias SSD não comprova 100% do arquivo; a edição segue as políticas v004, com validação visual separada.
-- A reinserção atual está em `docs/reinsercao-v004.md` e `Reinserir-Dialogos.cmd`. Compilar lotes contra o original imutável, sem aplicações parciais, com controles e metadados vinculados. Não confundir 6.882 elegíveis binários com execução validada no jogo.
+- Consultar `docs/historico/extracao-v002.md` para os parsers msg/msgn e as quatro classes de extração. Validação estrutural não libera edição dos perfis v002. Preservar o fingerprint dos 2.049 registros v001, bytes de controles opacos, segunda string de msgn e intervalos de zeros; não promover registros com contexto incompleto somente para aumentar contagens.
+- A v003 acrescenta limites SSD e onze layouts em `docs/historico/extracao-v003.md`. Preservar também os 6.140 registros v002 por fingerprint. Enquadramento atualizado fica no wrapper `validation` e em `contexto-ssd.jsonl`, sem apagar evidência histórica. A cobertura de 13 famílias SSD não comprova 100% do arquivo; a edição segue as políticas v004, com validação visual separada.
+- A reinserção atual está em `docs/historico/reinsercao-v004.md` e `Reinserir-Dialogos.cmd`. Compilar lotes contra o original imutável, sem aplicações parciais, com controles e metadados vinculados. Não confundir 6.882 elegíveis binários com execução validada no jogo.
 - `slots` usa somente o espaço comprovado; `repack` é limitado a msgn/smsg/2smg dentro do mesmo registro. Não aumentar registros, blocos SSD ou extents ISO sem nova evidência. Opções têm limite de 254 bytes por conta do duplo NUL no buffer temporário; MC/SP/ST mantêm limite conservador de 31 bytes.
 - A ISO de desenvolvimento só é alterada com acesso exclusivo e journal. Se `work/desenvolvimento/transacao.json` existir, recuperar antes de usar no PCSX2. Manter receitas Unicode arquivadas e não editar estado/journal manualmente.
 
@@ -329,10 +339,10 @@ Não iniciar uma tradução em massa antes de validar tecnicamente o processo.
 - Tratar variantes estruturais, fontes não validadas e controles desconhecidos separadamente antes de expandir o mecanismo.
 - Manter lotes reversíveis e manifestos por versão; gerar versões consolidadas para testes periódicos, sem acumular ISOs redundantes.
 - Uma validação visual pendente não impede investigações e melhorias técnicas independentes e seguras.
-- O trabalho de desenho das fontes está em `docs/fontes-v002.md`; o perfil v002 é experimental e separado do perfil v001 usado pela reinserção. Não declarar o espaçamento resolvido por uma mudança de bitmap.
-- O perfil experimental de espaçamento v003 está em `docs/espacamento-v003.md`: mantém bitmaps v002 e altera somente a marca de largura dos 18 códigos PT-BR no cache. Testes de instruções não equivalem a validação visual; não promover automaticamente esse patch do ELF à ISO de desenvolvimento ou às receitas v004.
-- O usuário autorizou avançar assumindo provisoriamente os caracteres corretos. O piloto contextual de 26 registros está em `docs/piloto-inicial-v001.md` e `translations/piloto-inicial-v001.json`, com glossário em `docs/glossario.md`. A premissa não equivale a validação visual. Construir pelo perfil explícito de `tools/build_translation_pilot.py`; o comando legado v004 continua usando fontes v001. Textos originais e revisões bilíngues ficam somente em `work/`.
-- Prioridade atual: avançar em lotes maiores por cenas/regiões, com tradução contextual, validação local e uma ISO consolidada por lote. O Codex decide a ordem técnica sem perguntar qual recurso traduzir primeiro. O lote atual está em `translations/regiao-inicial-v022.json`; consultar `docs/regiao-inicial-v022.md`. Preservar as receitas anteriores; revisões ficam no filho, com IDs explícitos e comparação dos demais registros; a v022 tem 7.231 registros e mantém 349 adiamentos, sem liberar controles opacos. Preservar nomes e enganos intencionais como Dr. Martin na fala de Biff.
+- O trabalho de desenho das fontes está em `docs/historico/fontes-v002.md`; o perfil v002 é experimental e separado do perfil v001 usado pela reinserção. Não declarar o espaçamento resolvido por uma mudança de bitmap.
+- O perfil experimental de espaçamento v003 está em `docs/historico/espacamento-v003.md`: mantém bitmaps v002 e altera somente a marca de largura dos 18 códigos PT-BR no cache. Testes de instruções não equivalem a validação visual; não promover automaticamente esse patch do ELF à ISO de desenvolvimento ou às receitas v004.
+- O usuário autorizou avançar assumindo provisoriamente os caracteres corretos. O piloto contextual de 26 registros está em `docs/historico/piloto-inicial-v001.md` e `translations/piloto-inicial-v001.json`, com glossário em `docs/glossario.md`. A premissa não equivale a validação visual. Construir pelo perfil explícito de `tools/build_translation_pilot.py`; o comando legado v004 continua usando fontes v001. Textos originais e revisões bilíngues ficam somente em `work/`.
+- Prioridade atual: avançar em lotes maiores por cenas/regiões, com tradução contextual, validação local e uma ISO consolidada por lote. O Codex decide a ordem técnica sem perguntar qual recurso traduzir primeiro. O lote atual está em `translations/regiao-inicial-v022.json`; consultar `docs/historico/regiao-inicial-v022.md`. Preservar as receitas anteriores; revisões ficam no filho, com IDs explícitos e comparação dos demais registros; a v022 tem 7.231 registros e mantém 349 adiamentos, sem liberar controles opacos. Preservar nomes e enganos intencionais como Dr. Martin na fala de Biff.
 - Regras de tradução do usuário: preservar Hunter e Soldier; mecânico pode ser traduzido. Preservar personagens, tanques, cidades, procurados/wanted e nomes únicos de equipamentos, motores, componentes e inimigos. Locais genéricos podem ser traduzidos, exceto a primeira cidade, que fica em inglês. Traduzir junk como sucata, não lixo; manter expressões/risadas e empréstimos usuais como punk e upgrade. Adiar itens/inimigos se o espaço criar dificuldade. Contexto e naturalidade têm prioridade; nunca omitir artigos para caber. Glossário em `docs/glossario.md`, verificações em `translations/politica.json`.
 - Manter no máximo dez ISOs de trabalho sob `work/`; `tools/iso_retention.py` remove as mais antigas elegíveis antes de novas construções. Manter as dez imagens geradas mais recentes por data, sem fixar experimentos antigos, conforme esclarecimento do usuário. Não tocar na ISO original, links, arquivos desconhecidos ou recursos de recuperação. Preservar receitas e relatórios quando uma ISO antiga for removida.
 - Testes com ISOs fictícias devem simular a retenção global e executar remoções reais somente em raízes temporárias isoladas. Consultar `reports/iso-retention-test-isolation.json`. A ISO experimental ASCII v001 foi removida antecipadamente por uma contagem de fixture já corrigida; plano e relatório históricos foram preservados.
@@ -342,29 +352,29 @@ Não iniciar uma tradução em massa antes de validar tecnicamente o processo.
 
 - O preparador permite ampliar o intervalo por --start-offset ou --end-offset (exatamente um). Ao acrescentar offsets anteriores, comparar todo o recorte anterior por identidade e metadados, sem assumir que ele continua no início da lista ordenada.
 
-- A v021 abrange o catálogo conhecido de 7.231 registros do MAP.MCT, sem comprovar todo o jogo. Auditar preservados com `Auditar-Traducao.cmd` e consultar `docs/auditoria-cobertura.md`; categorias de nomes/expressões são sugestões conservadoras, não aprovação de tradução ou edição. Não promover automaticamente candidatos nem modificar lotes anteriores sem revisão contextual.
+- A v021 abrange o catálogo conhecido de 7.231 registros do MAP.MCT, sem comprovar todo o jogo. Auditar preservados com `Auditar-Traducao.cmd` e consultar `docs/historico/auditoria-cobertura.md`; categorias de nomes/expressões são sugestões conservadoras, não aprovação de tradução ou edição. Não promover automaticamente candidatos nem modificar lotes anteriores sem revisão contextual.
 
-- A v022 revisa somente os 31 títulos listados em `reviewed_changes`. Consultar `docs/escolhas-nomeadas-investigacao-v001.md`: o caminho da terceira string até o método de rótulo foi conferido no ELF original, mas smnn/2snm continuam bloqueados no compilador legado. Uma liberação futura exige política opt-in de slots fixos, rótulo imutável e testes próprios; controles opacos e bytes nativos não foram liberados.
+- A v022 revisa somente os 31 títulos listados em `reviewed_changes`. Consultar `docs/historico/escolhas-nomeadas-investigacao-v001.md`: o caminho da terceira string até o método de rótulo foi conferido no ELF original, mas smnn/2snm continuam bloqueados no compilador legado. Uma liberação futura exige política opt-in de slots fixos, rótulo imutável e testes próprios; controles opacos e bytes nativos não foram liberados.
 
 
 ## Continuidade v023 — escolhas nomeadas
 
-- Lote atual: `translations/regiao-inicial-v023.json`, manual `docs/regiao-inicial-v023.md`: 5.758 alterados de 7.231; 258 adiados. Substitui a indicação de lote atual v022 acima; as descrições históricas permanecem válidas.
-- A política opt-in `fixed-record-named-choice-slots-v005` está documentada em `docs/reinsercao-v005.md`. Autoriza somente corpo e opções de smnn/2snm nos slots originais, após hash e 22 verificações de instruções do ELF original. Rótulo, cauda, cabeçalhos e offsets imutáveis; sem repack dessas famílias. A política v004 continua bloqueando esses registros.
+- Lote atual: `translations/regiao-inicial-v023.json`, manual `docs/historico/regiao-inicial-v023.md`: 5.758 alterados de 7.231; 258 adiados. Substitui a indicação de lote atual v022 acima; as descrições históricas permanecem válidas.
+- A política opt-in `fixed-record-named-choice-slots-v005` está documentada em `docs/historico/reinsercao-v005.md`. Autoriza somente corpo e opções de smnn/2snm nos slots originais, após hash e 22 verificações de instruções do ELF original. Rótulo, cauda, cabeçalhos e offsets imutáveis; sem repack dessas famílias. A política v004 continua bloqueando esses registros.
 - Não liberar controles opacos nem bytes nativos. A regressão compara integralmente a v022, preservando suas 5.667 traduções. Os 91 IDs retomados são explícitos; validação binária não comprova execução visual.
 
 
 ## Prioridade tipográfica — layout v004
 
 - O usuário reprovou os acentos em capturas de Nina em 22/10/2026; a premissa anterior de caracteres corretos não representa aprovação visual. Priorizar essa correção antes de ampliar a tradução.
-- Consultar `docs/layout-v004.md`: o cache v003 não corrigia a largura/margem/bearing/avanço da rotina em `0x3E520`. O experimento opt-in `ptbr-layout-v004` preserva bitmaps v002 e os textos v023, fazendo somente os 18 códigos PT-BR herdarem métricas ASCII da letra-base. Retorna o código acentuado e consome os mesmos dois bytes.
+- Consultar `docs/historico/layout-v004.md`: o cache v003 não corrigia a largura/margem/bearing/avanço da rotina em `0x3E520`. O experimento opt-in `ptbr-layout-v004` preserva bitmaps v002 e os textos v023, fazendo somente os 18 códigos PT-BR herdarem métricas ASCII da letra-base. Retorna o código acentuado e consome os mesmos dois bytes.
 - Testar por `Testar-Acentos-Corrigidos.cmd`; não promover à ISO de desenvolvimento ou substituir silenciosamente o perfil histórico. O teste de instruções não equivale a validação visual no PCSX2. Não afinar/redimensionar bitmaps para compensar um erro de escala do layout.
 
 
 ## Retorno visual e desenho individual v005
 
 - O usuário testou v004 e confirmou que o alargamento persistiu. Não considerar aquela correção suficiente ou visualmente validada.
-- Consultar `docs/layout-v005.md`: existe outro caminho em `0x3E2E0`, com largura/avanço independentes. O perfil opt-in `ptbr-layout-v005` combina cache v003, layout v004 e desenho individual v005; mantém códigos do cache e bitmaps v002. Usa a tabela adjacente v004, vinculada por hash. A validação visual continua pendente.
+- Consultar `docs/historico/layout-v005.md`: existe outro caminho em `0x3E2E0`, com largura/avanço independentes. O perfil opt-in `ptbr-layout-v005` combina cache v003, layout v004 e desenho individual v005; mantém códigos do cache e bitmaps v002. Usa a tabela adjacente v004, vinculada por hash. A validação visual continua pendente.
 - `Testar-Acentos-Corrigidos.cmd` passa a abrir a ISO v005 separada. Pacote de células editáveis em `work/fontes-editaveis-ptbr.zip`; ferramenta `tools/edit_font_pack.py`. PNGs/GFI/referências ficam somente em work/, sem envio ao Git. A importação cria cópias e não altera automaticamente ISO ou fonte original.
 
 
@@ -377,44 +387,44 @@ Não iniciar uma tradução em massa antes de validar tecnicamente o processo.
 
 ## Continuidade v024 — controle B15 e plano de conclusão
 
-- Lote atual: `translations/regiao-inicial-v024.json`, manual `docs/regiao-inicial-v024.md`: 5.790 alterados de 7.231; 226 adiados (212 opacos e 14 nativos). Acrescenta somente 32 registros da cena de construção/reforma de tanques; preservar integralmente as traduções v023.
-- A política opt-in `fixed-record-b15-preserved-slots-v006` reconhece somente `%B$15`, com prova do leitor/dispatch/handler no ELF original. Não liberar outros comandos por semelhança. Registros B15 exigem slots e segmentos sem crescimento em bytes frente à própria origem, além dos limites anteriores; comandos, valores e sequência imutáveis. Ver `docs/controles-b15-v006.md`.
+- Lote atual: `translations/regiao-inicial-v024.json`, manual `docs/historico/regiao-inicial-v024.md`: 5.790 alterados de 7.231; 226 adiados (212 opacos e 14 nativos). Acrescenta somente 32 registros da cena de construção/reforma de tanques; preservar integralmente as traduções v023.
+- A política opt-in `fixed-record-b15-preserved-slots-v006` reconhece somente `%B$15`, com prova do leitor/dispatch/handler no ELF original. Não liberar outros comandos por semelhança. Registros B15 exigem slots e segmentos sem crescimento em bytes frente à própria origem, além dos limites anteriores; comandos, valores e sequência imutáveis. Ver `docs/historico/controles-b15-v006.md`.
 - A receita v024 vincula `layout_profile: ptbr-layout-v005`; o construtor usa esse perfil sem flag adicional e recusa override incompatível. Receitas antigas sem o campo mantêm reprodução histórica. Não alterar esse vínculo para voltar às fontes/layout anteriores.
-- Plano de trabalho em `docs/plano-conclusao.md`; próxima família a investigar é `%$1`, ainda bloqueada. Triagem por grupos em `tools/plan_remaining_texts.py`; spans do lexer não provam gramática ou semântica. Os 158 preservados têm 112 combinações distintas, sem decisão automática de tradução.
+- Plano de trabalho em `docs/historico/plano-conclusao.md`; próxima família a investigar é `%$1`, ainda bloqueada. Triagem por grupos em `tools/plan_remaining_texts.py`; spans do lexer não provam gramática ou semântica. Os 158 preservados têm 112 combinações distintas, sem decisão automática de tradução.
 
 ## Continuidade v025 — números variáveis e teste em save corrido
 
-- Lote atual: `translations/regiao-inicial-v025.json`, manual `docs/regiao-inicial-v025.md`: 5.821 alterados de 7.231, com 195 adiados (181 opacos e 14 nativos). Acrescenta somente 31 IDs explícitos, preservando integralmente as 5.790 traduções da v024.
-- Política opt-in `fixed-record-numeric1-preserved-slots-v007`: herda escolhas nomeadas e B15, acrescentando somente `%$1` inteiro. Conferir `docs/controles-numericos-v007.md` e `reports/controle-numerico-v007-evidence.json`. O handler distingue f minúsculo, que continua bloqueado; não liberar outros índices ou sintaxes por semelhança. Slots fixos, sem crescimento por segmento, controles imutáveis e mesmos limites anteriores. Lexer e fingerprints históricos não mudam.
+- Lote atual: `translations/regiao-inicial-v025.json`, manual `docs/historico/regiao-inicial-v025.md`: 5.821 alterados de 7.231, com 195 adiados (181 opacos e 14 nativos). Acrescenta somente 31 IDs explícitos, preservando integralmente as 5.790 traduções da v024.
+- Política opt-in `fixed-record-numeric1-preserved-slots-v007`: herda escolhas nomeadas e B15, acrescentando somente `%$1` inteiro. Conferir `docs/historico/controles-numericos-v007.md` e `reports/controle-numerico-v007-evidence.json`. O handler distingue f minúsculo, que continua bloqueado; não liberar outros índices ou sintaxes por semelhança. Slots fixos, sem crescimento por segmento, controles imutáveis e mesmos limites anteriores. Lexer e fingerprints históricos não mudam.
 - Manter `layout_profile: ptbr-layout-v005`. Não substituir o perfil de acentos aprovado ao construir novas ISOs. Próximo grupo exclusivo a investigar: `%N$3` (19 registros); triagem em `reports/plano-pendencias-v003.json`.
 - O usuário informou que Dr. Palm está distante no save e pediu validação conjunta em uma passagem contínua. Não exigir que alcance a cena para continuar tradução e ferramentas. Acumular roteiro e pendências visuais por versão; não declarar execução no PCSX2 sem realizá-la. O roteiro v025 inclui preços, ônibus, hospedarias e construção de tanques.
 
 ## Continuidade v026 — variável 15 e nomes de tanques
 
-- Lote atual: `translations/regiao-inicial-v026.json`, manual `docs/regiao-inicial-v026.md`: 5.838 traduções, 177 adiados (163 opacos e 14 nativos), preservando integralmente as 5.821 traduções v025. Dos 18 IDs retomados, somente 17 mudam bytes; `map.supr.01deb784` permanece intacto. Não contar preservação como tradução.
-- Política opt-in `fixed-record-numeric15-preserved-slots-v008`: herda v007 e reconhece somente `%$15` inteiro, após evidências do mesmo leitor/handler e execução limitada do leitor para variável 15. Ver `docs/controles-numericos-v008.md`. f minúsculo, outros índices e controles desconhecidos continuam bloqueados. Slots, orçamento original por segmento, tokens e rótulos permanecem vinculados; não relaxar para caber.
+- Lote atual: `translations/regiao-inicial-v026.json`, manual `docs/historico/regiao-inicial-v026.md`: 5.838 traduções, 177 adiados (163 opacos e 14 nativos), preservando integralmente as 5.821 traduções v025. Dos 18 IDs retomados, somente 17 mudam bytes; `map.supr.01deb784` permanece intacto. Não contar preservação como tradução.
+- Política opt-in `fixed-record-numeric15-preserved-slots-v008`: herda v007 e reconhece somente `%$15` inteiro, após evidências do mesmo leitor/handler e execução limitada do leitor para variável 15. Ver `docs/historico/controles-numericos-v008.md`. f minúsculo, outros índices e controles desconhecidos continuam bloqueados. Slots, orçamento original por segmento, tokens e rótulos permanecem vinculados; não relaxar para caber.
 - O campo `preservation_decisions` da receita é herdado e exige registros inalterados, existentes e não adiados; o compilador rejeita decisão inconsistente. O marcador com F literal está preservado assim. A categoria heurística de revisão tem 159, incluindo esse marcador já decidido; os outros 158 mantêm a situação anterior.
-- Os 19 `%N$3` são nomes de tanques e foram preservados por decisão contextual. Ver `docs/n3-preservacao-v001.md` e `reports/n3-preservation-v001.json`. Continuam tecnicamente adiados porque N não foi liberado para edição. Não repetir a investigação nem traduzir esses nomes para aumentar a contagem. O lookup parcial não comprova identidade canônica de personagem/cena.
+- Os 19 `%N$3` são nomes de tanques e foram preservados por decisão contextual. Ver `docs/historico/n3-preservacao-v001.md` e `reports/n3-preservation-v001.json`. Continuam tecnicamente adiados porque N não foi liberado para edição. Não repetir a investigação nem traduzir esses nomes para aumentar a contagem. O lookup parcial não comprova identidade canônica de personagem/cena.
 - Próximo grupo: `%T$0` (18), depois `%I$0` (14), conforme triagem em `reports/plano-pendencias-v004.json`. Manter layout v005 e o teste visual conjunto no save corrido; não pedir navegação imediata até Dr. Palm.
 
 ## Continuidade v027 — despedidas T0
 
-- Lote atual: `translations/regiao-inicial-v027.json`, manual `docs/regiao-inicial-v027.md`: 5.856 traduções, 159 adiados (145 opacos e 14 nativos). Acrescenta somente 18 despedidas, preservando integralmente as 5.838 traduções v026, os nomes N3 e a decisão de preservação do marcador F.
-- A política opt-in `fixed-record-t0-preserved-slots-v009` herda v008 e acrescenta somente `%T$0`. Ver `docs/controle-t0-v009.md` e `reports/controle-t0-v009-evidence.json`. O handler, dois accessors, stride e lookup foram conferidos por instruções originais com memória simulada; não inferir identidade canônica do tratamento Mr./sr. Não liberar outros índices, N ou I por semelhança.
+- Lote atual: `translations/regiao-inicial-v027.json`, manual `docs/historico/regiao-inicial-v027.md`: 5.856 traduções, 159 adiados (145 opacos e 14 nativos). Acrescenta somente 18 despedidas, preservando integralmente as 5.838 traduções v026, os nomes N3 e a decisão de preservação do marcador F.
+- A política opt-in `fixed-record-t0-preserved-slots-v009` herda v008 e acrescenta somente `%T$0`. Ver `docs/historico/controle-t0-v009.md` e `reports/controle-t0-v009-evidence.json`. O handler, dois accessors, stride e lookup foram conferidos por instruções originais com memória simulada; não inferir identidade canônica do tratamento Mr./sr. Não liberar outros índices, N ou I por semelhança.
 - Registros com T0 exigem slots e nenhum crescimento por segmento; tokens, ordem, quebras, spans, rótulos e limites anteriores permanecem vinculados. Não alterar o lexer histórico ou os fingerprints. Manter o layout v005 aprovado nas falas de Nina.
 - Próximo alvo previsto: `%I$0` (14). A triagem v005 também agrupa 22 `%N$0`, pois combinações com T0 agora se unem; isso não comprova edição segura. Não repetir N3 nem tratar preservados como traduções. Teste visual continua acumulado para o save corrido.
 
 ## Continuidade v028 — equipamento e presentes I0
 
-- Lote atual: `translations/regiao-inicial-v028.json`, manual `docs/regiao-inicial-v028.md`: 5.870 traduções, 145 adiados (131 opacos e 14 nativos). Acrescenta somente 14 registros, preservando integralmente as 5.856 traduções v027, os nomes N3 e a decisão do marcador F.
-- Política opt-in `fixed-record-i0-preserved-slots-v010`: herda v009 e reconhece somente `%I$0`. Ver `docs/controle-i0-v010.md` e `reports/controle-i0-v010-evidence.json`. Handler, leitura da variável 0, base e stride 128 foram conferidos por instruções originais com memória simulada. Não inferir item de ID zero, fonte S_PACK comprovada, terminadores/limites da tabela ou edição autorizada desses registros de 128 bytes.
+- Lote atual: `translations/regiao-inicial-v028.json`, manual `docs/historico/regiao-inicial-v028.md`: 5.870 traduções, 145 adiados (131 opacos e 14 nativos). Acrescenta somente 14 registros, preservando integralmente as 5.856 traduções v027, os nomes N3 e a decisão do marcador F.
+- Política opt-in `fixed-record-i0-preserved-slots-v010`: herda v009 e reconhece somente `%I$0`. Ver `docs/historico/controle-i0-v010.md` e `reports/controle-i0-v010-evidence.json`. Handler, leitura da variável 0, base e stride 128 foram conferidos por instruções originais com memória simulada. Não inferir item de ID zero, fonte S_PACK comprovada, terminadores/limites da tabela ou edição autorizada desses registros de 128 bytes.
 - Slots sem crescimento por segmento; comandos, índices, quebras, spans, rótulos e limites anteriores imutáveis. Preservar os nomes resolvidos e únicos, risadas e expressões. Não liberar I1/I15, outros índices ou misturas opacas por semelhança. Manter lexer histórico, fingerprints e layout v005.
 - Próximo alvo: `%N$0` (22), incluindo recebimento de veículos, tutorial de Drive e hospedagem. É distinto dos 19 nomes N3 preservados; não repetir N3 para aumentar a contagem. Preservar o nome Drive no tutorial enquanto corresponder à interface ainda não traduzida. Teste visual continua acumulado para o save corrido; seis novos avisos conservadores de largura estão listados no manual v028.
 
 ## Continuidade v029 — hospedagem e nomes indiretos N0
 
-- Lote atual: `translations/regiao-inicial-v029.json`, manual `docs/regiao-inicial-v029.md`: 5.892 traduções, 123 adiados (109 opacos e 14 nativos). Acrescenta somente 22 registros, preservando integralmente as 5.870 traduções v028, os nomes N3 e a decisão do marcador F.
-- Política opt-in `fixed-record-n0-preserved-slots-v011`: herda v010 e reconhece somente `%N$0`. Ver `docs/controle-n0-v011.md` e `reports/controle-n0-v011-evidence.json`. Handler, variável 0, tabela de ponteiros e delay slot foram conferidos com instruções originais em memória simulada. Não confundir com N0 literal, inferir entidade canônica, limites da tabela ou liberar N3/N1/variantes por semelhança.
+- Lote atual: `translations/regiao-inicial-v029.json`, manual `docs/historico/regiao-inicial-v029.md`: 5.892 traduções, 123 adiados (109 opacos e 14 nativos). Acrescenta somente 22 registros, preservando integralmente as 5.870 traduções v028, os nomes N3 e a decisão do marcador F.
+- Política opt-in `fixed-record-n0-preserved-slots-v011`: herda v010 e reconhece somente `%N$0`. Ver `docs/historico/controle-n0-v011.md` e `reports/controle-n0-v011-evidence.json`. Handler, variável 0, tabela de ponteiros e delay slot foram conferidos com instruções originais em memória simulada. Não confundir com N0 literal, inferir entidade canônica, limites da tabela ou liberar N3/N1/variantes por semelhança.
 - Slots sem crescimento por segmento; tokens, ordem, quebras, spans, rótulos, cabeçalhos e limites anteriores imutáveis. A frase de posse de Dr. Palm associa apelido e tanque sem inverter B15/N0. Manter Drive no tutorial enquanto corresponder à interface. Preservar huh? e risadas. Layout v005, lexer histórico e fingerprints mantidos.
 - Próximo alvo: `%$0` e `%$2`, 12 registros exclusivos cada, pela triagem v007. Verificar argumentos e sufixos antes de ampliar; f minúsculo continua bloqueado. Não repetir N3 nem contar preservação como tradução. Testes visuais permanecem acumulados para o save corrido.
 
@@ -422,15 +432,15 @@ Não iniciar uma tradução em massa antes de validar tecnicamente o processo.
 ## Prioridade atual — interface v001
 
 - Por orientação do usuário, pausar as pequenas pendências de MAP.MCT, inclusive %$0/%$2. Ordem: HUD/Satcom/mensagens/menus, depois itens e, por último, fragmentos restantes. Não repetir as investigações N3 nem alterar a base v029 para inflar contagens.
-- Primeiro lote de interface: `translations/interface-v001.json`, 88 strings do ELF, sobre `translations/regiao-inicial-v029.json`. Manual em `docs/interface-v001.md`. Manter `ptbr-layout-v005`. Sem realocação: tamanho máximo igual à string original, endereço e NUL final originais preservados; validar hashes, referências, aliases internos, parâmetros printf, delimitadores e espaços iniciais. O catálogo de 4.297 strings inclui debug e nomes técnicos; não é catálogo aprovado de interface.
+- Primeiro lote de interface: `translations/interface-v001.json`, 88 strings do ELF, sobre `translations/regiao-inicial-v029.json`. Manual em `docs/historico/interface-v001.md`. Manter `ptbr-layout-v005`. Sem realocação: tamanho máximo igual à string original, endereço e NUL final originais preservados; validar hashes, referências, aliases internos, parâmetros printf, delimitadores e espaços iniciais. O catálogo de 4.297 strings inclui debug e nomes técnicos; não é catálogo aprovado de interface.
 - `Preparar-Interface.cmd` valida; `Testar-Interface.cmd` e o padrão de `Iniciar-Teste.cmd` apontam para `work/interface-v001/MetalSaga-ptbr-interface-v001.iso`. O alias region continua sendo v029. Não confundir a validação binária com teste visual dessa interface.
 - FBS_DATA.SDA contém rótulos rasterizados de batalha e Satcom (entradas 0 e 2 confirmadas por preview). `tools/interface_textures.py` exporta somente seis previews inspecionados de FBS_DATA/F_COMMON; não importa PNG nem altera paletas/alpha/arquivos originais. Preparar round-trip próprio antes de editar essas texturas. Não declarar From/Title/Playing Time ou conteúdo das mensagens/DIARY.DAT traduzidos pelo lote ELF.
 
 
 ## Alpha preservada e interface v002 — 23/10/2026
 
-- Por pedido explícito do usuário, preservar permanentemente a última versão disponível no início da rodada: interface v001 + diálogos v029 + layout v005. Cópia independente somente leitura em `dist/alpha-v001/MetalSaga-ptbr-alpha-v001.iso`, SHA-256 `f928e0c375db669e16f078d6a0b7a4bd053ab3e933e7732e3772f14beb00bc58`; manifesto em `reports/alpha-v001.json`, manual `docs/alpha-v001.md`. Não apagar, sobrescrever nem incluir essa cópia na retenção. Exceção expressa: dez ISOs de trabalho sob work/, além da alpha fora dessa pasta. Não versionar a ISO.
-- Lote atual de interface: `translations/interface-v002.json`, 273 strings (185 novas), preservando as 88 entradas v001 e todos os diálogos v029. Manual `docs/interface-v002.md`. `Preparar-Interface.cmd` valida v002; `Testar-Interface.cmd` e o padrão de `Iniciar-Teste.cmd` apontam para `work/interface-v002/MetalSaga-ptbr-interface-v002.iso`. A alpha continua sendo v001; não renomear imagens futuras como se fossem o mesmo snapshot.
+- Por pedido explícito do usuário, preservar permanentemente a última versão disponível no início da rodada: interface v001 + diálogos v029 + layout v005. Cópia independente somente leitura em `dist/alpha-v001/MetalSaga-ptbr-alpha-v001.iso`, SHA-256 `f928e0c375db669e16f078d6a0b7a4bd053ab3e933e7732e3772f14beb00bc58`; manifesto em `reports/alpha-v001.json`, manual `docs/historico/alpha-v001.md`. Não apagar, sobrescrever nem incluir essa cópia na retenção. Exceção expressa: dez ISOs de trabalho sob work/, além da alpha fora dessa pasta. Não versionar a ISO.
+- Lote atual de interface: `translations/interface-v002.json`, 273 strings (185 novas), preservando as 88 entradas v001 e todos os diálogos v029. Manual `docs/historico/interface-v002.md`. `Preparar-Interface.cmd` valida v002; `Testar-Interface.cmd` e o padrão de `Iniciar-Teste.cmd` apontam para `work/interface-v002/MetalSaga-ptbr-interface-v002.iso`. A alpha continua sendo v001; não renomear imagens futuras como se fossem o mesmo snapshot.
 - Avançar em lotes amplos por conjuntos de telas; testes visuais periódicos consolidados, sem solicitar validação por string. Não interpretar a avaliação do usuário sobre margem de erro como dispensa de testes binários ou prova visual de formatos novos.
 - O compilador ELF preserva também espaços finais; não perder alinhamento/concatenação. Estatísticas em 0x32C6C0 e cabeçalho de veículos em 0x32C810 estão localizados, mas têm wrapper anterior diferente de literal NUL isolado; continuam bloqueados. Nomeação em 0x33B3B8 sem referência segura também fica pendente. Não relaxar o catálogo automaticamente. Texturas, Memory Card, mensagens/ajuda/diário seguem dentro da prioridade interface, antes de itens e dos fragmentos MAP.
 
@@ -446,7 +456,7 @@ Não iniciar uma tradução em massa antes de validar tecnicamente o processo.
 
 ## Continuidade de interface v003 — sistema e diário
 
-- Lote atual: `translations/interface-v003.json`, manual `docs/interface-v003.md`: 473 campos acumulados, 200 novos (98 mensagens NDATA, 100 campos DIARY e dois literais ELF). Preserva integralmente as 273 entradas v002, MAP v029 e layout v005. São 13.949 bytes de origem novos, 5,08 vezes a rodada anterior; não comparar porcentagens do jogo por contagem de campos.
+- Lote atual: `translations/interface-v003.json`, manual `docs/historico/interface-v003.md`: 473 campos acumulados, 200 novos (98 mensagens NDATA, 100 campos DIARY e dois literais ELF). Preserva integralmente as 273 entradas v002, MAP v029 e layout v005. São 13.949 bytes de origem novos, 5,08 vezes a rodada anterior; não comparar porcentagens do jogo por contagem de campos.
 - `Preparar-Interface.cmd` valida v003; `Testar-Interface.cmd` e `Iniciar-Teste.cmd` usam `work/interface-v003/MetalSaga-ptbr-interface-v003.iso`. Alpha v001 permanece intacta em dist/, fora da retenção. Sem cópia automática para OneDrive.
 - A política opt-in `ndata-crlf-and-diary-fixed-v003` está em `tools/interface_resources.py`. Libera somente entradas NDATA 186 (0x110D800, 4.951 bytes, 79 linhas) e 200 (0x1344800, 1.083 bytes, 20 linhas), após conferir descritores e leitor do ELF original. Reempacota CRLF no mesmo intervalo lido, sem alterar SDA/ELF descritores, índices, controles ou padding externo. Limite de 511 bytes por linha; somatório não pode exceder o tamanho lido. Preservar ordem de pipes e $MD$/$MP$/$MEM$/$HDD$. O contador original foi executado em memória simulada; isso não executa o leitor inteiro nem o jogo.
 - DIARY mantém 68 registros/136 campos e slots fixos; v003 altera 65 corpos/35 títulos. Corpos 16 e 31 nativos e o silêncio do corpo 62 permanecem intactos. Não liberar bytes nativos nem os comandos N do MAP por semelhança com os tokens %N do diário. Nomes e material sucata passam pela política terminológica; nomes próprios exigem caixa exata neste recurso para distinguir junkyard genérico da cidade Junkyard. Preservar nomes únicos de lentes/equipamentos.
@@ -456,7 +466,7 @@ Não iniciar uma tradução em massa antes de validar tecnicamente o processo.
 
 ## Continuidade interface v004 — ajuda e categorias de armamento
 
-- Lote atual: `translations/interface-v004.json`, base `translations/regiao-inicial-v030.json`, manual `docs/interface-v004.md`: 519 campos acumulados (277 ELF, 98 sistema, 100 diário e 44 páginas de ajuda). Preservar layout v005, alpha e receitas históricas. Os oito IDs MAP revisados constam de `reviewed_changes`; não há aumento das 5.892 traduções nem liberação de controles opacos.
+- Lote atual: `translations/interface-v004.json`, base `translations/regiao-inicial-v030.json`, manual `docs/historico/interface-v004.md`: 519 campos acumulados (277 ELF, 98 sistema, 100 diário e 44 páginas de ajuda). Preservar layout v005, alpha e receitas históricas. Os oito IDs MAP revisados constam de `reviewed_changes`; não há aumento das 5.892 traduções nem liberação de controles opacos.
 - Regra expressa do usuário: manter **MAIN, SUB, SE** sempre que forem categorias de armamento/ataques dos tanques, incluindo referências em frases. Não traduzir como principal/secundária/especial. Política opt-in `preserve-main-sub-se-v001`; revisar também palavras em texturas quando editáveis, sem confundir imagens ainda originais com strings traduzidas.
 - Ajuda: política `ndata-html-help-fixed-load-v004`, índices 127,129,131–172 de NDATA; pares do ELF em 0x322368, parser e carregador vinculados por hash. Preservar tags, atributos, números, %% e quebras; tamanho máximo é o intervalo carregado, não o extent SDA. Não liberar outros índices automaticamente. O contador auxiliar avança por bytes: verificar quebras/rolagem de textos acentuados visualmente, sem alterar fontes preventivamente.
 - `Preparar-Interface.cmd` valida v004 e `Testar-Interface.cmd`/`Iniciar-Teste.cmd` apontam para a ISO v004. Teste visual dessas páginas permanece pendente. Próxima etapa: textos gráficos da interface e mensagens ainda não catalogadas, antes de itens e fragmentos do MAP.
@@ -466,8 +476,8 @@ Não iniciar uma tradução em massa antes de validar tecnicamente o processo.
 ## Continuidade interface v005 — índice e transporte gráfico
 
 - Lote atual: `translations/interface-v005.json`, base MAP v030; 573 campos alterados (519 preservados + 53 rótulos do índice da ajuda + um literal MAIN/SUB/SE de status). `Preparar-Interface.cmd` valida v005; `Iniciar-Teste.cmd` e `Testar-Interface.cmd` usam `work/interface-v005/MetalSaga-ptbr-interface-v005.iso`. Layout v005 e alpha imutáveis.
-- Política `ndata-help-index-fixed-load-v005`: somente índice 173, offset 0x10E4800 e 798 bytes carregados, com instruções do leitor/parser vinculadas por hash. 12 categorias e 44 tópicos, prefixos de 4 dígitos ou TAB+3 dígitos, vírgula e LF. Preservar todos os valores, repetições, ordem e vínculo às 44 páginas. Redistribuição somente dentro da carga de 798 bytes; nunca usar folga do extent. Ver `docs/interface-v005.md`. Aprovação visual pendente; não solicitar navegação imediata para continuar.
-- `tools/interface_texture_pack.py` exporta/importa somente as seis texturas inspecionadas das entradas 0–2 de FBS_DATA/F_COMMON. PNG indexado P com paleta RGB e alpha originais imutáveis; alterações somente em índices de pixels, em cópias work/. Rejeitar conversão RGB/RGBA, quantização, mudança de dimensões/paleta/manifesto. Preservar nibbles não utilizados, headers, tails e demais entradas. Ver `docs/texturas-interface-v002.md`. Round-trip real foi executado, mas não há desenhos traduzidos nem importação de texturas à ISO.
+- Política `ndata-help-index-fixed-load-v005`: somente índice 173, offset 0x10E4800 e 798 bytes carregados, com instruções do leitor/parser vinculadas por hash. 12 categorias e 44 tópicos, prefixos de 4 dígitos ou TAB+3 dígitos, vírgula e LF. Preservar todos os valores, repetições, ordem e vínculo às 44 páginas. Redistribuição somente dentro da carga de 798 bytes; nunca usar folga do extent. Ver `docs/historico/interface-v005.md`. Aprovação visual pendente; não solicitar navegação imediata para continuar.
+- `tools/interface_texture_pack.py` exporta/importa somente as seis texturas inspecionadas das entradas 0–2 de FBS_DATA/F_COMMON. PNG indexado P com paleta RGB e alpha originais imutáveis; alterações somente em índices de pixels, em cópias work/. Rejeitar conversão RGB/RGBA, quantização, mudança de dimensões/paleta/manifesto. Preservar nibbles não utilizados, headers, tails e demais entradas. Ver `docs/historico/texturas-interface-v002.md`. Round-trip real foi executado, mas não há desenhos traduzidos nem importação de texturas à ISO.
 - Próxima etapa: mapear recortes/UVs dos rótulos rasterizados e preparar arte PT-BR com reinserção controlada; conteúdo das mensagens continua pendente de localização. Não considerar a busca ASCII negativa em FD_POST prova de ausência de textos. Não retomar fragmentos MAP nem itens enquanto a interface tiver prioridade.
 - Não repetir cópia OneDrive sem novo pedido explícito: a cópia verificada anterior é interface v004.
 
@@ -475,7 +485,7 @@ Não iniciar uma tradução em massa antes de validar tecnicamente o processo.
 ## Continuidade interface v006 — primeiro lote gráfico
 
 - Lote atual: `translations/interface-v006.json`, base MAP v030, layout v005; preserva 573 campos de texto e acrescenta 40 ocorrências gráficas (26 variantes Satcom, dez comandos de batalha, quatro cabeçalhos). Total compilado 613; não confundir variantes repetidas com palavras únicas. Receita gráfica `translations/interface-graphics-v003.json` vinculada por hash.
-- `fbs-ganm-native-glyph-labels-v003` libera somente pixels das texturas FBS_DATA 0/2/3, em recortes explicitamente revisados de GANM 5/7/8. Preservar header, paleta/alpha, GANM, bordas, índices SDA, offsets e dimensões. Não ampliar o pacote histórico de seis texturas por consequência. Manual: `docs/graficos-interface-v003.md`; execução visual pendente.
+- `fbs-ganm-native-glyph-labels-v003` libera somente pixels das texturas FBS_DATA 0/2/3, em recortes explicitamente revisados de GANM 5/7/8. Preservar header, paleta/alpha, GANM, bordas, índices SDA, offsets e dimensões. Não ampliar o pacote histórico de seis texturas por consequência. Manual: `docs/historico/graficos-interface-v003.md`; execução visual pendente.
 - Compor os rótulos localmente dos glifos do jogo, com bitmap v002 conferido e tabela ASCII de origem vinculada. GFI e layout de execução permanecem idênticos à v005. Máscaras têm hash; não aceitar drift silencioso do rasterizador. Margens internas fixas e largura mínima 0,72; altura 16/12 constante. Fundo interior usa a cor original; somente essa área pode perder a textura de fundo.
 - MAIN/SUB/SE preservados. O cabeçalho de mensagens “Sub” vira Assunto por contexto distinto. Item fica como está. Drive/Remote permanecem iguais para manter tutoriais/ajuda consistentes; alterações futuras exigem revisão conjunta. Os dois rótulos riscados de Música/Jogos, pequeno PlayingTime, opções gráficas, título/New Game/Load Game e nomeação gráfica continuam pendentes.
 - `Preparar-Graficos.cmd` compõe e confere previews em work/ sem ISO. `Preparar-Interface.cmd` valida v006; `Testar-Interface.cmd` e `Iniciar-Teste.cmd` abrem a v006. Não solicitar teste imediato para continuar engenharia independente.
@@ -485,7 +495,7 @@ Não iniciar uma tradução em massa antes de validar tecnicamente o processo.
 ## Correção tipográfica Satcom v007
 
 - O usuário reprovou a diferença de fonte da v006 em relação a Remote: os GFI de diálogo são outra família. Não confundir “fonte do próprio jogo” com a fonte de um botão específico. Reproduzir o desenho e os pesos de cada família gráfica antes de ampliar seus rótulos.
-- Lote atual: `translations/interface-v007.json` e `translations/interface-graphics-v004.json`, política `satcom-original-raster-typeface-v004`. Revisa somente os 26 rótulos do Satcom; 573 textos e outros 14 gráficos v006 permanecem iguais, assim como MAP v030 e layout v005. Ver `docs/interface-v007.md`.
+- Lote atual: `translations/interface-v007.json` e `translations/interface-graphics-v004.json`, política `satcom-original-raster-typeface-v004`. Revisa somente os 26 rótulos do Satcom; 573 textos e outros 14 gráficos v006 permanecem iguais, assim como MAP v030 e layout v005. Ver `docs/historico/interface-v007.md`.
 - `tools/satcom_native_font.py` recupera 21 glifos do atlas original nas variantes clara/escura separadas. L/P/J/j/á/ú/ç são reconstruções explícitas de traços nativos, sem GFI para o Satcom. Não generalizar essa cobertura limitada para uma fonte inteira. Corpo de maiúscula 12 px, célula 18 px, espaçamento inteiro; resize e compressão são proibidos, overflow é recusado.
 - Preservar Remote original, bordas, paletas/alpha, GANM e rótulos riscados. Receitas históricas v003/v006 continuam intactas; o dispatcher opt-in v004 delega somente esse perfil. Tipografia de batalha/cabeçalhos continua pendente de comparação própria. Previews inspecionados localmente não são validação visual no PCSX2 nem aprovação pelo usuário.
 - Preparar-Graficos/Preparar-Interface e os iniciadores de teste passam a usar a correção v007. Continuar sem copiar para OneDrive até novo pedido explícito.
@@ -494,21 +504,21 @@ Não iniciar uma tradução em massa antes de validar tecnicamente o processo.
 ## Linha de base Satcom v008
 
 - O usuário aprovou preliminarmente o desenho dos rótulos, mas reprovou o alinhamento entre letras na imagem da proposta v007. Isso não equivale a teste no PCSX2. A v007 foi interrompida antes do commit; manter suas receitas/ISO como referência, sem promover sua tipografia a aprovada.
-- Lote atual: `translations/interface-v008.json`, receita `translations/interface-graphics-v005.json`, política `satcom-native-baseline-v005`; mantém 573 textos e 40 ocorrências gráficas (613 compiladas), MAP v030 e layout v005. Somente o posicionamento do Satcom muda. Ver `docs/interface-v008.md`.
+- Lote atual: `translations/interface-v008.json`, receita `translations/interface-graphics-v005.json`, política `satcom-native-baseline-v005`; mantém 573 textos e 40 ocorrências gráficas (613 compiladas), MAP v030 e layout v005. Somente o posicionamento do Satcom muda. Ver `docs/historico/interface-v008.md`.
 - A origem vertical das palavras claras não coincide com a normal: Music 5→6, Config 6→5, Diary 4→5. Aplicar os ajustes de amostragem antes das construções/acento, separadamente por variante; a política v004 conserva reprodução histórica.
 - Referência: Remote, corpo forte em linhas 3–14 de célula 18 (base 15 exclusiva), altura-x em 7–14. g/j/ç descendem até 17; acentos ficam acima. Não nivelar todos os topos nem todas as bordas inferiores. Não escalar as letras. Novos testes exigem linha de base, formas fortes e larguras idênticas dos glifos recuperados; perfil normal permanece igual.
 - Iniciadores de gráfico/interface/teste usam v008. Previews e métricas não comprovam aparência em execução. Preservar a alpha, dez ISOs de trabalho e a regra OneDrive somente mediante solicitação. Ignorar `.codex-remote-attachments/` no Git.
 
 ## Continuidade gráfica — atlas de cinco conjuntos
 
-- Após v008, preparação em lote de 69 texturas de RTITLE/FNAME_DT/F_COMMON/FD_POST/PASSWORD, com 13 GANM e dois registros desconhecidos FNAME_DT. Manual `docs/atlas-interface-v001.md`; evidências `reports/atlas-interface-v001.json`. A ISO atual continua v008; esta rodada não acrescenta traduções nem gera ISO.
+- Após v008, preparação em lote de 69 texturas de RTITLE/FNAME_DT/F_COMMON/FD_POST/PASSWORD, com 13 GANM e dois registros desconhecidos FNAME_DT. Manual `docs/historico/atlas-interface-v001.md`; evidências `reports/atlas-interface-v001.json`. A ISO atual continua v008; esta rodada não acrescenta traduções nem gera ISO.
 - `Preparar-Atlas.cmd` gera previews RGB e PNGs indexados editáveis em diretório novo sob work/. `tools/interface_atlas_pack.py` reconstrói somente cópias locais dos cinco recursos, com hashes/manifesto/paleta/alpha/dimensões vinculados. Não é liberação de uso em ISO; manter o pacote histórico de seis texturas e as políticas gráficas anteriores intactos.
 - `tools/explore_interface_atlases.py` registra retângulos/hotspots GANM e candidatos de textura por limites geométricos. Isso não comprova associação em execução; não inferir consumidor por adjacência SDA. FNAME_DT entradas 7/8 continuam desconhecidas e imutáveis.
 - FD_POST foi inspecionado: cartazes/retratos e nomes rasterizados de procurados, preservados pela regra do usuário. Não confundir esse arquivo com correio; a origem do corpo das mensagens ainda é pendente. Próximo conjunto gráfico: título, depois senha/nomeação, preservando suas famílias visuais próprias. Não reutilizar GFI ou fonte Satcom automaticamente. A validação do usuário ainda será consolidada; não exigir teste imediato para continuar.
 
 ## Continuidade interface v009 — título
 
-- Lote atual `translations/interface-v009.json`, MAP v030, layout v005. Preserva os 613 campos/ocorrências v008 e acrescenta três rótulos rasterizados da tela inicial: Novo jogo, Retomar, Instalar. Total 616, sendo 43 gráficos; não confundir contagem de campos com cobertura do jogo. Manual `docs/interface-v009.md`. Os iniciadores apontam para a ISO v009; alpha imutável e OneDrive somente por pedido.
+- Lote atual `translations/interface-v009.json`, MAP v030, layout v005. Preserva os 613 campos/ocorrências v008 e acrescenta três rótulos rasterizados da tela inicial: Novo jogo, Retomar, Instalar. Total 616, sendo 43 gráficos; não confundir contagem de campos com cobertura do jogo. Manual `docs/historico/interface-v009.md`. Os iniciadores apontam para a ISO v009; alpha imutável e OneDrive somente por pedido.
 - Política opt-in `title-native-raster-v006` e receita `translations/interface-graphics-v006.json` herdam a receita gráfica v005 por hash. Alterar somente pixels x<180,y<72 da textura RTITLE em 0x20; paleta/alpha, header, GANM, hotspots, seleção e demais pixels intactos. Fontes de execução, Satcom e outras texturas preservadas. Não reutilizar esse perfil como fonte geral.
 - `tools/title_native_font.py` recupera treze letras da própria tela; V/J/R são reconstruções explícitas de traços nativos, sem resize. Aparência inspecionada em preview, com validação no PCSX2 pendente. Os três rótulos usam centralização nos recortes originais 180×24, sem modificar as métricas do motor.
 - Consumidores e descritor ELF 0x2641C8 vinculados em `tools/title_graphics.py`. O GANM estático do título tem seis frames e zero animações; +8 é offset da tabela de frames, não stride. Stride 16 provém do shift no leitor de recortes. Não generalizar essa semântica para outros arquivos nem ampliar o parser histórico automaticamente.
@@ -516,14 +526,14 @@ Não iniciar uma tradução em massa antes de validar tecnicamente o processo.
 
 ## Continuidade interface v010 — textos de nomeação
 
-- Lote atual `translations/interface-v010.json`, MAP v030 e layout v005. Preserva os 616 campos/ocorrências v009 e acrescenta quatro literais ELF: cabeçalho e três legendas; total 620. Manual `docs/interface-v010.md`. `Iniciar-Teste.cmd`/`Testar-Interface.cmd` abrem a v010; alias interface-v009 conserva acesso à anterior enquanto existir. Alpha e dez ISOs de trabalho preservadas; OneDrive somente por pedido.
+- Lote atual `translations/interface-v010.json`, MAP v030 e layout v005. Preserva os 616 campos/ocorrências v009 e acrescenta quatro literais ELF: cabeçalho e três legendas; total 620. Manual `docs/historico/interface-v010.md`. `Iniciar-Teste.cmd`/`Testar-Interface.cmd` abrem a v010; alias interface-v009 conserva acesso à anterior enquanto existir. Alpha e dez ISOs de trabalho preservadas; OneDrive somente por pedido.
 - Política opt-in `name-entry-fixed-literals-v001` em `tools/name_entry_text.py`: somente 0x33B3B8 (cabeçalho) e 0x32A310/348/380 (legendas mistas). ELF e quatro janelas de consumidor vinculados por hash. O catálogo ASCII histórico permanece conservador; não liberar bytes nativos em geral.
 - Legendas: editar somente spans ASCII reconhecidos em slots fixos, preencher folga dentro do span com espaços; preservar bytes 81 40, demais espaços, posições, comprimentos e NUL. Traduções INS./SEL./FIM/CANC./APAGAR revisadas. TITLE e BACK permanecem intactos até conferir semântica dos comandos; não adivinhar sair/apagar/tipo. Não editar a tabela de caracteres selecionáveis. Cabeçalho DIGITE SEU NOME preserva o slot/NUL final, com padding zero.
 - O caminho do cabeçalho usa s2 salvo por distância maior que a janela do buscador; encaminha a1 via 0x20A368 para 0x20D608. Os três caminhos de legenda chegam ao mesmo consumidor. Inspeção e hashes não equivalem a execução visual. Próximo passo: esclarecer TITLE/BACK e continuar senha com fonte própria; correio continua pendente. Não repetir o desligamento pontual da rodada anterior.
 
 ## Continuidade interface v011 — R do título e assinatura
 
-- O usuário reprovou o desenho do menu em captura da v010 e pediu “Traduzido por: Kernell Tozi”. A v011 corrige somente o glifo R da família do título e acrescenta essa linha. Não considerar os desenhos v009/v010 visualmente aprovados. `translations/interface-v011.json` preserva todos os textos v010, MAP v030 e layout v005; total 621 campos/ocorrências, sendo 44 gráficos. Manual `docs/interface-v011.md`.
+- O usuário reprovou o desenho do menu em captura da v010 e pediu “Traduzido por: Kernell Tozi”. A v011 corrige somente o glifo R da família do título e acrescenta essa linha. Não considerar os desenhos v009/v010 visualmente aprovados. `translations/interface-v011.json` preserva todos os textos v010, MAP v030 e layout v005; total 621 campos/ocorrências, sendo 44 gráficos. Manual `docs/historico/interface-v011.md`.
 - Política opt-in `title-credit-and-raster-v007` em `tools/title_credit.py`: herda por hash a receita gráfica v006, preserva todos os patches FBS e reorganiza somente os seis frames da textura RTITLE. Mantém tamanho dos arquivos/extents, paleta/alpha, cabeçalho GANM, contagens e código ELF. Esta é uma liberação específica de posições/UV/hotspots dos seis frames; o perfil histórico v006 mantém seus limites anteriores.
 - Retomar passa a 256×128, hotspot 128,12, mantendo o centro e a posição do texto. A região intermediária é transparente; assinatura em x=247..392,y=430..443 no espaço virtual. As imagens de borda/fundo/fade preservam pixels, dimensões e hotspots. Não alterar vídeos ou substituir créditos oficiais. R revisado é opt-in em `title_native_font.alphabet(revised=True)`; receitas antigas conservam o R anterior.
 - Limitação: assinatura pertence ao sprite Retomar e herda sua cor/visibilidade, podendo ficar cinza quando o botão estiver desabilitado. Previews geométricos não incluem o fundo real e não comprovam ausência de sobreposição com créditos oficiais. Exigir conferência visual da linha, estados do botão, bordas e R, sem declarar execução no PCSX2. Não promover esse transporte a repack genérico de atlas.
@@ -531,7 +541,7 @@ Não iniciar uma tradução em massa antes de validar tecnicamente o processo.
 
 ## Continuidade interface v013 — preservar a família do título
 
-- Versão atual: `translations/interface-v013.json`, gráficos v009; 641 campos/ocorrências (44 gráficos), MAP v030 e layout v005. Iniciadores usam `work/interface-v013/MetalSaga-ptbr-interface-v013.iso`. Manual `docs/interface-v013.md`.
+- Versão atual: `translations/interface-v013.json`, gráficos v009; 641 campos/ocorrências (44 gráficos), MAP v030 e layout v005. Iniciadores usam `work/interface-v013/MetalSaga-ptbr-interface-v013.iso`. Manual `docs/historico/interface-v013.md`.
 - A v012 foi reprovada visualmente pelo usuário: Arial Black descaracteriza o título; não reutilizar essa família nos botões. A assinatura GFI também foi reprovada. A captura v012 confirma sua exibição, sem aprovar aparência.
 - `tools/title_authentic.py` preserva as letras nativas byte a byte e reconstrói somente V/J/R de traços originais. Um pixel entre células, nenhuma escala horizontal; NOVO JOGO usa 197 px dentro da borda. Frames 0/2 passam a 228×24, hotspot 114,12. Assinatura usa Arial Rounded MT Bold 14 px, contorno 1 px, fonte instalada e máscara vinculadas por hash. É aproximação aos créditos, não identificação da fonte oficial. Não versionar fontes/atlas/imagens.
 - Ausência do crédito v011: a rotina ELF 0x393A0 usa 306+42*i para duas opções, levando a assinatura a y=448. Duas constantes normalizam esse caso para 296+34*i, igual ao menu de três opções; este permanece intacto. Crédito v013 em y=428..443. Ele ainda herda cor/visibilidade de Retomar e pode ficar cinza quando desabilitado; não declarar independência de cor resolvida.
@@ -541,26 +551,26 @@ Não iniciar uma tradução em massa antes de validar tecnicamente o processo.
 
 ## Arte completa do título — proposta v001
 
-- O usuário pediu desenhar novas letras/palavras antes da aplicação, após identificar os remendos da v013. Proposta em `docs/arte-titulo-v001.md` e `reports/title-wordart-v001.json`: palavras completas geradas por image_gen a partir da referência original, sem colagem de glifos. Master/PNGs editáveis/pacote em `work/title-wordart-v001/`, fora do Git.
+- O usuário pediu desenhar novas letras/palavras antes da aplicação, após identificar os remendos da v013. Proposta em `docs/historico/arte-titulo-v001.md` e `reports/title-wordart-v001.json`: palavras completas geradas por image_gen a partir da referência original, sem colagem de glifos. Master/PNGs editáveis/pacote em `work/title-wordart-v001/`, fora do Git.
 - `tools/prepare_title_wordart.py` prepara três linhas em células 228×24, proporções uniformes, corpo branco 16 px e paleta original preservada. PNG indexado usa alpha bruto PS2; usar o preview normalizado para avaliar a transparência em editores comuns. Quatro testes de preparação passaram.
 - Esta é proposta artística, não fonte completa, reinserção ou teste no PCSX2. Nenhuma ISO foi criada/modificada; iniciadores continuam v013. Não promover a arte automaticamente a aprovada. Preservar o master local e seu hash; a preparação posterior é local e não usa IA/APIs.
 
 ## Interface v014 — aplicação da arte aprovada
 
-- O usuário aprovou explicitamente a proposta v001 e autorizou aplicar. Versão atual: `translations/interface-v014.json`, gráficos v010; iniciadores apontam para `work/interface-v014/MetalSaga-ptbr-interface-v014.iso`. Manual `docs/interface-v014.md`. A aprovação é da arte; a aparência desta ISO no PCSX2 continua pendente de teste manual.
+- O usuário aprovou explicitamente a proposta v001 e autorizou aplicar. Versão atual: `translations/interface-v014.json`, gráficos v010; iniciadores apontam para `work/interface-v014/MetalSaga-ptbr-interface-v014.iso`. Manual `docs/historico/interface-v014.md`. A aprovação é da arte; a aparência desta ISO no PCSX2 continua pendente de teste manual.
 - `tools/title_wordart.py` aplica somente os três PNGs completos preparados, com hashes de arquivos/índices, ordem, dimensão P 228×24 e paleta RGB/alpha originais vinculados. Não redesenhar ou gerar outra imagem silenciosamente. Assets aprovados permanecem em `work/title-wordart-v001/`; conservar master e pacote para reprodução local.
 - Única mudança frente à v013: pixels das três palavras em RTITLE. Frames/hotspots, assinatura, borda/fundo/fade, ELF, fontes, diálogos e demais textos permanecem idênticos. Células em (0,0), (14,128), (0,24); mudança fora dessas áreas é recusada. A assinatura ainda acompanha a cor de Retomar.
 - Continuam 641 ocorrências de interface, MAP v030 e layout v005, sem novas traduções nesta rodada. Preservar alpha/dez ISOs; sem cópia OneDrive, navegação automática ou desligamento.
 
 ## Próxima prioridade — personagem e lojas
 
-- Planejamento atual em `docs/proximas-etapas-interface.md`: fechar lacunas de personagem/inventário/equipamentos, depois lojas/serviços, veículos/batalha e demais interfaces frequentes. Tabelas de nomes/descrições de itens vêm depois; fragmentos MAP ficam por último. Defeitos que impeçam uso de menus/transações/progressão têm precedência.
+- Planejamento atual em `docs/historico/proximas-etapas-interface.md`: fechar lacunas de personagem/inventário/equipamentos, depois lojas/serviços, veículos/batalha e demais interfaces frequentes. Tabelas de nomes/descrições de itens vêm depois; fragmentos MAP ficam por último. Defeitos que impeçam uso de menus/transações/progressão têm precedência.
 - Já existem campos traduzidos nesses conjuntos; auditar receitas e catálogo por tela antes de acrescentar. Não declarar cobertura completa por grupo/contagem nem retraduzir o que já está pronto. Primeiro lote amplo pode reunir personagem/equipamentos e campos comuns de lojas cujo formato já seja comprovado.
 - Esta rodada apenas documentou a ordem, sem traduções ou ISO nova. Continuar com lotes amplos, ferramentas locais, nomes protegidos e uma imagem consolidada por rodada relevante; testes visuais agrupados pelo usuário.
 
 ## Levantamento único — interface S_PACK
 
-- `tools/plan_interface_menus.py` atualiza somente `work/planejamento-interface.json`, sem saídas por data. Evidências/resultados em `docs/proximas-etapas-interface.md`; seis testes em `tests/test_menu_planning.py`. Reduzir arquivos intermediários nas próximas rodadas, preservando receitas históricas, evidências e recuperação.
+- `tools/plan_interface_menus.py` atualiza somente `work/planejamento-interface.json`, sem saídas por data. Evidências/resultados em `docs/historico/proximas-etapas-interface.md`; seis testes em `tests/test_menu_planning.py`. Reduzir arquivos intermediários nas próximas rodadas, preservando receitas históricas, evidências e recuperação.
 - Tabela UI em S_PACK: SDA 0x35000, entrada 0 em 0x35070, tamanho 0x2000, count 378, offsets relativos e cabeçalho 0x5EC. São 317 alvos únicos, 61 aliases, 315 ASCII e dois nativos (826E/8277). Todos continuam identificados mas não editáveis até provar leitor/buffers/consumidores. Os 11 bytes não ocupados não são capacidade autorizada. Preservar todos os IDs/aliases, NULs e bytes originais; não confundir os códigos nativos com extensão PT-BR.
 - Prioridade técnica agora: tabela de interface S_PACK para inventário e lojas/serviços; tabelas gerais de itens continuam posteriores. Mensagem 0x35CE7 contém composição `%screased` e exige revisão dos argumentos/gramática além dos tokens. Não liberar repack por semelhança com outros formatos.
 - Literal multilinha de personagem em ELF 0x32B6A0 (51 bytes), referência candidata 0x118A20/0x118A28: identificado, sem política de edição. Não relaxar catálogo/regex. Levantamento cruza 4.299 campos ELF (4.297+2), com 298 já traduzidos; 22 candidatos de referência a revisar e 23 bloqueados não equivalem a strings aprovadas ou telas completas.
@@ -568,7 +578,7 @@ Não iniciar uma tradução em massa antes de validar tecnicamente o processo.
 
 ## Interface v015 — lote consolidado de inventário e lojas
 
-- Atual: `translations/interface-v015.json`, sobre MAP v030/layout v005 e arte v014. Iniciadores usam `work/interface-v015/MetalSaga-ptbr-interface-v015.iso`. Acrescenta 278 textos únicos da UI S_PACK (333 IDs) e um formato ELF de personagem: 920 campos/ocorrências acumulados. Manual `docs/interface-v015.md`, único relatório resumido `reports/interface-v015.json`.
+- Atual: `translations/interface-v015.json`, sobre MAP v030/layout v005 e arte v014. Iniciadores usam `work/interface-v015/MetalSaga-ptbr-interface-v015.iso`. Acrescenta 278 textos únicos da UI S_PACK (333 IDs) e um formato ELF de personagem: 920 campos/ocorrências acumulados. Manual `docs/historico/interface-v015.md`, único relatório resumido `reports/interface-v015.json`.
 - Opt-in `spack-ui-counted-alias-preserving-repack-v001` em `tools/spack_ui.py`: somente 0x35070..0x37070, mesmo tamanho de 8.192 bytes, 378 IDs, 317 alvos, 61 aliases preservados. Offsets relativos são reconstruídos dentro da tabela; SDA pai, arquivo/extents e outros recursos imutáveis. Resultado ocupa 7.956 bytes. Hashes de origem, janelas de instruções, controles printf/pipes, prefixo `%%I%02d%s`, números e espaços de concatenação vinculados. Guarda por entrada `max(original,31)` é conservadora, não prova geral de buffer. Não liberar outras tabelas S_PACK por semelhança.
 - A carga da entrada raiz 1/SDA interna 0 e o ponteiro VA 0x475B18 foram rastreados. Probes de instruções originais verificam os 378 IDs, aliases e contador de comprimento; o caminho comum observado aloca pelo comprimento e converte pipe para LF. Isso não executa alocador/I/O/GPU nem comprova todos os consumidores. A v015 aguarda teste manual no PCSX2; não navegar autonomamente.
 - 39 alvos permanecem preservados: nomes/termos, símbolos/valores estáveis, nativos 826E/8277, marcador e composição `%screased` com `in`/`de`. Não traduzir os três componentes por substituição simples. Grand Master e Rent-a-Tank conservam proteção nominal; Drive acompanha tutoriais existentes. Tabelas gerais de nomes/descrições de itens não foram alteradas.
@@ -578,7 +588,7 @@ Não iniciar uma tradução em massa antes de validar tecnicamente o processo.
 
 ## Interface v016 — correio Satcom e procurados
 
-- Atual: `translations/interface-v016.json`, manual `docs/interface-v016.md`, relatório consolidado `reports/interface-v016.json`. Preserva integralmente a v015, MAP v030/layout v005 e arte v014. Acrescenta 119 campos: 41 corpos e 38 assuntos de mensagens, mais 40 descrições de procurados. Total 1.039 ocorrências de interface. Iniciadores apontam para `work/interface-v016/MetalSaga-ptbr-interface-v016.iso`.
+- Atual: `translations/interface-v016.json`, manual `docs/historico/interface-v016.md`, relatório consolidado `reports/interface-v016.json`. Preserva integralmente a v015, MAP v030/layout v005 e arte v014. Acrescenta 119 campos: 41 corpos e 38 assuntos de mensagens, mais 40 descrições de procurados. Total 1.039 ocorrências de interface. Iniciadores apontam para `work/interface-v016/MetalSaga-ptbr-interface-v016.iso`.
 - Política opt-in `spack-satcom-mail-wanted-bounded-v001`, em `tools/spack_satcom.py`. Somente entradas 13/14 do SDA S_PACK em 0x35000: mail 0x86700/0x1F10/count41, wanted 0x88610/0x1960/count40. Tabelas/offsets/limites de registros imutáveis; nenhum crescimento de campo frente à origem. Não liberar outros recursos por semelhança.
 - Mensagem: metadados de quatro bytes, remetente/assunto/corpo NUL. Assunto e corpo podem ser recompostos dentro do próprio registro porque o getter 0x71AE0..0x71B6C percorre os dois NULs por strlen e devolve ponteiros; manter remetente e cauda. O último registro possui `00 00 00 C1` opaco: posição e bytes preservados, sem usar como capacidade. Não interpretar metadados 0–3 como personagem/estado canônico.
 - Procurado: preservar primeiros 44 bytes (metadados, nome e seu padding); editar somente descrição em +44, dentro do comprimento original. Recompensas e nomes intactos. Remetentes genéricos também permanecem em inglês nesta política, além dos nomes próprios; não afirmar que todos os rótulos do correio estão traduzidos.
@@ -591,7 +601,7 @@ Não iniciar uma tradução em massa antes de validar tecnicamente o processo.
 
 - Por novo pedido do usuário, manter **cinco**, não dez, ISOs de trabalho em work/. Esta regra substitui os limites anteriores; alpha permanente em dist/ continua protegida e fora da fila. `tools/iso_retention.py` aplica limite padrão/máximo 5. Não apagar originais, BIOS, saves, anexos, recursos gráficos aprovados, receitas ou recuperação pendente.
 - Permanecem somente cinco CMD na raiz: Iniciar-Teste, Preparar-Interface, Extrair-Dialogos, Reinserir-Dialogos e Auditar-Traducao. Dez wrappers duplicados/experimentais foram removidos; seus scripts e documentação histórica continuam reproduzíveis. Referências históricas aos CMD removidos não indicam iniciadores atuais. README atualizado explica o uso.
-- Atual: `translations/interface-v017.json`, manual `docs/interface-v017.md`. Acrescenta 114 descrições de equipamentos, usadas por 126 IDs, sobre toda a v016 intacta. Total 1.153 campos/ocorrências de interface; MAP v030/layout v005 e arte v014 intactos. Não traduz nomes de itens. Validação visual pendente do usuário.
+- Atual: `translations/interface-v017.json`, manual `docs/historico/interface-v017.md`. Acrescenta 114 descrições de equipamentos, usadas por 126 IDs, sobre toda a v016 intacta. Total 1.153 campos/ocorrências de interface; MAP v030/layout v005 e arte v014 intactos. Não traduz nomes de itens. Validação visual pendente do usuário.
 - Política `spack-item-description-original-slots-v001`: SDA raiz 0 → 0x800; registros de itens na entrada 0, 0x820, 1.349 × 128 bytes; pool na entrada 1, 0x2AAA0/0x4EC0, strings NUL variáveis. Offset de descrição em item +24; 927 referências para 567 alvos. Nomes/atributos/registros e offsets permanecem imutáveis. Não presumir slots de 64 bytes ou confundir com tabela em 0x37070.
 - Somente textos ASCII de origem, sem variáveis, dentro do comprimento original; fonte PT-BR compatível, mesmos números/linhas/máximo de colunas. Hashes do ELF/S_PACK/pool/texto e todos os registros compartilhados vinculados. Não expandir slots, liberar bytes nativos ou atualizar referências por semelhança.
 - Inicializador 0x70A68..0x70B98 e consumidor 0x118CB4..0x118CD0 conferidos; probe executa apenas encaminhamento 0x118CC4..0x118CD0, getters SDA e contador limitado, sem renderização/PCSX2. Não declarar menu completo emulado.
@@ -600,7 +610,7 @@ Não iniciar uma tradução em massa antes de validar tecnicamente o processo.
 
 ## Interface v018 — revisão ampla do pool de descrições
 
-- Atual: `translations/interface-v018.json`, manual `docs/interface-v018.md`, relatório único `reports/interface-v018.json`. Acrescenta 239 descrições à v017 sem alterar suas 114 anteriores. Total 353 descrições, usadas por 602 IDs; 1.392 campos de interface. Nomes, atributos, preços e dados de itens intactos; MAP v030, layout v005 e arte v014 preservados.
+- Atual: `translations/interface-v018.json`, manual `docs/historico/interface-v018.md`, relatório único `reports/interface-v018.json`. Acrescenta 239 descrições à v017 sem alterar suas 114 anteriores. Total 353 descrições, usadas por 602 IDs; 1.392 campos de interface. Nomes, atributos, preços e dados de itens intactos; MAP v030, layout v005 e arte v014 preservados.
 - Os 567 alvos do pool receberam propostas/revisão inicial: 353 aprovados binariamente, 212 adiados por espaço/linhas, um por controle e um marcador ??? preservado. Não há alvos não revistos nesse catálogo; isso não significa catálogo completo do jogo, aprovação editorial final ou teste visual realizado. As 61 pendências anteriores não foram retomadas nesta rodada.
 - Perfil binário continua `spack-item-description-original-slots-v001`, sem repack, referências novas ou crescimento. A opção `item-description-unique-name-references-v002` valida nomes únicos citados em componentes/projetos. Receitas anteriores não ativam a opção retroativamente. Preservar também MAIN/SUB/SE, C Unit, Max Load e HP/SP.
 - `tools/prepare_item_batch.py` prepara textos Unicode explicitamente revistos, sem IA/API/rede ou edição binária. Faz quebras entre palavras, preserva aprovados e arquiva recusados na mesma receita. Saída nova apenas; `--resume-deferred` autoriza somente reavaliar IDs pendentes explicitamente listados, nunca sobrescrever aprovados/preservados. A ferramenta não traduz nem libera formatos.
@@ -611,7 +621,7 @@ Não iniciar uma tradução em massa antes de validar tecnicamente o processo.
 
 ## Interface v019 — recuperação ampla de adiamentos
 
-- Atual: `translations/interface-v019.json`, manual `docs/interface-v019.md`, relatório único `reports/interface-v019.json`. Recupera 142 descrições antes adiadas, usadas por 230 IDs. São 495/567 descrições traduzidas (832 IDs) e 1.534 campos de interface; toda v018, MAP v030, layout v005 e arte v014 preservados.
+- Atual: `translations/interface-v019.json`, manual `docs/historico/interface-v019.md`, relatório único `reports/interface-v019.json`. Recupera 142 descrições antes adiadas, usadas por 230 IDs. São 495/567 descrições traduzidas (832 IDs) e 1.534 campos de interface; toda v018, MAP v030, layout v005 e arte v014 preservados.
 - Mantém a política `spack-item-description-original-slots-v001` sem relaxamento. Não há repack, novas referências ou expansão. Restam 70 adiamentos de espaço, um percentual bloqueado e um marcador preservado. Esses 71 adiamentos mantêm integralmente os dados e propostas da v018; não arquivar tentativas encurtadas que percam efeitos, categorias ou preposições de nomes de armas.
 - `diagnose_budget` no preparador e no planejador existente separa excesso de bytes, quebra entre palavras, linhas, colunas, controles e glifos. As restrições podem se sobrepor; não somar como textos distintos. Saída continua no mesmo `work/planejamento-interface.json`. Ajuste de orçamento não comprova semântica, largura em pixels ou edição autorizada.
 - Iniciadores apontam para `work/interface-v019/MetalSaga-ptbr-interface-v019.iso`. 117 testes de interface, seis de planejamento, cinco de retenção e três de alpha passaram (131 distintos). Delta integral v018→v019: 4.702 bytes somente em 142 intervalos, diretório e demais bytes idênticos. Não declarar teste PCSX2: usuário verifica visualmente em partida normal.
@@ -619,7 +629,7 @@ Não iniciar uma tradução em massa antes de validar tecnicamente o processo.
 
 ## Interface v020 — três blocos, nomes genéricos e composição
 
-- Atual: `translations/interface-v020.json`, manual `docs/interface-v020.md`, relatório único `reports/interface-v020.json`. Acrescenta 238 campos/ocorrências em uma imagem: 189 nomes genéricos/habilidades (183 rótulos distintos), 41 descrições retomadas e oito campos de interface. Total 1.772; MAP v030, layout v005 e arte v014 mantidos. São 536/567 descrições traduzidas, usadas por 883 IDs; 29 adiamentos de espaço, um percentual bloqueado e um marcador preservado.
+- Atual: `translations/interface-v020.json`, manual `docs/historico/interface-v020.md`, relatório único `reports/interface-v020.json`. Acrescenta 238 campos/ocorrências em uma imagem: 189 nomes genéricos/habilidades (183 rótulos distintos), 41 descrições retomadas e oito campos de interface. Total 1.772; MAP v030, layout v005 e arte v014 mantidos. São 536/567 descrições traduzidas, usadas por 883 IDs; 29 adiamentos de espaço, um percentual bloqueado e um marcador preservado.
 - `spack-reviewed-generic-item-names-original-slots-v001` em `tools/item_names.py`: 1.349 registros ×128 em 0x820, nome NUL antes de +24, offsets/atributos/IDs intactos. O maior nome original tem 16 bytes; a janela de 24 não autoriza crescimento. Cada alvo respeita o próprio comprimento original. Fonte/código/SDA/extents não crescem. Preservar armas humanas, motores/C Units, LOVE machine, componentes e nomes únicos; não promover os 239 nomes pendentes automaticamente.
 - Getter 0x6D938..0x6D950 executado em memória sintética para todos os 1.349 IDs, retornando base 0x475AE8 + ID×128; consumidor 0x1B34D0..0x1B3530 encaminha nome ao texto em VA 0x2967C8 (arquivo 0x1977C8). Ordenação 0x705A8..0x70610 usa nomes: ordem alfabética pode mudar. Isto não prova todos os consumidores nem executa o PS2. Rótulos iguais nessa tabela têm tradução idêntica em todos os IDs.
 - Validar marcadores EX/I/II/III no Unicode, nunca nos bytes GFI: um byte de ô parece ASCII I. Regressão explícita com Maiô. Não remover acentos nem ampliar o repertório silenciosamente. Ó/Â e a proteção contextual de Fang seguem entre as recusas das propostas de nomes; resolver com políticas específicas.
@@ -630,7 +640,7 @@ Não iniciar uma tradução em massa antes de validar tecnicamente o processo.
 
 ## Interface v021 — teto observado de nomes e instalação
 
-- Atual: `translations/interface-v021.json`, manual `docs/interface-v021.md`, relatório único `reports/interface-v021.json`. São 285 ocorrências novas: 268 nomes (37 equipamentos, 105 consumíveis/materiais, 56 móveis/acessórios, 51 habilidades, 19 objetos genéricos) e 17 mensagens de sistema. Total 2.057; 457 nomes traduzidos, 536 descrições/883 IDs e MAP v030 mantidos. Fontes/layout v005 e arte v014 intactos.
+- Atual: `translations/interface-v021.json`, manual `docs/historico/interface-v021.md`, relatório único `reports/interface-v021.json`. São 285 ocorrências novas: 268 nomes (37 equipamentos, 105 consumíveis/materiais, 56 móveis/acessórios, 51 habilidades, 19 objetos genéricos) e 17 mensagens de sistema. Total 2.057; 457 nomes traduzidos, 536 descrições/883 IDs e MAP v030 mantidos. Fontes/layout v005 e arte v014 intactos.
 - Novo opt-in `spack-reviewed-generic-names-observed-ceiling-v002`: teto de 16 bytes mais NUL, máximo original testemunhado no ID 954; todos os tails originais até +24 são zero. Encaminhamento comum 0x1B34EC..0x1B3504 até VA 0x2967C8 e desenho 0x1977C8..0x197910 vinculados por hash. Getter e encaminhamento executados para todos os 1.349 índices em RAM sintética, sem invocar formatação/GPU. Não alegar todos os consumidores ou largura visual comprovados.
 - Os bytes +17..+127 permanecem intactos em todos os registros; 264 nomes novos usam preenchimento do próprio campo. Não expandir para 17..23 bytes ou para outra string. O perfil histórico v001 mantém o próprio comprimento original e rejeita a opção nova. Perfis/receitas anteriores continuam reproduzíveis e seus patches idênticos. Aliases protegidos e nomes únicos permanecem bloqueados; os aliases editáveis mantêm a mesma tradução em todos os IDs.
 - 47 propostas de nomes seguem pendentes. Preservar seus motivos/hashes históricos; `current_validation` do planejador é diagnóstico individual, não autorização. Quatro passam nas guardas individuais mas dependem de revisão editorial/aliases (Sugar Pill, Dance Earrings, Dance Shoes, Grenade Gun). Não promover automaticamente nem remover proteção de Repair Kit/Fang/Bus Stop Sign para caber. Ó/Í ainda não foram liberados no repertório.
@@ -642,21 +652,21 @@ Não iniciar uma tradução em massa antes de validar tecnicamente o processo.
 
 ## Interface v022 — uma frente de equipamentos
 
-Atual: `translations/interface-v022.json`, manual `docs/interface-v022.md`, relatório `reports/interface-v022.json`. Acrescenta somente 20 nomes de equipamentos/proteções, incluindo nove trajes caninos LV1..LV9; siglas CVC/BDU e Bio preservadas. São 477 nomes/462 rótulos e 2.077 campos de interface. Retoma explicitamente IDs 141 e 187; ledger com 523 selecionados, 477 aceitos, 45 pendentes e um preservado. Demais propostas, todos os 457 nomes anteriores e seus patches permanecem idênticos.
+Atual: `translations/interface-v022.json`, manual `docs/historico/interface-v022.md`, relatório `reports/interface-v022.json`. Acrescenta somente 20 nomes de equipamentos/proteções, incluindo nove trajes caninos LV1..LV9; siglas CVC/BDU e Bio preservadas. São 477 nomes/462 rótulos e 2.077 campos de interface. Retoma explicitamente IDs 141 e 187; ledger com 523 selecionados, 477 aceitos, 45 pendentes e um preservado. Demais propostas, todos os 457 nomes anteriores e seus patches permanecem idênticos.
 
 Mantém teto v002 de 16 bytes, MAP v030, layout v005, arte v014 e 536 descrições/883 referências. Não ampliar nomes únicos, fontes ou controles para caber. Passaram 26 testes distintos; comparação integral v021→v022: 270 bytes diferentes somente nos 20 intervalos autorizados, diretório e demais bytes idênticos. SHA-256 da ISO: `f0d33e8574cdbfee95d349d88a66353ee1292e067a3d5d05bedb6aff4a483230`. Nenhuma execução PCSX2. Iniciador aponta para `work/interface-v022/MetalSaga-ptbr-interface-v022.iso`; cinco ISOs de trabalho e alpha protegida. OneDrive/desligamento só por novo pedido. Próximos bloqueios: nomes que ainda excedem o teto, descrições sem espaço e TITLE/BACK sem semântica comprovada.
 
 
 ## Interface v023 — consumíveis/materiais e móveis/acessórios
 
-Atual: `translations/interface-v023.json`, manual `docs/interface-v023.md`, relatório `reports/interface-v023.json`. Duas frentes: nove ocorrências de consumíveis/materiais e sete de móveis/acessórios. São 493 nomes/477 rótulos e 2.093 campos de interface. Retomados explicitamente IDs 331, 352, 354, 355, 372, 373, 385, 433, 449, 451, 727 e 747; quatro IDs novos 374/619/774/782. Ledger: 527 selecionados, 493 aceitos, 33 pendentes, um preservado. Dados dos outros adiamentos e 477 nomes anteriores/patches intactos. Os aliases Petrol Bomb 354/373 mantêm tradução igual.
+Atual: `translations/interface-v023.json`, manual `docs/historico/interface-v023.md`, relatório `reports/interface-v023.json`. Duas frentes: nove ocorrências de consumíveis/materiais e sete de móveis/acessórios. São 493 nomes/477 rótulos e 2.093 campos de interface. Retomados explicitamente IDs 331, 352, 354, 355, 372, 373, 385, 433, 449, 451, 727 e 747; quatro IDs novos 374/619/774/782. Ledger: 527 selecionados, 493 aceitos, 33 pendentes, um preservado. Dados dos outros adiamentos e 477 nomes anteriores/patches intactos. Os aliases Petrol Bomb 354/373 mantêm tradução igual.
 
 Teto de nomes v002, fontes/layout v005, MAP v030, arte v014, 536 descrições/883 IDs mantidos. Passaram 26 testes distintos. Delta integral v022→v023: 204 bytes em 16 intervalos autorizados; demais bytes/diretório idênticos. Iniciador usa `work/interface-v023/MetalSaga-ptbr-interface-v023.iso`; teste visual pendente, sem execução PCSX2. Cinco ISOs e alpha protegida; OneDrive/desligamento só por novo pedido. Próximos bloqueios continuam nomes sem redação natural dentro do teto, descrições sem espaço e TITLE/BACK; não liberar controles/fontes/proteções por conveniência.
 
 
 ## Interface v024 — continuação regular de itens e habilidades
 
-Atual: `translations/interface-v024.json`, manual `docs/interface-v024.md`, relatório `reports/interface-v024.json`. Acrescenta seis nomes (861, 899, 1015, 1043–1045) e retoma cinco descrições (003bb, 0049e, 0310c, 04e00, 04e5a) pelo preparador com resume_deferred explícito. São 499 nomes/483 rótulos, 541 descrições/889 IDs e 2.104 campos de interface. Os 493 nomes e 536 descrições anteriores e seus patches permanecem idênticos.
+Atual: `translations/interface-v024.json`, manual `docs/historico/interface-v024.md`, relatório `reports/interface-v024.json`. Acrescenta seis nomes (861, 899, 1015, 1043–1045) e retoma cinco descrições (003bb, 0049e, 0310c, 04e00, 04e5a) pelo preparador com resume_deferred explícito. São 499 nomes/483 rótulos, 541 descrições/889 IDs e 2.104 campos de interface. Os 493 nomes e 536 descrições anteriores e seus patches permanecem idênticos.
 
 Ledger de nomes: 532 selecionados, 499 aceitos, 32 pendentes e um preservado; somente 861 retomado, cinco seleções novas. Descrições: 24 pendências de espaço, uma de controle 80%% e um marcador preservado. Hawk Eye 590/877 continua original por alias com componente protegido. Não quebrar a igualdade entre aliases nem liberar o componente para traduzir a habilidade. Manter efeitos, perfis de slots/teto v002, fontes/layout v005, MAP v030 e arte v014.
 
@@ -665,7 +675,7 @@ Passaram 41 testes distintos (cinco do lote, 21 de descrições/preparação, se
 
 ## Interface v025 — dezessete nomes, com identificadores preservados
 
-Atual: `translations/interface-v025.json`, manual `docs/interface-v025.md`, relatório `reports/interface-v025.json`. Acrescenta 17 nomes: nove equipamentos, dois acessórios/decorativos, dois componentes genéricos e quatro habilidades. Preservar Kevy/Kaiser/Saratoga/Ali Baba/AAP; foram traduzidas somente designações genéricas. Clay Icon é Imagem de barro, distinto da Figura de barro 459. Revival Keg 870–873 é Barril vital 1..4, distinto de Medicine Keg/Barril de cura 866–869. Não unificar essas séries ou inferir novos efeitos.
+Atual: `translations/interface-v025.json`, manual `docs/historico/interface-v025.md`, relatório `reports/interface-v025.json`. Acrescenta 17 nomes: nove equipamentos, dois acessórios/decorativos, dois componentes genéricos e quatro habilidades. Preservar Kevy/Kaiser/Saratoga/Ali Baba/AAP; foram traduzidas somente designações genéricas. Clay Icon é Imagem de barro, distinto da Figura de barro 459. Revival Keg 870–873 é Barril vital 1..4, distinto de Medicine Keg/Barril de cura 866–869. Não unificar essas séries ou inferir novos efeitos.
 
 São 516 nomes/500 rótulos e 2.121 campos; 541 descrições/889 IDs, MAP v030, layout v005 e arte v014 mantidos. Ledger: 540 selecionados, 516 aceitos, 23 pendentes, um preservado. Nove retomadas explícitas: 179/441/460/646/647/870–873; oito seleções novas. Demais dados e todos os 499 nomes anteriores/patches intactos. Mantém teto v002 de 16 bytes, sem novos glifos, repack ou controles.
 
@@ -676,12 +686,12 @@ Iniciador usa `work/interface-v025/MetalSaga-ptbr-interface-v025.iso`; visual pe
 
 ## Planejamento após v025
 
-Consultar `docs/proximos-passos-v025.md` e `reports/progresso-v025.json`. Planejamento somente, sem nova tradução/ISO: a base continua v025. MAP 5892/7231 (81,48%), descrições 541/567 (95,41%), nomes fora das categorias protegidas 516/565 (91,33%); não chamar essas métricas de porcentagem de todo o jogo. Restam 23 propostas nominais e 26 nomes não revisados, nem todos a traduzir; 24 descrições de espaço, uma de controle e um marcador preservado. Próximo reforço planejado: hash/tamanho/journal antes de abrir/entregar a ISO; ainda não implementado nesta rodada. Depois revisar nomes, provar capacidade/consumidores, fechar lacunas de interface e só então fragmentos MAP. Evitar repetir tentativas curtas improdutivas ou forçar 15 nomes quando a decisão correta for preservar.
+Consultar `docs/historico/proximos-passos-v025.md` e `reports/progresso-v025.json`. Planejamento somente, sem nova tradução/ISO: a base continua v025. MAP 5892/7231 (81,48%), descrições 541/567 (95,41%), nomes fora das categorias protegidas 516/565 (91,33%); não chamar essas métricas de porcentagem de todo o jogo. Restam 23 propostas nominais e 26 nomes não revisados, nem todos a traduzir; 24 descrições de espaço, uma de controle e um marcador preservado. Próximo reforço planejado: hash/tamanho/journal antes de abrir/entregar a ISO; ainda não implementado nesta rodada. Depois revisar nomes, provar capacidade/consumidores, fechar lacunas de interface e só então fragmentos MAP. Evitar repetir tentativas curtas improdutivas ou forçar 15 nomes quando a decisão correta for preservar.
 
 
 ## Interface v026 — expansão de batalha e interações
 
-Atual: `translations/interface-v026.json`, manual `docs/interface-v026.md`, relatório único `reports/interface-v026.json`. Acrescenta 1.298 campos/ocorrências: 679 ações, 248 dicas de análise, 72 nomes genéricos de inimigos, 149 reações de itens e 150 textos de bares. São 849 payloads PT-BR distintos novos e 3.419 campos acumulados. Referência numérica: maior ganho anterior de 647 registros MAP (v019), meta 1.294; não confundir campos/ocorrências com palavras, tempo ou 1.298 novas falas MAP. Compartilhamentos físicos dos pools são contados uma vez.
+Atual: `translations/interface-v026.json`, manual `docs/historico/interface-v026.md`, relatório único `reports/interface-v026.json`. Acrescenta 1.298 campos/ocorrências: 679 ações, 248 dicas de análise, 72 nomes genéricos de inimigos, 149 reações de itens e 150 textos de bares. São 849 payloads PT-BR distintos novos e 3.419 campos acumulados. Referência numérica: maior ganho anterior de 647 registros MAP (v019), meta 1.294; não confundir campos/ocorrências com palavras, tempo ou 1.298 novas falas MAP. Compartilhamentos físicos dos pools são contados uma vez.
 
 `spack-battle-labels-and-analysis-hints-fixed-fields-v001`: S_PACK ações 0x37070, 967×228, campo inicial 32 com alvo até 18 bytes (máximo observado incluindo nativos; ASCII original até 16); inimigos 0x6CDB0, 261×276, nome em +0/24 até 16 bytes, dica +232/44 até 43 bytes/duas linhas/19 caracteres por linha. Lista explícita de IDs genéricos; Wanted, personagens, nomes distintivos, nativos e demais IDs protegidos. Preservar atributos e trailer opaco de 12 bytes. Aliases de itens exigem redação já aprovada; MAIN/SUB/SE, Marceau e Muscle mantidos. Ponteiros/encaminhamentos foram executados em RAM sintética, não formatador/GPU/jogo.
 
@@ -696,7 +706,7 @@ Validação: 215 testes distintos aprovados (194 de interface, sete preflight, s
 
 ## Continuidade interface v028 — descrições conhecidas concluídas
 
-Atual: `translations/interface-v028.json`, manual `docs/interface-v028.md`, relatório `reports/interface-v028.json`. A receita intermediária v027 recupera 24 descrições de espaço; v028 acrescenta a descrição 80%% e dois literais ELF (Pelo no status canino e erro de leitura de pintura). Somente uma ISO nova, v028. São 27 campos novos, 3.446 acumulados; 566/567 descrições (99,82%), usadas por 925 IDs. O marcador ??? (dois IDs) permanece intacto; zero descrições pendentes nesse catálogo, sem comprovar todos os textos do jogo descobertos. MAP v030 5892/123 adiados, 516 nomes traduzidos/25 pendentes, batalha/bares, layout v005 e arte v014 mantidos.
+Atual: `translations/interface-v028.json`, manual `docs/historico/interface-v028.md`, relatório `reports/interface-v028.json`. A receita intermediária v027 recupera 24 descrições de espaço; v028 acrescenta a descrição 80%% e dois literais ELF (Pelo no status canino e erro de leitura de pintura). Somente uma ISO nova, v028. São 27 campos novos, 3.446 acumulados; 566/567 descrições (99,82%), usadas por 925 IDs. O marcador ??? (dois IDs) permanece intacto; zero descrições pendentes nesse catálogo, sem comprovar todos os textos do jogo descobertos. MAP v030 5892/123 adiados, 516 nomes traduzidos/25 pendentes, batalha/bares, layout v005 e arte v014 mantidos.
 
 `spack-item-description-original-pool-repack-v002`, em tools/description_pool.py, é opt-in. Reorganiza somente 0x2AAA0/20160 de S_PACK e atualiza u32 +24 dos registros de 128 bytes em 0x820. Preservar nomes +0..23, atributos +28..127, sentinelas FFFFFFFF, SDA/extents e aliases. São 567 alvos/927 referências; 926 ponteiros mudam, primeiro mantém zero. Usados 18425 bytes, 1735 livres. Toda fonte vinculada por hash; reconstrução original byte a byte. IDs continuam os offsets ORIGINAIS; planejador acrescenta destino relativo sem renomear IDs por offsets novos. Não inferir capacidade de outro recurso.
 
@@ -713,7 +723,7 @@ Próximos alvos: nomes ainda bloqueados por 16 bytes/glifos/identificadores, TIT
 
 ## Continuidade interface v029 — senha gráfica e comando BACK
 
-Atual: `translations/interface-v029.json`, manual `docs/interface-v029.md`, relatório `reports/interface-v029.json`. Três campos gráficos novos: DESTRAVAR/TRAVAR/SAIR no painel de senha; BACK recebe VOL. nos três slots de legenda de entrada de nomes. Estes slots já pertencem a registros traduzidos: não contar revisão como novos registros. Total 3449 campos. Descrições 566/925 referências, nomes 516/25 pendentes, MAP v030 5892/123 adiados, layout v005, arte v014 e todos os textos anteriores preservados. Uma ISO consolidada, cinco ISOs de trabalho e alpha permanente protegida.
+Atual: `translations/interface-v029.json`, manual `docs/historico/interface-v029.md`, relatório `reports/interface-v029.json`. Três campos gráficos novos: DESTRAVAR/TRAVAR/SAIR no painel de senha; BACK recebe VOL. nos três slots de legenda de entrada de nomes. Estes slots já pertencem a registros traduzidos: não contar revisão como novos registros. Total 3449 campos. Descrições 566/925 referências, nomes 516/25 pendentes, MAP v030 5892/123 adiados, layout v005, arte v014 e todos os textos anteriores preservados. Uma ISO consolidada, cinco ISOs de trabalho e alpha permanente protegida.
 
 `password-panel-three-native-labels-v001`, em tools/password_graphics.py: somente textura da entrada 6 de DATA/FDATA/PASSWORD.SDA em 0x618B0/0x10410. GANM entrada 13 em 0x71D80 permanece intacto; sprites 18,1,0 recebem DESTRAVAR/TRAVAR/SAIR, nos retângulos [154,170,252,192], [154,200,252,222], [154,230,252,252]. Paleta/alpha, headers, SDA, dimensões, números/setas, seis outras texturas, comandos e validação da senha não mudam. Composição local pela GFI existente, célula 20 pixels; DESTRAVAR usa 94/98 da largura natural, demais palavras escala 1. Não alterar GFI nem arte do título para isso. SHA da textura resultante está fixado na política; divergência de raster/dependência deve falhar, não substituir silenciosamente a v001.
 
@@ -728,7 +738,7 @@ Próximas pendências: TITLE no chamador e grafismos FNAME_DT/END, antes de edit
 
 ## Continuidade interface v030 / MAP v031 — serviços em lote
 
-Atual: `translations/interface-v030.json`, base `translations/regiao-inicial-v031.json`, manual `docs/interface-v030.md`, relatório `reports/interface-v030.json`. Acrescenta 69 traduções de reparos, preços, viagens, entregas, inventário, recompensas e cenas com referências dinâmicas, além de dois gráficos END→FIM. Retoma 74 IDs explícitos: cinco permanecem intactos por conter somente nomes/marcadores e não contam como tradução. São 5961 registros MAP alterados, 49 adiados e 3451 campos de interface. Preservar integralmente as 5892 traduções MAP e os 3449 campos anteriores, nomes únicos, expressões, Hunter/Soldier/MAIN/SUB/SE, layout v005 e título v014. Descrições 566/925 referências e nomes 516/25 pendentes mantidos.
+Atual: `translations/interface-v030.json`, base `translations/regiao-inicial-v031.json`, manual `docs/historico/interface-v030.md`, relatório `reports/interface-v030.json`. Acrescenta 69 traduções de reparos, preços, viagens, entregas, inventário, recompensas e cenas com referências dinâmicas, além de dois gráficos END→FIM. Retoma 74 IDs explícitos: cinco permanecem intactos por conter somente nomes/marcadores e não contam como tradução. São 5961 registros MAP alterados, 49 adiados e 3451 campos de interface. Preservar integralmente as 5892 traduções MAP e os 3449 campos anteriores, nomes únicos, expressões, Hunter/Soldier/MAIN/SUB/SE, layout v005 e título v014. Descrições 566/925 referências e nomes 516/25 pendentes mantidos.
 
 `fixed-record-reviewed-variable-selectors-slots-v012`, em tools/control_variable_refs.py, herda v011. Somente seletores adicionais explícitos: inteiros $0/2/5/10/11/12/13/14/16/17/18; I$1/2/9/10/15/19; N$1/2/6/10. Foram executados 106 casos dos handlers originais e leitor em RAM sintética: consumo, variável/contexto, inteiro com sinal, stride item128 e tabela de nomes com ponteiros de4 bytes. Não comprova identidades canônicas, limites das tabelas, emissor ou PS2. N$3 não liberado; f minúsculo permanece bloqueado. Slots fixos e nenhum crescimento por segmento, tokens/índices/quebras/spans vazios/rótulos/offsets imutáveis, sem repack, falha atômica. Lexer histórico e políticas anteriores inalterados. Não estender índices por semelhança.
 
@@ -743,7 +753,7 @@ Passaram 319 testes distintos, incluindo 246 de interface e 42 de controles; ree
 
 ## Continuidade interface v031 / MAP v032 — rodada normal de sucata
 
-Atual: `translations/interface-v031.json`, base `translations/regiao-inicial-v032.json`, manual `docs/interface-v031.md`, relatório `reports/interface-v031.json`. Por pedido do usuário, rodada normal, sem extensão ampla: oito diálogos de sucata/tonelagem para construção de tanques, projeto e adiamento. Preservar o tom de Dr. Palm/assistente, nomes e valores. Total 5969 traduções MAP, 41 adiamentos; todos os 5961 patches anteriores intactos. Interface 3451 campos, descrições 566/925 referências, nomes 516/25 pendentes, layout v005 e título v014 mantidos. Sem avisos novos de largura nesses oito registros; isso não comprova apresentação visual.
+Atual: `translations/interface-v031.json`, base `translations/regiao-inicial-v032.json`, manual `docs/historico/interface-v031.md`, relatório `reports/interface-v031.json`. Por pedido do usuário, rodada normal, sem extensão ampla: oito diálogos de sucata/tonelagem para construção de tanques, projeto e adiamento. Preservar o tom de Dr. Palm/assistente, nomes e valores. Total 5969 traduções MAP, 41 adiamentos; todos os 5961 patches anteriores intactos. Interface 3451 campos, descrições 566/925 referências, nomes 516/25 pendentes, layout v005 e título v014 mantidos. Sem avisos novos de largura nesses oito registros; isso não comprova apresentação visual.
 
 `fixed-record-scaled100-preserved-slots-v013`, em tools/control_scaled100.py, herda v012 e libera somente os tokens completos %$0f100, %$2f100 e %$13f100. Índice e divisor literal 100 são imutáveis, não apenas o prefixo antes de f. Leitor original 0x1B5A30..0x1B5AD0, handler 0x1B5DEC..0x1B5E84, formato %.2f em 0x349DB8. Foram executados 24 probes de instruções/leitor em RAM sintética com modelo FP32 finito; helper 0x183E38 stubado para conferir encaminhamento. Não executa helper completo, formatador, emissor ou PS2, nem comprova arredondamento em jogo. Manter separador decimal do motor, slots fixos sem crescimento por segmento, comandos/ordem/quebras/spans/rótulos/cabeçalhos/offsets/tamanhos, sem repack e com falha atômica. Políticas anteriores, lexer histórico/fingerprints, outros índices/divisores e f genérico continuam bloqueados.
 
@@ -754,7 +764,7 @@ Passaram 90 testes distintos (48 controles, 12 reinserção, 3 lote, 6 cobertura
 
 ## Continuidade interface v032 — títulos de personagem e recompensas
 
-Atual: `translations/interface-v032.json`, base MAP inalterada `translations/regiao-inicial-v032.json`, manual `docs/interface-v032.md`, relatório `reports/interface-v032.json`. Rodada extensa de 75 campos novos: 73 títulos da ficha e duas mensagens de prêmio do minijogo de tanques. Total 3526 campos; MAP continua com 5969 traduções/41 adiamentos. Preservar integralmente os 3451 campos anteriores, nomes de itens 516/25 pendentes, descrições 566/925 referências, layout v005 e título v014. Os títulos da ficha são distintos do comando TITLE da entrada de nomes, que continua bloqueado para tradução por falta da prova do chamador.
+Atual: `translations/interface-v032.json`, base MAP inalterada `translations/regiao-inicial-v032.json`, manual `docs/historico/interface-v032.md`, relatório `reports/interface-v032.json`. Rodada extensa de 75 campos novos: 73 títulos da ficha e duas mensagens de prêmio do minijogo de tanques. Total 3526 campos; MAP continua com 5969 traduções/41 adiamentos. Preservar integralmente os 3451 campos anteriores, nomes de itens 516/25 pendentes, descrições 566/925 referências, layout v005 e título v014. Os títulos da ficha são distintos do comando TITLE da entrada de nomes, que continua bloqueado para tradução por falta da prova do chamador.
 
 `character-title-original-cells-v001`, em tools/character_titles.py, permite somente 71 células de 16 bytes em 0x3198F0..0x319D60 e sete não vazias de oito bytes em 0x348BF8..0x348C38. A oitava célula é vazia e permanece original. Dez grupos em 0x264478 têm 47/7/7/8/8/1/1/1/1/1 referências; os grupos de oito são contíguos sem NUL separador. Há 82 referências, três vazias, 79 não vazias e 78 títulos únicos. Pro Mechanic compartilha uma célula entre dois grupos; manter um único patch e a redação neutra Pro de oficina. Preservações explícitas: Gamer, Moocher Breeder, Bargain Hunter, Cyber Hunter e Yokozuna. Não usar nomes de personagens presumidos para justificar tradução pelo índice do grupo.
 
@@ -771,7 +781,7 @@ Fechamento v032: 326 testes distintos aprovados (257 interface, 48 controles, 7 
 
 ## Continuidade diálogos v033 — prioridade voltou ao MAP.MCT
 
-Por pedido do usuário, priorizar os diálogos pendentes e sua infraestrutura. Atual: `translations/regiao-inicial-v033.json`, consolidada por `translations/interface-v033.json`, manual `docs/dialogos-v033.md`, relatório `reports/interface-v033.json`. Recuperados 14 registros: oito com variantes/lexemas de controle e seis com bytes nativos revisados. São 5983 traduções MAP e 27 adiamentos (19 N$3 preservados e oito ocorrências nativas idênticas ainda sem contexto suficiente). Todos os 5969 patches anteriores e os 3526 campos de interface permanecem intactos; fontes/layout v005 e título v014 não mudam. Não recomeçar os N$3 ou declarar os oito nativos como debug/falsos positivos sem evidência.
+Por pedido do usuário, priorizar os diálogos pendentes e sua infraestrutura. Atual: `translations/regiao-inicial-v033.json`, consolidada por `translations/interface-v033.json`, manual `docs/historico/dialogos-v033.md`, relatório `reports/interface-v033.json`. Recuperados 14 registros: oito com variantes/lexemas de controle e seis com bytes nativos revisados. São 5983 traduções MAP e 27 adiamentos (19 N$3 preservados e oito ocorrências nativas idênticas ainda sem contexto suficiente). Todos os 5969 patches anteriores e os 3526 campos de interface permanecem intactos; fontes/layout v005 e título v014 não mudam. Não recomeçar os N$3 ou declarar os oito nativos como debug/falsos positivos sem evidência.
 
 `fixed-record-reviewed-dialogue-quirks-v014` herda v013. `tools/control_dialogue_quirks.py` libera somente %M_1, %M_4, %T0, %NO e quatro lexemas de preço %500/%5000/%8000/%1000 seguidos de G nos contextos observados. M lê argumento omitido zero e o segundo literal 1/4, produzindo tipo8/valor empacotado; T0 é literal, distinto de T$0. %NO contém O, não zero: o leitor não consome a letra e o caminho inspecionado mantém resíduo literal. Dígitos de preço seguem o dispatch padrão no formatador genérico; o renderizador completo de escolhas não foi executado. Preservar todos esses bytes e resíduos, sem substituir %NO por %N0, remover %, trocar preços ou alegar bug corrigido. Correções futuras exigem prova específica do consumidor e conferência visual. Não liberar outras variantes por semelhança. Slots fixos, sem crescimento por segmento, sem repack; ordem/controles/quebras/spans/rótulos/cabeçalhos/offsets/tamanhos e transação atômica mantidos. Lexer/fingerprints históricos e políticas anteriores inalterados.
 
@@ -784,7 +794,7 @@ Rótulos de falantes: 134 únicos em 1527 referências, deduplicados mas não li
 Passaram 107 testes distintos: 53 controles, 4 codec nativo, 4 regressão real, 12 reinserção, 6 cobertura, 7 auditoria, 7 preflight, 6 planejamento, 5 retenção, 3 alpha. Repetições não somadas. Delta integral v032→v033: 917 bytes em14 registros MAP, demais bytes/diretório/fontes/arte/interface idênticos. SHA-256: 7d70d3e99632b6e8df1a7c66db1e66c4d69eaea3ceec878a037ed5b550566f9e. Preflight, dry-run, relatório final do compilador, cinco ISOs e alpha readonly/hash conferidos. Iniciar-Teste.cmd e Preparar-Interface.cmd usam v033; não exigir acesso imediato às cenas, usuário confere em partida normal. Nenhuma navegação PCSX2 ou cópia para OneDrive. O desligamento da rodada anterior foi atendido e não é recorrente; não desligar nesta rodada sem novo pedido.
 ## Continuidade interface/MAP v034 — funções dos falantes
 
-Atual: `translations/interface-v034.json`, base `translations/regiao-inicial-v034.json`, manual `docs/dialogos-v034.md`. Lote de 553 rótulos em 72 funções/estabelecimentos, com todas as falas/opções v033 preservadas. São 5999 registros MAP com algum campo alterado; corpos/opções continuam em 5983. Somente 16 registros novos mudam exclusivamente pelo rótulo; não anunciar 553 novas falas. Interface mantém 3526 campos, layout v005 e título v014. Permanecem 27 adiamentos de corpos: 19 N$3 preservados e oito nativos sem contexto. Não retraduzir nomes para inflar cobertura.
+Atual: `translations/interface-v034.json`, base `translations/regiao-inicial-v034.json`, manual `docs/historico/dialogos-v034.md`. Lote de 553 rótulos em 72 funções/estabelecimentos, com todas as falas/opções v033 preservadas. São 5999 registros MAP com algum campo alterado; corpos/opções continuam em 5983. Somente 16 registros novos mudam exclusivamente pelo rótulo; não anunciar 553 novas falas. Interface mantém 3526 campos, layout v005 e título v014. Permanecem 27 adiamentos de corpos: 19 N$3 preservados e oito nativos sem contexto. Não retraduzir nomes para inflar cobertura.
 
 Política opt-in `map-generic-speaker-label-fixed-slots-v001`, em `tools/speaker_labels.py`, aplicada após o compilador legado. Esse compilador e a extração mantêm `label.editable=false`, terceira string protegida e fingerprints históricos. A receita v034 enumera IDs/hashes integrais/hashes de rótulos/targets, vinculados a sete janelas e hash do ELF original. Somente roles do mapa editorial explícito, em msgn/smnn/2snm sem bloqueios e slots fixos. Proibir crescimento/realocação, controles injetados, alteração de corpo/opções/cabeçalho/offsets, nomes próprios/profissões protegidas, decisões de preservação e metadados adulterados. O overlay combina com patch do corpo sem duplicar IDs, reparseia a estrutura e exige leitura final independente. O campo histórico `named_choice_evidence.label_and_tail_immutable` descreve a fase legada anterior; exceções do overlay são enumeradas separadamente em `speaker_labels.results`. Não interpretar como edição geral autorizada de nomes/cauda.
 
@@ -795,7 +805,7 @@ Calls 0x1C6548/0x1C6DE0 → setter 0x1FD968; strlen 0x2266CC/0x2267F0 conta byte
 57 testes distintos aprovados; delta integral v033→v034:4340 bytes em553 registros MAP, demais bytes/diretório/fontes/arte/interface idênticos. SHA256 `13ecb3029d86b9d85b6dddb738816e646cb112715f5be99463cb5e5026daa2be`, tamanho1704427520. Iniciar-Teste.cmd, Preparar-Interface.cmd e Auditar-Traducao.cmd usam v034; preflight/dry-run, cinco ISOs e alpha readonly/hash conferidos. Sem execução PCSX2, OneDrive ou desligamento. Usuário confere rótulos, acentos, corte e associação com falas/retratos em partida normal. Próxima frente: remanejamento interno de rótulos com folga, somente com prova própria, e contexto das pendências; não crescer registros/SSD nem repetir investigação N$3.
 ## Continuidade interface/MAP v035 — folga interna dos rótulos
 
-Atual: `translations/interface-v035.json`, base `translations/regiao-inicial-v035.json`, manual `docs/dialogos-v035.md`. Mais239 rótulos (226msgn/13smnn), acumulando792 referências traduzidas. Novos: Homem113, Trabalhador69, Transportador39, Mecânico severo6, Mercador3, Rapaz3, Técnico de manutenção2, Cozinheiro2, Ancião2 (espaço final original preservado). Não houve novo corpo traduzido: continuam5983 corpos/opções e5999 registros MAP com alguma alteração. Interface3526, layoutv005, títulov014, todos os textos/nomes/controles v034 mantidos. Os27 adiamentos de corpos permanecem (19N$3 preservados/8nativos sem contexto). Das367 funções adiadas na v034, restam128 sem folga neste mecanismo; outras607 referências incluem nomes/termos protegidos/marcadores e funções não selecionadas. Não contar rótulos como novas falas.
+Atual: `translations/interface-v035.json`, base `translations/regiao-inicial-v035.json`, manual `docs/historico/dialogos-v035.md`. Mais239 rótulos (226msgn/13smnn), acumulando792 referências traduzidas. Novos: Homem113, Trabalhador69, Transportador39, Mecânico severo6, Mercador3, Rapaz3, Técnico de manutenção2, Cozinheiro2, Ancião2 (espaço final original preservado). Não houve novo corpo traduzido: continuam5983 corpos/opções e5999 registros MAP com alguma alteração. Interface3526, layoutv005, títulov014, todos os textos/nomes/controles v034 mantidos. Os27 adiamentos de corpos permanecem (19N$3 preservados/8nativos sem contexto). Das367 funções adiadas na v034, restam128 sem folga neste mecanismo; outras607 referências incluem nomes/termos protegidos/marcadores e funções não selecionadas. Não contar rótulos como novas falas.
 
 Política opt-in `map-generic-speaker-label-same-record-tail-borrow-v002`, em `tools/speaker_label_space.py`, aplicada após o compilador de corpos e overlay fixo v034. Hash original do registro/rótulo, hash do registro após as traduções herdadas e target_offset explícito vinculam cada alvo. Somente msgn/smnn/2snm slots sem bloqueios/preservações e roles do mapa editorial existente. Preservar metadados/fingerprints/label.editable=false. Encontrar o NUL real do segmento anterior; exigir só zeros entre ele e o rótulo original e cauda original intacta. Nova posição `(size-bytes_alvo-1)&~3` deve ficar estritamente após NUL e antes do rótulo antigo; sem folga, adiar. Manter corpo/opções/cabeçalhos/terminadores, tamanho do registro, fronteiras SSD e extents ISO. Não tomar espaço de outro registro nem encurtar a fala.
 
@@ -806,7 +816,7 @@ Probes originais: strchr0x2262C8 com ramo escalar0x22643C..0x226468, alvoNUL e e
 65 testes distintos aprovados; delta integral v034→v035:2368 bytes em239 registros MAP, demais bytes/diretório/fontes/arte/interface idênticos. SHA256 `ddedfe278309fa6e7f1d22d24d08b7bdb5f7406e70b6475e11fb26deb65a8675`, tamanho1704427520. Iniciar-Teste.cmd, Preparar-Interface.cmd, Auditar-Traducao.cmd e default do auditor usamv035; preflight/dry-run aprovados. Cinco ISOs de trabalho, alpha readonly/hash preservada. Sem OneDrive/desligamento/PCSX2. Próximo avanço exige estratégia própria para128 rótulos sem espaço ou contexto das pendências; não repetir tentativas sem evidência, cortar frases para inflar números ou reinvestigar N$3.
 ## Continuidade interface/MAP v036 — posições de byte dos rótulos
 
-Atual: `translations/interface-v036.json`, base `translations/regiao-inicial-v036.json`, manual `docs/dialogos-v036.md`. Mais75 rótulos (64msgn/11smnn): Homem24, Gato15, Cão11, Transportador9, Alto-falante8, Mercador5, Rapaz2, Ancião1 (espaço final preservado). Total867 referências de rótulos traduzidas. Corpos/opções continuam5983; registros com algum campo alterado6024, sendo25 novos exclusivamente por rótulo. Não contar como75 novas falas. Interface3526, fontes/layoutv005 e títulov014 inalterados. Os27 adiamentos de corpos continuam19N$3 preservados/8nativos sem contexto.
+Atual: `translations/interface-v036.json`, base `translations/regiao-inicial-v036.json`, manual `docs/historico/dialogos-v036.md`. Mais75 rótulos (64msgn/11smnn): Homem24, Gato15, Cão11, Transportador9, Alto-falante8, Mercador5, Rapaz2, Ancião1 (espaço final preservado). Total867 referências de rótulos traduzidas. Corpos/opções continuam5983; registros com algum campo alterado6024, sendo25 novos exclusivamente por rótulo. Não contar como75 novas falas. Interface3526, fontes/layoutv005 e títulov014 inalterados. Os27 adiamentos de corpos continuam19N$3 preservados/8nativos sem contexto.
 
 Política opt-in `map-generic-speaker-label-byte-tail-borrow-v003` em `tools/speaker_label_space.py`, campo de receita `speaker_label_byte_packing`, posterior e separado dos overlays v001/v002 herdados. Posição `size-bytes_alvo-1` sem arredondar; somente inícios não alinhados a quatro bytes e estritamente após o NUL anterior/antes do rótulo original. Exigir zeros separadores/cauda original, slots/famílias conhecidos, ausência de bloqueios/preservações, role/target editorial, hashes original/compilado/rótulo e offset final exatos. Não encurtar corpo/opções, editar nomes/controles, mudar cabeçalhos ou crescer registros/SSD/extents. V002 mantém arredondamento quatro; receitas históricas não são promovidas automaticamente. Metadados/fingerprints/label.editable=false intactos; wrapper de offsets acumula239 v002+75 v003 (314 posições), com os553 rótulos fixos na origem.
 
@@ -817,7 +827,7 @@ Restam53 funções revistas sem folga mesmo por byte: Worker20, Man20, Transport
 63 testes distintos aprovados; delta integral v035→v036:481 bytes em75 registros MAP, demais bytes/diretório/fontes/arte/interface idênticos. SHA256 `32f2769c7e5b1ef1d4a36bde78e837e74337ea5d24c71c78b4bb7616f01a0036`, tamanho1704427520. Iniciar-Teste.cmd, Preparar-Interface.cmd, Auditar-Traducao.cmd e auditor padrão usamv036; preflight/dry-run aprovados. Cinco ISOs e alpha readonly/hash preservados. Usuário confere rótulos/acentos/corte/fala/retrato em partida normal; sem navegação PCSX2, OneDrive ou desligamento nesta rodada.
 ## Continuidade interface/MAP v037 — contexto e separadores das opções
 
-Atual: `translations/interface-v037.json`, base `translations/regiao-inicial-v037.json`, manual `docs/dialogos-v037.md`. Mais45 rótulos, acumulando912 referências: Musculoso19, Fiel dirigente17, Fã de ônibus3, Agente do Hunter Office2 e quatro rótulos antigos recuperados (Homem3/Mecânico severo1). Os41 primeiros foram revistos pelo contexto da catedral, do entusiasta das gravações de ônibus e do guichê; Executive Believer foi interpretado como função de organização dos fiéis, não nome de divindade. Não generalizar identidade canônica. Preservar Father Muscle/Gluteus Maximism/Hunter Office e demais nomes. Glossário atualizado. Todos45 registros já tinham falas alteradas: seguem6024 registros MAP com algum campo alterado e5983 corpos/opções traduzidos. Interface3526, fontes/layoutv005 e arte/títulov014 mantidos; os27 adiamentos de corpos permanecem19N$3/8nativos sem contexto.
+Atual: `translations/interface-v037.json`, base `translations/regiao-inicial-v037.json`, manual `docs/historico/dialogos-v037.md`. Mais45 rótulos, acumulando912 referências: Musculoso19, Fiel dirigente17, Fã de ônibus3, Agente do Hunter Office2 e quatro rótulos antigos recuperados (Homem3/Mecânico severo1). Os41 primeiros foram revistos pelo contexto da catedral, do entusiasta das gravações de ônibus e do guichê; Executive Believer foi interpretado como função de organização dos fiéis, não nome de divindade. Não generalizar identidade canônica. Preservar Father Muscle/Gluteus Maximism/Hunter Office e demais nomes. Glossário atualizado. Todos45 registros já tinham falas alteradas: seguem6024 registros MAP com algum campo alterado e5983 corpos/opções traduzidos. Interface3526, fontes/layoutv005 e arte/títulov014 mantidos; os27 adiamentos de corpos permanecem19N$3/8nativos sem contexto.
 
 Política opt-in `map-context-reviewed-speaker-layout-v004`, em `tools/speaker_label_review.py`, campo `speaker_context_review`, posterior às três políticas anteriores. São38 slots originais, três caudas por byte e quatro escolhas nomeadas com opções deslocadas para aproveitar zeros depois da pergunta. IDs smnn0BE243CC/0E76E4BC/0E76FAD4/10340A50. Pergunta na posição original e opções continuam alinhadas4; novo início `(label_start-len_opcoes-1)&~3` deve ficar após NUL da pergunta e antes do início antigo das opções. Exigir zeros dos separadores/cauda original, hashes original/rótulo/compilado, layout e offsets explícitos; preservar byte a byte perguntas/opções/controles/terminadores, cabeçalhos, tamanho e posição dos registros/SSD/extents. Não crescer, abreviar ou liberar repack genericamente. Mapa EXTRA específico das quatro funções; ROLES/políticas anteriores inalterados. Não mudar EXTRA silenciosamente para revisar traduções históricas; criar perfil/versionamento que conserve reprodução.
 
@@ -831,7 +841,7 @@ Nova prova executa scanner original pergunta→opções0x1C6D2C..0x1C6D68, ligad
 
 Em 25/10/2026 o usuário pediu uma fase inteiramente de descoberta, preparando o
 restante do catálogo para tradução posterior em conjunto. Consultar
-`docs/descoberta-v001.md` e `reports/descoberta-v001.json`. Base segue v037;
+`docs/historico/descoberta-v001.md` e `reports/descoberta-v001.json`. Base segue v037;
 nenhuma receita, fonte, iniciador ou ISO foi alterada. Não retomar pequenos lotes
 automaticamente: preparar mecanismos e triagem gráfica por conjuntos, depois
 uma tradução ampla consolidada do subconjunto seguro. Pendências inconclusivas
@@ -880,7 +890,7 @@ Probes originais limitados não são execução PCSX2 nem validação visual.
 
 Usuário autorizou retomar a tradução após descoberta v001. Atual:
 `translations/interface-v038.json`, base MAP v037 inalterada, manual
-`docs/interface-v038.md`, relatório `reports/interface-v038.json`. Foram
+`docs/historico/interface-v038.md`, relatório `reports/interface-v038.json`. Foram
 traduzidas doze legendas distintas de cores/padrões, em228 referências
 S_PAINT.SDA. Não contar como228 novas frases. Interface acumula3754 campos;
 MAP mantém6024 registros alterados/5983 corpos-opções/912 referências de rótulos.
@@ -917,7 +927,7 @@ demais bloqueios continuam no mapa de descoberta. Sem OneDrive/desligamento.
 
 O usuário esclareceu que esperava mecanismos de edição e triagem gráfica,
 não apenas mais legendas traduzidas. Rodada dedicada a essa preparação, sem
-nova tradução/ISO/fontes. Consultar `docs/preparacao-edicao-v001.md`,
+nova tradução/ISO/fontes. Consultar `docs/historico/preparacao-edicao-v001.md`,
 `reports/preparacao-edicao-v001.json` e `reports/triagem-grafica-v001.json`.
 Base jogável segue interfacev038/MAPv037. Pacotes em
 `work/preparacao-edicao-v001/`, sem novos.cmd. Imagens/originais/JSONbilíngue
@@ -964,7 +974,7 @@ conferidos. Sem PCSX2, OneDrive ou desligamento nesta rodada.
 ## Descoberta de desconhecidos v001 — 26/10/2026
 
 Usuário pediu investigar as365entradas desconhecidas. Consultar
-`docs/descoberta-desconhecidos-v001.md`, `reports/descoberta-desconhecidos-v001.json`
+`docs/historico/descoberta-desconhecidos-v001.md`, `reports/descoberta-desconhecidos-v001.json`
 e `tools/discover_unknown_entries.py`. Mantido conjunto histórico365 e parsers
 novos separados de `explore_interface_atlases`/importadores, sem promover edição.
 284entradas têm estrutura identificada;81sem parser.140são contêineres de41partes
@@ -1017,7 +1027,7 @@ como tradução; 241linhas de nomes/empresas/layout permanecem intocadas.
 MAP6024registros,5983corpos/opções e912referências de rótulos permanecem iguais.
 
 Investigação em `tools/discover_binary_remainder.py`, manual
-`docs/descoberta-desconhecidos-v002.md` e relatório homônimo. Complementa as
+`docs/historico/descoberta-desconhecidos-v002.md` e relatório homônimo. Complementa as
 221raízes da v001:158contêineres de animação (140anteriores+18novos),55recursos
 vinculados a modelos,5bancos SAF e3recursos especiais ainda opacos. São5876
 ocorrências/571conteúdos distintos descompactados; filtro ASCII sem candidatos
@@ -1057,7 +1067,7 @@ sem dedicar outra frente a eles. O usuário pediu receber comparações dos
 gráficos originais/propostos aqui no chat para avaliar; continuar ferramentas
 e investigações independentes dessa revisão. Não presumir aprovação artística.
 
-`tools/paint_graphic_proposals.py` e `docs/pintura-graficos-proposta-v001.md`
+`tools/paint_graphic_proposals.py` e `docs/historico/pintura-graficos-proposta-v001.md`
 preparam seis propostas: Editar, Veículo, Ferramentas, Escolher carimbo,
 Editar carimbo, Paleta. Desenho por polilinhas em grade inteira, corpo16pixels,
 baseline20na célula, relevo e paleta nativa; sem fonte instalada, escala ou
@@ -1114,7 +1124,7 @@ Comparação apresentada em `work/carregamento-v001/comparacao-final.png`.
 TabelaELF0x268788, dois descritores de56bytes; nome em0x33ADA8. Executados
 oito encaminhamentos inteiros limitados de nome/textura/GANM/objetos/ponteiro
 em RAM sintética. Bases e estado do gerenciador fornecidos, sem carregador
-completo/GPU/FPU/PCSX2. Ver `docs/interface-v040.md` e relatório homônimo.
+completo/GPU/FPU/PCSX2. Ver `docs/historico/interface-v040.md` e relatório homônimo.
 40testes distintos aprovados, oito novos. Delta integral v039→v040:2368bytes
 somente no plano de pixels autorizado; demais bytes/fontes/diálogos intactos.
 Visual ainda pendente, a conferir numa tela que antes exibia Now Loading.
@@ -1129,7 +1139,7 @@ antes de aplicar novos nomes; propostas antigas não são aprovação.
 1349IDs,1041nomes preenchidos (516aplicados,25pendentes,500originais),308vazios.
 Apêndice50campos de variantes de motores,26preenchidos, sem contar como
 50itens novos. Inclui habilidades/marcadores; não declarar todos obtíveis.
-Manual `docs/auditoria-nomes-itens.md`; tabelas no formato ID/Original/
+Manual `docs/historico/auditoria-nomes-itens.md`; tabelas no formato ID/Original/
 Tradução/Bytes em `work/auditoria-itens-v040/auditoria-completa.md` e revisão
 JSON ao lado. Originais e revisão bilíngue não vão ao Git. O resumo público
 é `reports/auditoria-itens-v040.json`. Todos os1349campos e50variantes foram
@@ -1164,7 +1174,7 @@ quando o usuário chegar à pintura, sem exigir navegação imediata.
 
 Todos os campos/decisões de itens permanecem exatamente iguais àv040. Não
 regenerar/sobrescrever `work/auditoria-itens-v040/`, que pode estar sendo anotada.
-Lista de auditoria continua válida nesta versão. Ver `docs/interface-v041.md`.
+Lista de auditoria continua válida nesta versão. Ver `docs/historico/interface-v041.md`.
 Delta integral v040→v041:5288bytes somente no plano de pixels autorizado;
 todos os demais bytes/diretório idênticos. Preflight integral, cinco ISOs e
 hash daalpha conferidos. Iniciar-Teste.cmd/alias interface abre v041;
@@ -1215,14 +1225,14 @@ possíveis referências literais; nada foi substituído globalmente. Contexto em
 `work/revisao-humana-itens-v001/conferencia/`; nova auditoria completa em
 `work/auditoria-itens-v042/`, comparada à ISO real. Fonte/bilíngues só em work/.
 Comparador normaliza só união de prefixos dos slots de nomes autorizados;
-não relaxar limites nem ignorar diferenças arbitrárias. Ver `docs/interface-v042.md`.
+não relaxar limites nem ignorar diferenças arbitrárias. Ver `docs/historico/interface-v042.md`.
 Iniciar-Teste.cmd e Preparar-Interface.cmd usam v042/MAPv038 após preflight e
 comparação integral. Preservar 5 ISOs/alpha; sem OneDrive ou jogo autônomo.
 
 ## Nomes restantes — aguardando revisão humana
 
 O usuário solicitou sugestões antes de decidir a aplicação. Entrega em
-`docs/revisao-nomes-restantes-v001.md`: 22 pendentes e 16 revisões bloqueadas,
+`docs/historico/revisao-nomes-restantes-v001.md`: 22 pendentes e 16 revisões bloqueadas,
 38 IDs distintos; alternativa 861 separada. Catálogo bilíngue/JSON em
 `work/revisao-nomes-restantes-v001/`. Não aplicar essas sugestões nem as
 alternativas compactas sem a resposta do usuário. Base jogável segue v042;
@@ -1231,7 +1241,7 @@ nomes protegidos e os 500 preservados não viraram tradução faltante.
 ## Lote aprovado v043 — regra de fallback e percepção
 
 O usuário aprovou explicitamente IDs 103,109,112,118,130,178,342,425 e,
-após conferência de identidade, 861. Ver `docs/interface-v043.md` e
+após conferência de identidade, 861. Ver `docs/historico/interface-v043.md` e
 `translations/nomes-aprovados-v002.json`. Atual: interface v043/MAP v038,
 527 nomes aplicados, 14 pendentes, 3.822 campos de interface. Não aplicar as
 demais sugestões ou as 16 revisões bloqueadas sem nova decisão.
@@ -1253,7 +1263,7 @@ nos menus reais ainda pendente. Sem OneDrive/desligamento nesta rodada.
 
 ## Consistência dos nomes — interface v044 / MAP v039
 
-Ver `docs/consistencia-nomes-v001.md`. Foram revistos 81 matches em 10.682
+Ver `docs/historico/consistencia-nomes-v001.md`. Foram revistos 81 matches em 10.682
 campos, por 580 termos ligados aos 527 nomes; inclui todas as 69 referências
 anteriores. Corrigidos 25 matches em 24 campos: 16 de interface/oito MAP.
 Os outros 56 são usos contextuais corretos; não trocá-los globalmente.
@@ -1288,7 +1298,7 @@ não são 136 traduções novas. SHA e metadados em `reports/interface-v044.json
 
 O usuário pediu resolver as pendências. Os 14 nomes genéricos foram resolvidos
 com redação compacta sob essa autonomia, sem nova aprovação humana por nome.
-Ver `docs/interface-v045.md` e `translations/nomes-pendentes-resolvidos-v001.json`.
+Ver `docs/historico/interface-v045.md` e `translations/nomes-pendentes-resolvidos-v001.json`.
 Atual: 541 nomes aplicados, zero pendentes no recorte, 500 preservados, 3.836
 campos de interface e 6.024 registros MAP alterados. Não confundir preservados
 com dívida de tradução; as 16 revisões anteriormente bloqueadas não mudaram.
@@ -1318,7 +1328,7 @@ Sem OneDrive ou desligamento automático nesta rodada.
 ## Lacunas de interface — v046 (28/10/2026)
 
 Atual: `translations/interface-v046.json`, MAP v040, fontes/layout v005.
-`docs/interface-v046.md`: quatro nomes genéricos de destino novos e uma revisão
+`docs/historico/interface-v046.md`: quatro nomes genéricos de destino novos e uma revisão
 de legenda; interface 3.840 campos, itens 541/zero pendentes naquele recorte,
 MAP 6.024 inalterado. Os 21 destinos restantes e todos os nomes próprios ficam.
 
@@ -1349,7 +1359,7 @@ conferidos. Sem OneDrive ou desligamento automático nesta rodada.
 
 Atual: `translations/interface-v047.json`, sobre MAP v040/layout v005.
 `Iniciar-Teste.cmd` abre `work/interface-v047/MetalSaga-ptbr-interface-v047.iso`;
-`Preparar-Interface.cmd` valida essa receita. Ver `docs/interface-v047.md`.
+`Preparar-Interface.cmd` valida essa receita. Ver `docs/historico/interface-v047.md`.
 Cinco painéis latinos de instruções de minigames e três rótulos de pintura:
 Chassi em duas imagens e Editar no carimbo. Os seis botões aprovados, 228
 legendas de pintura, itens e diálogos anteriores ficam preservados. As
@@ -1390,7 +1400,7 @@ Atual: `translations/regiao-inicial-v041.json` e `translations/interface-v048.js
 fontes/layout v005. Iniciar-Teste.cmd aponta para
 `work/interface-v048/MetalSaga-ptbr-interface-v048.iso`; Preparar-Interface.cmd
 valida as receitas novas. Auditar-Traducao.cmd e o default do auditor usam v048,
-sem depender do build antigo v038. Manual: `docs/dialogos-v041.md`.
+sem depender do build antigo v038. Manual: `docs/historico/dialogos-v041.md`.
 
 Os oito avisos de corpo repetido foram traduzidos para Erro. A interpretação
 de aviso técnico é contextual; não declarar os caminhos inalcançáveis nem
@@ -1434,7 +1444,7 @@ Cinco ISOs e alpha por hash conferidos. Sem OneDrive ou desligamento nesta rodad
 Atual: `translations/regiao-inicial-v042.json` e `translations/interface-v049.json`,
 fontes/layout v005. Iniciar-Teste.cmd, Preparar-Interface.cmd e Auditar-Traducao.cmd
 apontam para v049/MAP v042. ISO em `work/interface-v049/MetalSaga-ptbr-interface-v049.iso`.
-Manual `docs/dialogos-v042.md`; manifesto `translations/rotulos-espaco-v005.json`.
+Manual `docs/historico/dialogos-v042.md`; manifesto `translations/rotulos-espaco-v005.json`.
 
 36 dos 49 rótulos pendentes foram recuperados com revisão contextual completa
 dos corpos e reutilização da cauda dentro do mesmo registro. Total 948 rótulos;
@@ -1478,7 +1488,7 @@ Cinco ISOs e alpha por hash conferidos. Sem OneDrive ou desligamento nesta rodad
 Atual: translations/regiao-inicial-v043.json e translations/interface-v050.json,
 fontes/layout v005. Iniciar-Teste.cmd, Preparar-Interface.cmd e o auditor usam
 v050/MAP v043. ISO: work/interface-v050/MetalSaga-ptbr-interface-v050.iso.
-Manual docs/dialogos-v043.md, relatório reports/interface-v050.json.
+Manual docs/historico/dialogos-v043.md, relatório reports/interface-v050.json.
 
 32 referências BB Trooper foram traduzidas como Soldado BB, incluindo #1..#6
 e Ex-soldado BB. A identificação BB, números e prefixo de ex-integrante ficam.
@@ -1514,7 +1524,7 @@ nenhum PCSX2 executado, sem OneDrive ou desligamento solicitado nesta rodada.
 
 ## Planejamento após v050 — 28/10/2026
 
-O bloco Plano vigente no início de docs/plano-conclusao.md define a ordem
+O bloco Plano vigente no início de docs/historico/plano-conclusao.md define a ordem
 atual; as demais seções desse documento são históricas. Próxima rodada técnica:
 investigar os 16 nomes aprovados bloqueados (15 com 17–19 bytes e um com Í),
 separando campo físico de 24 bytes, teto observado de 16, buffers e largura.
@@ -1527,7 +1537,7 @@ planejamento; versão jogável continua v050 e não houve nova ISO ou novos test
 
 ## Investigação de capacidade dos itens v001 — sem nova ISO
 
-Consultar docs/capacidade-nomes-v001.md e reports/capacidade-nomes-v001.json.
+Consultar docs/historico/capacidade-nomes-v001.md e reports/capacidade-nomes-v001.json.
 Ferramenta local somente leitura: tools/item_name_capacity.py. Auditar-Traducao.cmd
 agora aponta explicitamente para v050 (ainda apontava para v049) e, se a auditoria
 passar, atualiza também work/capacidade-nomes-atual.json. Não criar atalhos novos.
@@ -1561,7 +1571,7 @@ fontes/layout v005. Iniciar-Teste.cmd e alias interface-v051 apontam para
 work/interface-v051-final/MetalSaga-ptbr-interface-v051.iso. Preparar-Interface.cmd
 usa as receitas novas; Auditar-Traducao.cmd e o auditor usam o build final.
 O diagnóstico de itens continua vinculado à v050, cuja configuração de itens
-é exatamente igual à v051. Manual docs/dialogos-v044.md.
+é exatamente igual à v051. Manual docs/historico/dialogos-v044.md.
 
 A política opt-in map-contextual-final-dialogue-review-v007, módulo
 tools/dialogue_context_finish.py, vincula pais v043/v050 e manifesto
@@ -1596,7 +1606,7 @@ nenhum PCSX2 executado, sem OneDrive ou desligamento solicitado nesta rodada.
 ## Buffers de nomes v002 — 29/10/2026
 
 Ferramenta nova somente leitura: tools/item_name_buffers.py, saída local
-work/buffers-nomes-atual.json. Manual docs/buffers-nomes-v002.md; resumo
+work/buffers-nomes-atual.json. Manual docs/historico/buffers-nomes-v002.md; resumo
 reports/buffers-nomes-v002.json. A versão jogável continua v051/MAP v044.
 Não foram aplicados os seis nomes, ampliado teto ou alterado fonte/ISO.
 
@@ -1629,7 +1639,7 @@ do trabalho. Registrar e enviar os próprios arquivos antes de antecipar.
 O usuário revogou o desligamento nesta retomada. shutdown /a confirmou ausência
 de desligamento pendente (1116). Não agendar desligamento sem novo pedido.
 
-Consultar docs/fluxo-nomes-v003.md e reports/fluxo-nomes-v003.json. Ferramenta
+Consultar docs/historico/fluxo-nomes-v003.md e reports/fluxo-nomes-v003.json. Ferramenta
 somente leitura tools/item_name_stream.py --audit-map, saída substituível
 work/fluxo-nomes-atual.json. Não amplia políticas de edição nem modifica ISO.
 Versão jogável permanece interface v051/MAP v044 e fontes/layout v005.
@@ -1661,7 +1671,7 @@ e razões; os demais nove nomes largos e Í continuam separados.
 
 ## Planejamento de nomes v004
 
-Plano atualizado em docs/plano-conclusao.md, metadados em
+Plano atualizado em docs/historico/plano-conclusao.md, metadados em
 reports/plano-nomes-v004.json. As dez páginas pendentes da sonda v003 têm
 uma só combinação: N0 literal com I indireto (cinco I$1, três I$0, duas I$10).
 Não confundir N0 com N$0 nem contar essas páginas como diálogos não traduzidos.
@@ -1674,7 +1684,7 @@ testes citados continuam sendo os executados na rodada v003.
 ## Interface v052 e nomes mistos v004
 
 Atual: translations/interface-v052.json sobre MAP v044 e layout v005. Manual
-docs/interface-v052.md. Iniciador principal usa work/interface-v052/MetalSaga-ptbr-interface-v052.iso;
+docs/historico/interface-v052.md. Iniciador principal usa work/interface-v052/MetalSaga-ptbr-interface-v052.iso;
 preparador e auditor acompanham v052. Alpha protegida e cinco ISOs de trabalho.
 
 O usuário autorizou retirar o acento só de Ídolo de barro se a inclusão de Í
@@ -1705,7 +1715,7 @@ Relatórios interface-v052.json, interface-v052-delta.json e fluxo-nomes-v004.js
 
 ## Fontes de nomes v005 — somente leitura
 
-Consultar docs/fontes-nomes-v005.md e reports/fontes-nomes-v005.json.
+Consultar docs/historico/fontes-nomes-v005.md e reports/fontes-nomes-v005.json.
 tools/name_source_paths.py executa o inicializador N 0x1784AC..0x178520 e
 getters originais com pools modelados: 39 ponteiros, dez tipo 13 e 29 tipo 14.
 N0 segue objeto+0x228 -> registro+0x10 (reset: objeto+0x130); comprimento
@@ -1727,7 +1737,7 @@ Não somar com a regressão de 103 da rodada anterior como se fosse execução
 ## Limites de nomes v006 — somente leitura
 
 Ferramenta tools/name_formatter_bounds.py; detalhes no final de
-docs/fontes-nomes-v005.md e reports/limites-nomes-v006.json. Campo N0 tem
+docs/historico/fontes-nomes-v005.md e reports/limites-nomes-v006.json. Campo N0 tem
 32 bytes inicializados (0x74FF0), setter 0x7F6A0 usa strcpy sem limite.
 31 bytes mais NUL são condição de campo válido, não prova das entradas reais.
 Os destinos do primeiro par 0x123F50/0x123F60 têm separação de 64 bytes.
@@ -1759,7 +1769,7 @@ v052 íntegro; sem alterações no conteúdo do jogo. Relatório limites-nomes-v
 
 ## Continuidade v053 — seis nomes maiores aprovados
 
-- Versão atual: `translations/interface-v053.json`, MAP v044 e layout v005; manual `docs/interface-v053.md`. Iniciador, preparador e auditor usam v053. Mantidos 541 nomes aplicados; restam nove propostas de largura pendentes. Não contar revisões como novos itens/diálogos.
+- Versão atual: `translations/interface-v053.json`, MAP v044 e layout v005; manual `docs/historico/interface-v053.md`. Iniciador, preparador e auditor usam v053. Mantidos 541 nomes aplicados; restam nove propostas de largura pendentes. Não contar revisões como novos itens/diálogos.
 - A política exata `six-approved-item-names-bounded-release-v001` libera somente itens 331/372/459/838/841/849 e ações 0124/0884/0887/0882/0895. Vincula pai v052, revisão humana e prova `reports/prova-seis-nomes-v007.json`. O limite genérico de 16 bytes permanece; não transferir a liberação aos nove casos restantes.
 - `tools/scene_name_fields.py` recupera 839 campos de nomes de cena em 300 árvores, sem I, e compara com a ISO pai. São contextos/nomes, não 839 textos novos obrigatórios. Dois campos nativos permanecem preservados. Os 400 herdeiros tipo 3 têm pais tipo 2. O loader pode sobrescrever o NUL no byte 33 com flags: o final de setter isolado não é limite universal.
 - Orçamento conservador das 35 páginas com I: item até 18 bytes, N0 válido até 31, máximo 91 células/página e 332 bytes/corpo. Requer estado válido preexistente, incluindo NUL no campo de nome de 32 bytes; não prova segurança de saves malformados, aliases indiretos ou templates arbitrários em RAM. Não reabrir os 299 campos sem I sem nova evidência.
@@ -1767,13 +1777,13 @@ v052 íntegro; sem alterações no conteúdo do jogo. Relatório limites-nomes-v
 
 ## Geometria dos nomes — investigação após v053
 
-- `tools/item_name_boxes.py`, `docs/caixas-nomes-v001.md` e `reports/caixas-nomes-v001.json` investigam as nove propostas sem liberar edição. Painel direto solicita largura 272 e X do nome +38, tamanho 22; avanços máximos 187/198 cabem nos 234 restantes apenas sob origem/recorte coincidentes ainda não comprovados. Não tratar geometria solicitada como clipping efetivo ou prova de todas as listas.
+- `tools/item_name_boxes.py`, `docs/historico/caixas-nomes-v001.md` e `reports/caixas-nomes-v001.json` investigam as nove propostas sem liberar edição. Painel direto solicita largura 272 e X do nome +38, tamanho 22; avanços máximos 187/198 cabem nos 234 restantes apenas sob origem/recorte coincidentes ainda não comprovados. Não tratar geometria solicitada como clipping efetivo ou prova de todas as listas.
 - Outro painel solicita largura 400, margens 8/8, formato de nome `%-20s`. Os nove nomes têm 17–19 bytes, sem ultrapassar esse campo mínimo; printf não trunca acima de 20. Ícone/preço/moeda e consumidores de inventário/lojas/batalha não estão integralmente comprovados.
 - Itens 836/840 têm 19 bytes, excedendo também o teto das ações 0881/0886. A prova de mensagens da v053 usa máximo 18: recalcular para um lote de 19 antes de liberar. Permanecem nove pendentes e ISO v053 atual; nenhuma nova tradução/ISO nesta investigação. Próximo: resolver método virtual/origem do painel direto e colunas das listas, sem repetir varredura bruta.
 
 ## Continuidade v054 — nove revisões aplicadas
 
-- Versão atual `translations/interface-v054.json`, MAP v044 e layout v005; manual `docs/interface-v054.md`. Aplica itens 354/373/431/647/711/798/826/836/840 e ações 0106/0881/0886, mantendo os nomes humanos exatos. As nove revisões da fila estão aplicadas; seguem 541 nomes, sem contar revisões como itens novos. As 16 revisões antes bloqueadas foram tratadas em v052–v054; não equivale a 100% do jogo.
+- Versão atual `translations/interface-v054.json`, MAP v044 e layout v005; manual `docs/historico/interface-v054.md`. Aplica itens 354/373/431/647/711/798/826/836/840 e ações 0106/0881/0886, mantendo os nomes humanos exatos. As nove revisões da fila estão aplicadas; seguem 541 nomes, sem contar revisões como itens novos. As 16 revisões antes bloqueadas foram tratadas em v052–v054; não equivale a 100% do jogo.
 - Política `nine-approved-item-names-bounded-release-v002`, manifesto `translations/nomes-restantes-v002.json`, prova `reports/prova-nove-nomes-v002.json`. Os tetos legados 16/18 continuam ativos fora dos IDs explícitos. Preservar aliases 354/373 e ação 0106 com mesma tradução; os demais aliases externos continuam recusados. Não remover novos acentos nem alterar fontes.
 - `tools/item_box_proof.py` executa setters/getters originais de geometria, as duas skins e a aritmética R5900 da coluna de loja. Linha =22×17=374, preço em +264, nome em +22: orçamento 242, margem mínima de avanço 44. Painel direto retorna posição/tamanho solicitados; listas observadas solicitam 320/288. Callback de refresh interceptado, sem GPU/printf completo ou prova universal de todos os layouts.
 - Recalculadas as mesmas 34 mensagens/35 páginas para nomes de até 19 bytes: máximos 92 células/página e 333 bytes/corpo. N0 exige campo válido com NUL dentro de 32 bytes, como antes. Não generalizar para saves malformados ou novos templates. Orçamentos antigos de 18 bytes permanecem históricos; não alterar seus relatórios.
@@ -1784,25 +1794,25 @@ v052 íntegro; sem alterações no conteúdo do jogo. Relatório limites-nomes-v
 
 - Estado consolidado em `docs/pendencias-atuais.md`, `reports/auditoria-dialogos-v054.json` e `reports/pendencias-consolidadas-v054.json`. Permanecem 13 rótulos de espaço: Worker×9, Man, Transporter, Cat e Dog. Não repetir padding/tail sem hipótese nova nem abreviar Trabalhador/apagar falas. As 523 outras referências são uma mistura de preservações e contexto, não uma dívida automática. Scanner SSD sem novos candidatos não prova cobertura total.
 - `tools/translation_patch.py` implementa formato próprio `.mspatch` (ZIP de manifesto+delta paginado), sem dependências externas/IA/APIs. Geração exige preflight da ISO consolidada e hash original; aplicação exige hashes integrais, intervalos ordenados/limitados e destino novo. Não sobrescrever entradas/saídas, não extrair caminhos ZIP nem aceitar truncamentos. Formato não é xdelta/IPS/BPS.
-- Pacote local `work/entrega/MetalSaga-ptbr-v054.mspatch`, 872.465 bytes; round-trip integral sobre cópia do original resultou no hash exato da v054. Temporário removido, cinco ISOs de trabalho mantidas. Relatório `reports/patch-local-v001.json`, manual `docs/patch-local-v001.md`. Não versionar/publicar o pacote derivado automaticamente; `.gitignore` cobre a extensão. Nenhuma cópia OneDrive ou publicação de distribuição nesta rodada.
+- Pacote local `work/entrega/MetalSaga-ptbr-v054.mspatch`, 872.465 bytes; round-trip integral sobre cópia do original resultou no hash exato da v054. Temporário removido, cinco ISOs de trabalho mantidas. Relatório `reports/patch-local-v001.json`, manual `docs/historico/patch-local-v001.md`. Não versionar/publicar o pacote derivado automaticamente; `.gitignore` cobre a extensão. Nenhuma cópia OneDrive ou publicação de distribuição nesta rodada.
 - CLI apply em .iso sob work/ reserva vaga pela retenção somente após a reconstrução validada e recusa apagar suas entradas. Testes de aplicação usam diretórios temporários isolados e não chamam retenção global real; testes da proteção usam mocks. Biblioteca de patch não altera o iniciador nem inventa relatório de compilação.
 - A versão jogável permanece v054, sem novos textos nesta rodada. Pendentes: solução própria de lookup/armazenamento para os 13 rótulos, revisão contextual dirigida e passagem visual em jogo antes de candidata final. Preparar pacote não equivale a validação visual ou autorização de distribuição pública.
 
 ## Continuidade v055 — atlas comprimidos da batalha real
 
-- Versão atual `translations/interface-v055.json`, MAP v044/layout v005; `Iniciar-Teste.cmd`, preparador e auditor apontam para v055. SHA-256 `47509f21ccf240ae084fe67b0afe723c71d39688502445b116b09569123be49a`. Manual `docs/interface-v055.md`.
+- Versão atual `translations/interface-v055.json`, MAP v044/layout v005; `Iniciar-Teste.cmd`, preparador e auditor apontam para v055. SHA-256 `47509f21ccf240ae084fe67b0afe723c71d39688502445b116b09569123be49a`. Manual `docs/historico/interface-v055.md`.
 - O usuário iniciou jogo novo pelo iniciador correto. O log confirma v054 e a leitura direta daquela ISO confirma FBS traduzido: a batalha usa outro recurso. Não atribuir esse caso a save state ou erro de escolha do usuário. Os cartões desativados pertencem ao perfil isolado histórico; nenhum save/cartão/configuração foi alterado nesta rodada.
 - Descobertos 15 TIM2 comprimidos em MMBATTLE.BIN, IDs 1586–1600. Somente 1589/1594 liberados pelo perfil exato `battle-compressed-tim2-fixed-labels-v001`, em `tools/battle_menu_atlas.py`. Seletores originais em ELF+0x109180/0x109248, manifestos vinculados por hash. A cobertura anterior de FBS não provava a da batalha real.
 - Slots de 35840/13312 bytes, saídas de 66624 e consumo novo 35017/12257. LZSS existente, 1024 bytes de dicionário; retorno conferido pelo decoder Python e pelo laço original em RAM simulada. Só interiores de letras, quatro níveis de cobertura; paletas, cabeçalhos, diretório, dimensões, ícones e retratos intactos. Não ampliar outros registros/TIM2 por semelhança.
 - Aplicados oito comandos, cinco estados e um ícone textual: 14 rótulos. MAIN/SUB/SE e Item mantêm pixels originais. Interface 3862 unidades heterogêneas; MAP 6044, referências de falantes 991 e itens 541 inalterados. Delta integral v054→v055: 43837 bytes somente nos dois slots MMBATTLE. Novos gráficos aguardam teste visual pelo usuário; nenhum PCSX2 executado nesta rodada.
 - `battle_atlas_release` deve ser despachado antes de `remaining_name_release`; compila o pai v054 exato e acrescenta dois patches, preservando suas políticas históricas. Não editar o pai para contornar validação. Auditor de capacidade reconhece a sobreposição sem reabrir as 16 revisões encerradas.
-- Revisão humana de armas: `docs/revisao-armas-v001.md`, sugestões próprias em `translations/sugestoes-armas-v001.json`; catálogo bilíngue somente em `work/revisao-armas-v001/ARMAS-PARA-REVISAR.md` e JSON ao lado. São 175 ocorrências de classes 1/10/11/12, incluindo 1042 e duplicatas por ID; anexo separado de 15 munições. Um nome já alterado (1042), 87 propostas diferentes e 88 preservações. Dezoito propostas excedem o teto histórico de 16 bytes; 23 físicos não liberam edição. Usuário deve revisar antes de aplicar qualquer novo nome de arma. Propostas nunca consumidas pelo construtor; aliases de ações disponíveis no JSON.
+- Revisão humana de armas: `docs/historico/revisao-armas-v001.md`, sugestões próprias em `translations/sugestoes-armas-v001.json`; catálogo bilíngue somente em `work/revisao-armas-v001/ARMAS-PARA-REVISAR.md` e JSON ao lado. São 175 ocorrências de classes 1/10/11/12, incluindo 1042 e duplicatas por ID; anexo separado de 15 munições. Um nome já alterado (1042), 87 propostas diferentes e 88 preservações. Dezoito propostas excedem o teto histórico de 16 bytes; 23 físicos não liberam edição. Usuário deve revisar antes de aplicar qualquer novo nome de arma. Propostas nunca consumidas pelo construtor; aliases de ações disponíveis no JSON.
 - Gerador local `python tools/weapon_name_review.py`, sem IA/APIs/internet; não sobrescreve decisões editadas em reexecução. 67 testes distintos passaram: oito de atlas, oito de revisão e 51 de regressão. Preflight/iniciador/delta integral conferidos; cinco ISOs e alpha preservados. Sem OneDrive ou desligamento. Pacote v054 permanece histórico, sem estes gráficos novos.
 - Próximos recursos encontrados: textos de efeitos/atributos nos atlas 1587/1588, ainda não editados. O catálogo gráfico anterior de 20 candidatos não os incluía. Não reabrir pôsteres Wanted/títulos decorativos dispensados. Os 13 rótulos de falantes continuam pendentes; não repetir investigação de padding sem hipótese nova.
 
 ## Continuidade v056 — lacunas observadas de Satcom e saídas
 
-- Versão atual `translations/interface-v056.json`, MAP v044/layout v005; iniciador, preparador e auditor atualizados. Manual `docs/interface-v056.md`. SHA-256 `16a3369fd5170260623b1a029db9f43b85b98d9bb0747edc093882673fc271c1`.
+- Versão atual `translations/interface-v056.json`, MAP v044/layout v005; iniciador, preparador e auditor atualizados. Manual `docs/historico/interface-v056.md`. SHA-256 `16a3369fd5170260623b1a029db9f43b85b98d9bb0747edc093882673fc271c1`.
 - Corrigidos Select a shop → Qual loja?, Current → Atual e Target → Meta, nos offsets ELF 0x32CB78/0x32C1C0/0x32C248. O endereço do primeiro usa LUI no delay slot de branch; os formatos financeiros ficavam fora da regex histórica. Executado encaminhamento escalar original dos três argumentos, com memória simulada para os valores financeiros; não executar/promover genericamente candidatos sem referência. Preservar `%8dG`, posição do parâmetro, LF e NUL original. “Escolha a loja” tem 14 bytes e não cabe no orçamento original de 13; não omitir artigos para caber.
 - A string ELF de Mapa do mundo já estava traduzida; a captura revelou 113 prefixos em nós de saída no MAP: oito tipo 6, 105 tipo 7, payloads exatos de 204/216 bytes, dentro das 300 árvores conhecidas. Loaders 0x44F74/0x45064 e getters virtuais conferidos. Somente Overworld Map → Mapa do mundo, ambos 13 bytes ASCII; NUL em +13 e todos os bytes seguintes imutáveis. Há 86 janelas com metadados não zerados após o texto; não são padding/espaço disponível. Preservar IDs, flags, destinos e scripts. Não liberar outros nomes de nós ou os 839 campos dos tipos 2/3 por semelhança.
 - `tools/satcom_observed_gaps.py` e `translations/satcom-lacunas-v001.json`, política exata `satcom-observed-gaps-and-fixed-exit-labels-v001`, validam integralmente o pai v055. Despachar `satcom_gap_release` antes de `battle_atlas_release`/`remaining_name_release`; auditor de capacidade acompanha a cadeia sem reabrir nomes encerrados.
@@ -1812,7 +1822,7 @@ v052 íntegro; sem alterações no conteúdo do jogo. Relatório limites-nomes-v
 
 ## Continuidade v057 — preferência Mundo aberto
 
-- Por pedido explícito do usuário, usar **Mundo aberto** nos 113 avisos de saída e no fallback ELF 0x317720, em vez de Mapa do mundo. Os demais textos da v056 permanecem intactos. Versão atual `translations/interface-v057.json`; iniciador/preparador/auditor atualizados. Manual no início de docs/interface-v056.md.
+- Por pedido explícito do usuário, usar **Mundo aberto** nos 113 avisos de saída e no fallback ELF 0x317720, em vez de Mapa do mundo. Os demais textos da v056 permanecem intactos. Versão atual `translations/interface-v057.json`; iniciador/preparador/auditor atualizados. Manual no início de docs/historico/interface-v056.md.
 - `tools/exit_wording_revision.py`, política `user-approved-mundo-aberto-fixed-prefix-v001`, compila o pai v056 exato e revê somente 114 patches existentes. Nova string ASCII de 12 bytes: NUL adicional em +12 dentro do prefixo antigo, NUL original em +13 e todos os campos seguintes preservados. Não ampliar slots nem editar receitas históricas. Despachar exit_wording_revision antes das sobreposições anteriores.
 - SHA-256 v057: `2944c2aae3516e1eeadb2c2e3a101017be96b9386e0b5c811232ffaa5a994ae8`. Quatro testes específicos passaram; preflight e iniciador conferidos, validação visual ainda pelo usuário. Contagens, fontes, atlas, armas, saves e BIOS inalterados; cinco ISOs de trabalho e alpha preservados. Sem PCSX2, OneDrive ou desligamento nesta revisão.
 
@@ -1822,7 +1832,7 @@ v052 íntegro; sem alterações no conteúdo do jogo. Relatório limites-nomes-v
 
 ## Continuidade v058 — aplicação completa das armas aprovadas
 
-- A ordem de aguardar foi revogada pelo comando de 31/10/2026: aplicar tudo em uma rodada e desligar ao concluir. Versão atual `translations/interface-v058.json`, MAP v044/layout v005; iniciador, preparador e auditor atualizados. Manual `docs/interface-v058.md`. ISO SHA-256 `45724669564ec8bd9ef5303d85c4a4387707464de5c519776e70f93fb2d6a0fd`.
+- A ordem de aguardar foi revogada pelo comando de 31/10/2026: aplicar tudo em uma rodada e desligar ao concluir. Versão atual `translations/interface-v058.json`, MAP v044/layout v005; iniciador, preparador e auditor atualizados. Manual `docs/historico/interface-v058.md`. ISO SHA-256 `45724669564ec8bd9ef5303d85c4a4387707464de5c519776e70f93fb2d6a0fd`.
 - O documento recebido tem SHA-256 `4a622a8682d61f865c797eb4af7c435396aea7e38ba7fc5996f00adcf2ee8dcf`; usou-se sua tabela completa, declarada equivalente ao CSV. Conferidos os 175 IDs/originais/valores atuais e os bytes reais, todos coincidindo com as estimativas. Aplicados 86 ALTERAR, zero já aplicados nesse grupo, 89 MANTER preservados, zero fallback e zero conflito. O 1042/Rede elétrica é MANTER, não tradução nova. As 15 munições 835–849 ficaram intactas.
 - `tools/approved_weapon_names.py`, política `human-approved-86-weapon-names-fixed-fields-v001`, manifesto `translations/armas-aprovadas-v001.json`. O pai v057 é validado integralmente; novos nomes e ações têm opt-in weapon_approval, despachado antes das políticas históricas. Não relaxar proteção geral, teto 16 ou as exceções antigas de 18/19 bytes. A referência de batalha deve herdar a saída validada do pai, pois o compilador legado direto conserva corretamente o teto 18.
 - Atualizadas 91 referências de ações com os mesmos nomes aprovados, sem mexer nos campos de atributos. Há alias Grenade Gun no item 946, fora da autorização: o 55 muda e o 946 permanece intacto, com exceção explícita no manifesto. Não traduzir 946 automaticamente. As exceções terminológicas só valem para os itens 5/Tiger Claw, 59/Remote Wrench, 247/Swatter e 252/Drill Gun e suas ações; outros contextos continuam protegidos.
@@ -1832,7 +1842,7 @@ v052 íntegro; sem alterações no conteúdo do jogo. Relatório limites-nomes-v
 
 ## Continuidade v059 — efeitos e atributos de batalha
 
-- Versão atual `translations/interface-v059.json`, pai v058, MAP v044/layout v005. Iniciador, preparador e auditor atualizados. Manual `docs/interface-v059.md`, relatórios `reports/interface-v059.json` e delta. SHA-256 ISO `ab243c520f6e84169d52ee765cb71faeeeb605fb79b34aecd9adc126ea008094`.
+- Versão atual `translations/interface-v059.json`, pai v058, MAP v044/layout v005. Iniciador, preparador e auditor atualizados. Manual `docs/historico/interface-v059.md`, relatórios `reports/interface-v059.json` e delta. SHA-256 ISO `ab243c520f6e84169d52ee765cb71faeeeb605fb79b34aecd9adc126ea008094`.
 - `tools/battle_effect_atlas.py`, política exata `battle-effect-original-ink-bounds-v001`, manifesto `translations/batalha-efeitos-v001.json`. Libera somente 34 rótulos dos TIM2 comprimidos 1587/1588 em MMBATTLE.BIN. Seletores ELF 0x109108/0x109130 e fonte original vinculados. Slots de 18432/16384 bytes; saídas comprimidas 15669/13099, sem crescimento. Python e laço original em RAM simulada conferem o retorno de 66624 bytes; não é GPU ou PCSX2.
 - Letras completas desenhadas localmente com Impact inclinada, hash de fonte e máscaras no manifesto. Não é identificação da fonte original. Usar somente paleta existente e a caixa da tinta original, sem ampliar UVs/células. Paletas, cabeçalhos, diretório, setas, MAIN/SUB/SE, HP/SP, C Unit, Chassis e Normal preservados. Fora de alcance/Danificado têm preenchimento um pixel menor; nenhum GFI/layout alterado. Comparações original/proposta em `work/batalha-atributos-v001/`.
 - Restam quatro rótulos por contexto: Dummy, UP, DOWN e Damage Override. Não traduzir por suposição nem contar preservação como tradução. O rótulo pequeno inicialmente lido como Overpower era Underground: confirmado por ampliação e traduzido como Subsolo. Não repetir a leitura equivocada como pendência.
@@ -1844,7 +1854,7 @@ v052 íntegro; sem alterações no conteúdo do jogo. Relatório limites-nomes-v
 
 - Nova ordem expressa: tornar v059 o backup, apagar outras versões geradas e desenvolver o método dos 13 falantes em nova cópia. **Substitui a proteção permanente da antiga alpha v001**, removida nesta operação junto das ISOs v055–v058, após hashes e cópias conferidos. Original JOGO, BIOS/saves/configurações, receitas e relatórios preservados. Não recriar automaticamente a alpha antiga.
 - Backup atual independente somente leitura: `dist/backup-v059/MetalSaga-ptbr-backup-v059.iso`. Base nova independente: `work/falantes-lookup-v001/MetalSaga-ptbr-falantes-base-v059.iso`. Ambas com hash v059 `ab243c520f6e84169d52ee765cb71faeeeb605fb79b34aecd9adc126ea008094`, 1704427520 bytes. A imagem jogável em work/interface-v059/ permanece igual e o iniciador continua abrindo-a. Restam duas ISOs em work/ e o backup fora da retenção. Não modificar/apagar esse backup; novas experiências ficam na base separada.
-- Operação restrita em `tools/preserve_v059.py`, ledger `reports/backup-v059.json`. Somente cinco caminhos/hash antigos exatos foram removidos; futuros runs preservam o histórico de limpeza. Não usar como limpeza geral nem ampliar a outros arquivos. Manual unificado `docs/falantes-lookup-v001.md`.
+- Operação restrita em `tools/preserve_v059.py`, ledger `reports/backup-v059.json`. Somente cinco caminhos/hash antigos exatos foram removidos; futuros runs preservam o histórico de limpeza. Não usar como limpeza geral nem ampliar a outros arquivos. Manual unificado `docs/historico/falantes-lookup-v001.md`.
 - `tools/speaker_lookup_prototype.py` propõe marcadores ~0…~4 somente nos 13 IDs explícitos msgn, e uma rotina de 170 bytes que remapeia A0/S2 antes do strlen em ELF+0x1FD9D8. Restrita ao RA original msgn 0x2C5550 salvo em SP+0, somente token completo e NUL. Nomes completos Trabalhador/Homem/Transportador/Gato/Cão, sem abreviação; códigos GFI existentes. Tabela desalinhada seleciona strcpy escalar já provado. Demais bytes dos registros e registradores vivos preservados nas sondas. Nenhuma colisão de rótulo nos 7231 registros conhecidos; não generalizar a fontes desconhecidas.
 - **É só protótipo, não aplicado:** `can_apply_to_iso: false`; endereço 0x6A0000 é RAM sintética, não espaço autorizado no jogo. Programa e propostas com bytes de registros ficam somente em work/falantes-lookup-v001/. Não importar marcadores ao compilador legado sem rotina instalada, nem mudar contagens de tradução. Os 13 rótulos continuam pendentes na ISO, cujos bytes/hash não mudaram.
 - Relatório `reports/falantes-lookup-v001.json` inclui armazenamento: ELF com um PT_LOAD, fim declarado 0x4B599C; limpeza BSS termina em 0x4B59A0. Há 12 referências conservadoras ao fim da imagem. Padding de arquivo 0x54–0x1000 não é RAM carregada. Candidato: novo segmento com payload em arquivo+0x100, VA 0x4B59A0 e heap a partir de 0x4B5A50; **ainda bloqueado**. Próximo trabalho é provar os consumidores/inicialização/reset/alocação dessas 12 referências, preservando o limite original da limpeza BSS. Não simplesmente substituir todas as constantes, invadir BSS, aumentar registros SSD ou tratar zeros como code cave.
@@ -1863,12 +1873,12 @@ v052 íntegro; sem alterações no conteúdo do jogo. Relatório limites-nomes-v
 - Novo banco: entrada externa 2 do MAP.MCT em 0x202B7000, 409 registros de 44 bytes, nome NUL de 32 bytes a partir de +12. Traduzidos 108 campos/55 valores distintos; Boy→Menino somente nos IDs map.model.name.0124/0152, offsets 0x202B8560/0x202B8A30. Outros 301 campos, incluindo 19 nativos, preservados. IDs, atributos, ordem e payloads intactos; até 31 bytes mais NUL. Nomes próprios/únicos e Hunter/Soldier/Punk preservados. Revisão bilíngue somente em work/npc-menus-v001/revisao-local.json.
 - O getter padrão ELF+0x7D530 retorna registro+12 e é usado pelo caminho 0x1FDB00 quando não existe nome explícito. Prova por instruções originais com busca de ator modelada; não executa carregamento completo/alocador/GPU. Rótulos explícitos continuam tendo prioridade. Os 13 slots curtos e o protótipo de lookup permanecem bloqueados pela reserva de memória; nenhum marcador ou rotina daquele protótipo foi instalado.
 - Sim/Não: classe de opções 0x99EA8 usava strlen>>1 e atualização 0x4F898. Em tamanho 22/modo 1, larguras antigas Sim=22/Não=44 contra avanços 30/33. O wrapper 0x99F78–0x99FA8 (48 bytes) encaminha agora à medição nativa 0x3DD60, usando o tamanho de desenho e layout v005. Preserva escala 0.9, estilo, SP e registradores conferidos; sem novo heap/segmento, código em padding ou mudanças de fontes. Não aplicar deslocamentos X nem espaços artificiais. A classe é compartilhada: conferir também outras escolhas e listas no teste visual do usuário.
-- Contagens: interface 4297 unidades heterogêneas; itens 627; MAP 6044 alterados/5991 corpos-opções/991 referências explícitas, sem aumento dessas três contagens por nomes padrão. Passaram 56 testes distintos (11 novos/45 regressão), preflight e atalhos sem abrir PCSX2. Delta integral v059→v060: 929 bytes em 109 patches, diretório e fontes/layout iguais. Documentação docs/interface-v060.md e reports/interface-v060*.json. Alinhamento e novos nomes aguardam validação visual; não declarar resolvidos visualmente. Três ISOs de trabalho, limite cinco; sem OneDrive ou desligamento nesta rodada.
+- Contagens: interface 4297 unidades heterogêneas; itens 627; MAP 6044 alterados/5991 corpos-opções/991 referências explícitas, sem aumento dessas três contagens por nomes padrão. Passaram 56 testes distintos (11 novos/45 regressão), preflight e atalhos sem abrir PCSX2. Delta integral v059→v060: 929 bytes em 109 patches, diretório e fontes/layout iguais. Documentação docs/historico/interface-v060.md e reports/interface-v060*.json. Alinhamento e novos nomes aguardam validação visual; não declarar resolvidos visualmente. Três ISOs de trabalho, limite cinco; sem OneDrive ou desligamento nesta rodada.
 
 ## Pendências visuais recebidas após v060 — não aplicar ainda
 
 - Aviso de tanque imobilizado (immobile/Overloaded/No engine installed/No C Unit installed) registrado em docs/pendencias-atuais.md por ordem de somente anotar; não inferir semântica independente de sobrecarga só pela captura.
-- Equipamento: Status/Equip, MEMBER LIST, VEHICLE LIST e Compare parts ainda em inglês. Caça: revisar abreviações Máq./Veíc./Descon. O usuário solicitou pesquisa na internet sobre ampliar limites, mas proibiu modificar o jogo nesta rodada enquanto testa v060. Documentação em docs/menus-equipamento-limites-v001.md; somente docs alterados.
+- Equipamento: Status/Equip, MEMBER LIST, VEHICLE LIST e Compare parts ainda em inglês. Caça: revisar abreviações Máq./Veíc./Descon. O usuário solicitou pesquisa na internet sobre ampliar limites, mas proibiu modificar o jogo nesta rodada enquanto testa v060. Documentação em docs/historico/menus-equipamento-limites-v001.md; somente docs alterados.
 - Capacidade atual desses três literais ELF: sete bytes antes do NUL; propostas Máquinas/Veículos/Desconhecidos usam 9/9/13 bytes no codec GFI. Dez ocorrências relacionadas detectadas, com ponteiros em dados e candidatos LUI/ADDIU. Isso não comprova todos os leitores nem libera crescimento. Compare parts localizado em 0x32B250 fora do catálogo conservador; Status/Equip em 0x32B110/0x32CE80. Cabeçalhos MEMBER LIST/VEHICLE LIST não encontrados como ASCII exato no ELF: origem desconhecida, não necessariamente imagens.
 - Pesquisa pública Busin0Translation confirma métodos documentados de realocação/ponteiros/layout, sem compatibilidade automática ou código incorporado. Recomendação futura: provar armazenamento carregado, leitores/buffers e largura visível antes de redirecionar referências. Não usar padding/BSS como espaço livre nem transferir provas de itens ou dos 13 falantes para essas categorias. Manter v060 e atalhos intactos até nova implementação autorizada.
 - Novas pendências somente registradas: TOWN LIST no teletransporte; Name/Level/Time/Saved no detalhe do save; NO DATA nas linhas vazias e painel; instrução Light the center and win a prize! e Exit na máquina de venda. Preservar cidades e dados do save. BONUS aparece na captura, mas não revoga a dispensa anterior de recriar títulos de minigames. Origem binária ainda não investigada. Ver docs/pendencias-atuais.md.
@@ -1907,14 +1917,14 @@ v052 íntegro; sem alterações no conteúdo do jogo. Relatório limites-nomes-v
 
 ## Continuidade v063 — capturas, montagem e nomes aprovados
 
-- O pedido posterior de continuar encerrou a pausa acima. Nova base translations/interface-v063.json sobre v062, MAP regiao-inicial-v045.json sobre v044, fontes/layout v005 preservados. Manual docs/interface-v063.md; manifesto translations/capturas-v001.json. Não alterar retroativamente pais ou manifestos históricos. Os atalhos devem acompanhar somente a construção concluída e verificada.
+- O pedido posterior de continuar encerrou a pausa acima. Nova base translations/interface-v063.json sobre v062, MAP regiao-inicial-v045.json sobre v044, fontes/layout v005 preservados. Manual docs/historico/interface-v063.md; manifesto translations/capturas-v001.json. Não alterar retroativamente pais ou manifestos históricos. Os atalhos devem acompanhar somente a construção concluída e verificada.
 - Política captured-gaps-context-and-approved-names-v001 em tools/capture_release.py. Dispatch capture_release precede screen_followup_release no compilador UI; capture_context_review precede context_finish_review no MAP. Vincular pais e saídas por hash; permitir somente 18 adições físicas e seis revisões UI. São 20 unidades novas: sete literais, três itens, sete nomes de mapa, EQUIPAMENTOS e duas variantes de Primeiro golpe; interface 4362, nomes de itens 633. MAP permanece 6044 alterados/5991 corpos-opções/991 referências explícitas; 108 nomes padrão herdados. Não contar revisão como diálogo novo.
 - Escolhas posteriores do usuário: item 190 Colete quebrado substitui Colete avariado; item 336 Renascimento substitui Revigorante. Atualizar também a referência lógica reaction.0203a, preservando Evil Toy Sword, pipes, todas as demais strings, 179 chaves, referências e cauda opaca. Rebuild sem edições deve reproduzir o pool compilado do pai, não a tabela flat histórica. O comparador normaliza somente a união de 24 bytes do prefixo do item 336.
 - Itens 665/666/667: Minério ignoto/Minério médio/Minério grande, 15 bytes cada. Ignoto significa desconhecido; não remover acentos, abreviar ou aumentar o teto de 16 bytes. Cinco campos físicos de 24 bytes com atributos/registros intactos. Não liberar outros nomes protegidos ou bloqueados por semelhança.
 - Montagem: título lógico 318 Combinar peças; ELF 0x341CA8 Escolha a peça %s. Quatro células de oito bytes em 0x349EA0/EA8/EB0/EB8 passam de first/second/third/last a 1/2/3/4. Quatro ponteiros em 0x2FCB38 e argumento %s intactos. Não traduzir first como nome próprio nem renomear serviço globalmente como montagem de mapas. Pool UI de 378 ponteiros precisa preservar aliases e todas as demais strings.
 - MAP v045 revisa somente map.msg.0be1a0e0: ...Dis...assembler... seguido de te... desmonta...! e risada original Mwahahahaha!. Alvo 53 bytes/capacidade 55, registro 88/cabeçalho 32, LF/TAB e controles preservados. Adaptação contextual do trocadilho original Dis...assemble; não alegar que a fonte dizia literalmente o nome completo. Os demais corpos/opções/rótulos v044 ficam idênticos.
 - Literais: Sem inimigos por perto. em 0x3179B0; Equipar na célula de oito bytes em 0x349540; Quem aprenderá? no formato de 32 bytes em 0x342DD0. Preservar primeira linha %-20s    %8dG, LF, parâmetros, NUL, caudas e ausência de referências interiores. Não alterar ajuda de Scout Mode por conter First Strike.
-- Sete rótulos de locais: Laboratório Médico Iwasaki, Estranha cápsula de transporte, Tenda do Grand Master, Portão leste da Ponte do Lago. Limites/offsets em docs/interface-v063.md; campos até 32 bytes dentro de nós tipo 2/7 existentes, sem mover registros, nós ou scripts. Preservar Iwasaki/Grand Master. Pedido específico supera a preservação anterior do descritor inglês nesses rótulos; não autoriza substituição global em narrativa.
+- Sete rótulos de locais: Laboratório Médico Iwasaki, Estranha cápsula de transporte, Tenda do Grand Master, Portão leste da Ponte do Lago. Limites/offsets em docs/historico/interface-v063.md; campos até 32 bytes dentro de nós tipo 2/7 existentes, sem mover registros, nós ou scripts. Preservar Iwasaki/Grand Master. Pedido específico supera a preservação anterior do descritor inglês nesses rótulos; não autoriza substituição global em narrativa.
 - EQUIPAMENTOS ocupa 159×10 pixels nativos, gap 3, célula [4,180,176,192] do atlas S_PACK+0x8C830, com Q/P originais. Sem resampling, sem alterar cinco títulos herdados, paletas, cabeçalhos ou UVs. Primeiro golpe altera duas variantes da entrada 1586 de MMBATTLE.BIN, seletor ELF 0x1090E0=0x24020632. Somente os retângulos de tinta originais, fonte Impact inclinada, quatro tons/paleta original; diretório, outros pixels, slot e padding preservados. Descompactador original conferido em RAM simulada; não é PCSX2. Previews: python tools/capture_release.py --previews.
 - Os 13 falantes explícitos curtos e categorias abreviadas são pendências independentes. As 16 revisões históricas de nomes já foram tratadas nas v052–v054; auditor da v063 confirma zero bloqueadas nesse conjunto. Não generalizar aprovação das fontes de Nina para novos gráficos. Usuário faz a navegação; registrar validação visual pendente. Preservar backup v059 e limite de cinco ISOs de trabalho. Sem OneDrive ou desligamento nesta rodada.
 
@@ -1922,13 +1932,13 @@ v052 íntegro; sem alterações no conteúdo do jogo. Relatório limites-nomes-v
 
 ## Continuidade v064 — Carregar, Vendas e bloco de créditos
 
-- Versão atual translations/interface-v064.json sobre pai v063 exato, MAP v045 e layout v005. ISO work/interface-v064/MetalSaga-ptbr-interface-v064.iso, SHA-256 27ed954e7a018e9769c0d4e394f8c41da8beeb6f2e2eccad24c1c2a0a9e3db4e. Iniciador, atalho de pasta, preparador e auditor acompanham v064; iniciadores conferidos em simulação. Manual docs/interface-v064.md; relatórios interface-v064 e interface-v064-delta.
+- Versão atual translations/interface-v064.json sobre pai v063 exato, MAP v045 e layout v005. ISO work/interface-v064/MetalSaga-ptbr-interface-v064.iso, SHA-256 27ed954e7a018e9769c0d4e394f8c41da8beeb6f2e2eccad24c1c2a0a9e3db4e. Iniciador, atalho de pasta, preparador e auditor acompanham v064; iniciadores conferidos em simulação. Manual docs/historico/interface-v064.md; relatórios interface-v064 e interface-v064-delta.
 - Retomada após desligamento: v063 íntegra, sem transação ativa encontrada. Política sales-load-and-attract-credit-v001 em tools/title_menu_revision.py; manifesto translations/menu-titulo-v001.json. Dispatch title_menu_release precede capture_release; validar pai exato e três patches herdados revisados/20 adições, sem sobreposições. Comparador exige v063 exata, sem normalizar bytes adicionais. Auditor de capacidade herda v063 após validar vínculo.
 - VENDAS usa glifos nativos na célula direita [120,144,256,156] do atlas S_PACK+0x8C830. HABILIDADES à esquerda e títulos anteriores intactos. Interface 4363, somente uma unidade nova. Itens continuam 633/610 distintos, MAP 6044/5991/991 e 108 nomes padrão, sem mudanças de bytes desses textos. Mantêm-se as 13 referências curtas e categorias abreviadas pendentes.
 - CARREGAR foi criado como palavra completa pela ferramenta integrada imagegen, usando o master aprovado apenas como referência de estilo. Master/PNG indexado e três comparações em work/title-revision-v064/; preservar carregar-master.png e carregar-paleta-original.png, vinculados por hash. Compilação não repete chamada de imagem. Redução uniforme para corpo branco de 16 pixels, célula 228×24, mesma paleta/alpha RTITLE. NOVO JOGO/INSTALAR e bordas/fundo/fade desse atlas mantêm seus pixels. Remover crédito antigo de y238..253; frame 1 fica (14,128,242,152;114,12), sem rodapé e sem deslocar o centro do botão.
 - O bloco oficial foi localizado em ADATA/ATTLTEX.SDA, textura 1, offset 0x40430, 512×512/8 bpp. Não estava incorporado ao vídeo; DEMO.STM foi apenas inspecionado. As três linhas oficiais mantêm seus índices, movidas 14 pixels para cima no atlas. A quarta linha é exatamente tradução: Kernell Tozi, branca/contorno preto, Arial Bold 11 rasterizada nitidamente. A fonte é aproximação visual, não identificação da fonte original; arquivo instalado vinculado por hash, sem distribuí-lo.
 - O nó 5 de ATTLSCN.LDT em 0xCB8 é ampliado: altura 40→54, meia altura 20→27, centro Y176→183, limites locais -19/20→-26/27, UV superior Y298/512→284/512. Largura e UV inferior intactos. Topo local 157 preservado; base local 196→210. As projeções isoladas 381/420→381/434 assumem origem 224 e não comprovam a posição final após o leitor/transforms. Não tratar os encadeamentos dos nós como parentesco hierárquico sem prova do leitor.
-- Amostra compartilhada de fade [320,290,336,298] foi copiada sem perda para [480,480,496,488], com bordas transparentes verificadas; doze chaves UV do LDT recebem translação 160/512,190/512. Offsets em docs/interface-v064.md e manifesto. A primeira tentativa recusou sobrescrever essa amostra e não gerou ISO; não contornar esse guard sem transporte e censo completos. Logos, demais pixels, paletas, cabeçalhos, tempos e relações entre nós preservados. Leitor LDT/interpolação/GPU ainda não executados: exigir teste visual do título e fade pelo usuário. O crédito pertence agora ao bloco ADATA, sem herdar a cor de Carregar.
+- Amostra compartilhada de fade [320,290,336,298] foi copiada sem perda para [480,480,496,488], com bordas transparentes verificadas; doze chaves UV do LDT recebem translação 160/512,190/512. Offsets em docs/historico/interface-v064.md e manifesto. A primeira tentativa recusou sobrescrever essa amostra e não gerou ISO; não contornar esse guard sem transporte e censo completos. Logos, demais pixels, paletas, cabeçalhos, tempos e relações entre nós preservados. Leitor LDT/interpolação/GPU ainda não executados: exigir teste visual do título e fade pelo usuário. O crédito pertence agora ao bloco ADATA, sem herdar a cor de Carregar.
 - Pedido mantido em espera: trocar Minério ignoto por Minério pequeno somente quando o usuário liberar; ele pediu não aplicar ainda. Não confundir retomada de menus com aprovação dessa troca. Item665 permanece v063.
 - Passaram 49 testes distintos (14 novos/35 regressão), preflight e comparação integral: 11059 bytes em 23 patches previstos; diretório/ELF/fontes/layout/vídeos/itens/diálogos idênticos à v063. Backup v059 teve hash e somente leitura reconferidos; cinco ISOs de trabalho, removida só a antiga base falantes-lookup-v001/MetalSaga-ptbr-falantes-base-v059.iso pela retenção. Receitas/relatórios e backup protegido em dist/ intactos; recriar base em cópia controlada se necessário. Sem PCSX2, OneDrive ou desligamento nesta rodada.
 
@@ -1938,7 +1948,7 @@ v052 íntegro; sem alterações no conteúdo do jogo. Relatório limites-nomes-v
 - Versão atual translations/interface-v065.json, pai v064 exato, MAP v045 e fontes/layout v005. Política credit-native-hinted-integer-raster-v001 em tools/credit_readability.py; manifesto translations/credito-legivel-v001.json. Dispatch credit_readability_release precede title_menu_release. Compilar o pai imutável e revisar somente title.official-block-credit, mantendo tamanho e origem do patch. Comparador exige exatamente v064, sem normalizar outros intervalos; auditor de capacidade valida o filho e herda v064.
 - Texto permanece tradução: Kernell Tozi. Arial Bold desenhada diretamente em 12 pixels; origem X inteira e avanço arredondado para cima por glifo, sem resize posterior. Limiar128, máscara129×15, branco/preto/transparente originais, contorno1. E minúsculo6×7, espaço interno de quatro pixels e abertura direita preservados por teste. Não foi necessário alterar GFI, layout de diálogos, nome de item ou qualquer codificação do motor.
 - Somente [275,323,510,338] da textura ADATA é revista. A linha superior extra era padding transparente da região oficial: conferir antes de escrever. Todos os pixels de tinta/contorno das três linhas oficiais permanecem, assim como geometria ATTLSCN inteira, amostra de fade, UVs, CARREGAR, VENDAS e demais patches v064. Não contar esta revisão como texto novo; contagens 4363 UI/633 itens/610 valores/6044 MAP/5991 corpos-opções/991 falantes explícitos e 108 nomes padrão mantidas. Minério pequeno segue em espera.
-- A nova proposta ainda exige teste visual do usuário em tamanho normal. Preview work/credit-v065/comparacao.png; reprodução local python tools/credit_readability.py, sem IA/APIs. Preservar fonte instalada por hash; ela é aproximação visual, não identificação da família original. Manual docs/interface-v065.md.
+- A nova proposta ainda exige teste visual do usuário em tamanho normal. Preview work/credit-v065/comparacao.png; reprodução local python tools/credit_readability.py, sem IA/APIs. Preservar fonte instalada por hash; ela é aproximação visual, não identificação da família original. Manual docs/historico/interface-v065.md.
 
 - Entrega v065: 35 testes distintos (9 novos/26 regressão), preflight e comparação integral aprovados: 697 bytes em um único patch, somente na faixa do crédito; diretório/ELF/GFI/layout/cena/UVs/itens/diálogos idênticos à v064. ISO work/interface-v065/MetalSaga-ptbr-interface-v065.iso, SHA-256 b7cb81733648703bd6ff3898cb7dfae5b35c97a751f05ae4032c2ba034f96275. Atalhos/preparador/auditor atualizados; simulações dos dois iniciadores aprovadas, capacidade auditada. Backup v059 íntegro/somente leitura; cinco ISOs de trabalho, removida somente a antiga interface-v060 pela retenção. Sem PCSX2, OneDrive ou desligamento. Relatórios interface-v065 e interface-v065-delta; aguardar conferência visual do novo crédito.
 
@@ -1949,7 +1959,7 @@ v052 íntegro; sem alterações no conteúdo do jogo. Relatório limites-nomes-v
 - O pedido posterior de começar a tradução encerrou a pausa dos relatos.
   Atual `translations/interface-v067.json`, sobre v066 integral, e MAP
   `translations/regiao-inicial-v047.json`, sobre v046. Manual
-  `docs/interface-v067.md`. Usar layout v005 e os atalhos da v067 após
+  `docs/historico/interface-v067.md`. Usar layout v005 e os atalhos da v067 após
   construção verificada. Minério pequeno segue aguardando liberação específica.
 - Política `reported-diary-native-ellipsis-map-and-dance-v001` em
   `tools/screenshot_backlog.py`, manifesto `translations/relatos-pos-v066-v001.json`.

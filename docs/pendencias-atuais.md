@@ -25,7 +25,7 @@ Venda no equipamento; segunda tabela Sim/Não dos minigames; corpo Binramen;
 dois gritos adaptados para Nãããão. A ordem atual de resolver as pendências
 também libera Minério pequeno. Máquinas/Veículos/Desconhecidos aparecem por
 extenso com reorganização dos mesmos 72 bytes e referências atualizadas.
-Manual, evidências, limites e roteiro em `docs/interface-v070.md`.
+Manual, evidências, limites e roteiro em `docs/historico/interface-v070.md`.
 
 Restam os 13 rótulos explícitos Worker×9/Man/Transporter/Cat/Dog. Foram
 classificados os 12 consumidores de memória e provados seis argumentos,
@@ -67,7 +67,7 @@ Royal Flush, Straight Flush, Full House e Flush substituem os nomes traduzidos
 menos usuais. Poker e Blackjack padronizam os títulos; instruções, quadra,
 trinca, sequência e pares permanecem em português. Sete planos NDATA e dois
 literais revisados; conferência visual em partida pendente. Referências e
-procedimento em `docs/interface-v069.md`. As contagens UI e MAP não aumentam.
+procedimento em `docs/historico/interface-v069.md`. As contagens UI e MAP não aumentam.
 
 ## Minigames consolidados na v068 — conferência em partida pendente
 
@@ -76,7 +76,7 @@ minigames. A v068 localiza os recursos conhecidos, com 200 rótulos, 17 novos
 painéis, três inscrições e 27 textos internos, preservando seis painéis já
 em português. Catálogo de 107 recursos revisados em
 `reports/minigames-cobertura-v001.json`; procedimentos e roteiro em
-`docs/interface-v068.md`. Não equivale a cobertura de todas as chamadas no
+`docs/historico/interface-v068.md`. Não equivale a cobertura de todas as chamadas no
 PCSX2. Conferir resultados animados, cartas, comandos, rótulos pequenos e
 estados de seleção. Nomes de músicas e sapos permanecem próprios.
 
@@ -85,7 +85,7 @@ estados de seleção. Nomes de músicas e sapos permanecem próprios.
 
 O pedido posterior de iniciar a tradução encerrou a pausa de recepção.
 A v067 aplica os relatos abaixo. Procedimento, offsets, limites e roteiro
-em docs/interface-v067.md. Conferir em partida Sem tanques, Meu braço!,
+em docs/historico/interface-v067.md. Conferir em partida Sem tanques, Meu braço!,
 Vila dos Aposentados, Túnel 1 - Ferrovia Continental, Encouraçado Tiamat,
 TEMPO/Dançar/Sair/Ajuda, a confirmação de pintura e as duas falas de MC Hamir.
 O texto sobre o coração recebe aviso conservador de largura. As descrições
@@ -145,7 +145,7 @@ das bebidas, do botão e o rodapé. Títulos decorativos e arte das embalagens
 mantidos conforme a regra anterior. Confirmar seletores/recortes, cor dos
 rótulos, cedilha de PEÇAS e acentos dos locais em partida.
 
-Procedimentos e limites em docs/interface-v066.md; comparações locais em
+Procedimentos e limites em docs/historico/interface-v066.md; comparações locais em
 work/interface-v066-investigacao/. O crédito v065 permanece igual e ainda
 não recebeu aprovação visual do usuário. Minério pequeno continua em espera.
 
@@ -159,7 +159,7 @@ A v065 usa rasterização direta no tamanho final, corpo 12 e posições inteira
 por letra. Abertura e espaço interno de e ficam protegidos por testes. Somente
 a faixa da assinatura é revista; as três linhas oficiais, a geometria do bloco,
 CARREGAR e VENDAS permanecem v064. Preview: work/credit-v065/comparacao.png;
-procedimento em docs/interface-v065.md. Conferir novamente em tamanho normal
+procedimento em docs/historico/interface-v065.md. Conferir novamente em tamanho normal
 no PCSX2; a nova proposta ainda não tem aprovação visual do usuário.
 
 ## Título e vendas aplicados na v064 — teste visual pendente
@@ -170,7 +170,7 @@ aprovado. O crédito antigo foi removido do sprite do botão e a quarta linha
 com texto branco/contorno preto, sem herdar a cor do botão. As três linhas
 oficiais conservam os pixels; os UVs e limites do próprio bloco foram ajustados.
 Conferir a entrada, o fade, as opções e o crédito em partida: o leitor LDT/GPU
-não foi executado. Ver docs/interface-v064.md e as comparações locais.
+não foi executado. Ver docs/historico/interface-v064.md e as comparações locais.
 
 **Pedido em espera:** Minério ignoto→Minério pequeno foi solicitado, mas o
 usuário pediu não aplicar ainda. O item 665 e os demais itens permanecem v063.
@@ -188,7 +188,7 @@ O pedido posterior de continuar encerrou a pausa descrita abaixo. A v063
 aplica Colete quebrado, Renascimento (nome escolhido pelo usuário), três
 minerais, o aviso de Busca, Combinar peças/Escolha a peça 1..4, o trocadilho de
 Disassembler, Equipar, EQUIPAMENTOS, Quem aprenderá?, quatro nomes de locais
-em sete campos e duas variantes de Primeiro golpe. Ver docs/interface-v063.md.
+em sete campos e duas variantes de Primeiro golpe. Ver docs/historico/interface-v063.md.
 Os relatos abaixo continuam como histórico, não como bloqueio de execução.
 
 Próxima conferência em partida: esses elementos e o alinhamento de Nível/Prêmio
@@ -248,7 +248,7 @@ Vitrola em 11 rótulos e seus comandos, Toca da Cobra no nome e aviso da caverna
 ITENS/HABILIDADES, Reboque/Rebocar/Soltar reboque e a janela de descarte de
 placas, com Carga/Livre. Corrigida uma coluna antes dos números de Nível e
 Prêmio, preservando parâmetros e valores. Aparência final aguarda o usuário.
-Manual e roteiro em docs/interface-v062.md. Faixas musicais e Crimson Manzier
+Manual e roteiro em docs/historico/interface-v062.md. Faixas musicais e Crimson Manzier
 (equipamento único 176) preservados.
 
 Passaram 60 testes distintos e a comparação integral confirmou apenas 1.268
@@ -267,7 +267,7 @@ históricos abaixo foi revogada por essa ordem.
 
 A v061 trata os avisos do tanque, Nome/Nível/Tempo/Salvo, Vazio, Equipamento,
 Comparar, CIDADES/MEMBROS/FROTA e a instrução/comandos da máquina de venda.
-Detalhes e roteiro em docs/interface-v061.md. Aparência final aguarda partida.
+Detalhes e roteiro em docs/historico/interface-v061.md. Aparência final aguarda partida.
 Não houve execução do emulador pelo Codex.
 
 Ainda pendentes: expansão das categorias Máq./Veíc./Descon., revisão de Bio/Cyber
@@ -301,7 +301,7 @@ jogável continua v060. Evidência: captura fornecida pelo usuário,
 Novas capturas mostram Status/Equip, MEMBER LIST, VEHICLE LIST e Compare parts
 em inglês; no menu Caça, Máq., Veíc. e Descon. precisam de nomes completos.
 O usuário pediu pesquisar ampliação de limites, sem modificar o jogo enquanto
-testa v060. Investigação e plano em docs/menus-equipamento-limites-v001.md.
+testa v060. Investigação e plano em docs/historico/menus-equipamento-limites-v001.md.
 Foram localizados literais e referências candidatos no ELF: os três rótulos
 têm capacidade atual de sete bytes; propostas exigem 9/9/13 bytes no codec.
 Realocação com referências atualizadas é uma possibilidade, ainda sem espaço
@@ -353,7 +353,7 @@ o alinhamento Sim/Não. O Codex não repetiu a navegação no PCSX2.
 A v059 é agora a cópia de segurança em dist/backup-v059/; as ISOs antigas
 v055–v058 e a antiga alpha foram removidas por nova ordem do usuário, após
 verificação integral. A imagem jogável do iniciador agora é a v060. O novo
-protótipo dos 13 falantes está em docs/falantes-lookup-v001.md: resolve os
+protótipo dos 13 falantes está em docs/historico/falantes-lookup-v001.md: resolve os
 nomes completos em RAM simulada, mas ainda exige reserva comprovada de
 armazenamento no ELF/heap. O protótipo dos 13 falantes não foi aplicado à ISO.
 
@@ -363,7 +363,7 @@ não existe rótulo explícito no diálogo; não resolvem os 13 rótulos curtos 
 Outros 301 campos, incluindo 19 nativos, ficam intactos. A correção de Sim/Não
 substitui somente a medição de largura da classe de opções pela medição nativa
 dos glifos, sem modificar fontes. Conferir visualmente o carregamento de dados,
-outras escolhas e listas. Manual docs/interface-v060.md; 56 testes passaram e
+outras escolhas e listas. Manual docs/historico/interface-v060.md; 56 testes passaram e
 a comparação integral confirmou 929 bytes diferentes em 109 patches previstos.
 Nenhum novo teste visual no PCSX2 foi realizado nesta rodada.
 
@@ -371,14 +371,14 @@ A v059 traduz 34 rótulos gráficos de efeitos/atributos nos atlas comprimidos
 1587/1588. Só a área das letras originais é alterada; setas, paletas e termos
 protegidos conservam os pixels. A aparência e o contexto de exibição aguardam
 a partida do usuário. Comparações em work/batalha-atributos-v001/ e manual
-docs/interface-v059.md. Permanecem quatro rótulos por contexto: Dummy, UP,
+docs/historico/interface-v059.md. Permanecem quatro rótulos por contexto: Dummy, UP,
 DOWN e Damage Override. O pequeno Underground foi confirmado por ampliação
 e traduzido como Subsolo; não existe uma pendência Overpower nesse atlas.
 
 A v058 aplica o lote humano de armas: 86 nomes, 91 referências de ação,
 89 MANTER preservados, zero fallback/conflitos. As 15 munições especiais
 ficaram intactas. Conferir visualmente equipamentos, lojas e batalha na próxima
-partida. Detalhes em docs/interface-v058.md. A habilidade 946 é um alias fora
+partida. Detalhes em docs/historico/interface-v058.md. A habilidade 946 é um alias fora
 da autorização e permanece intacta; não traduzi-la automaticamente.
 
 A v057 muda somente os avisos de saída e o fallback ELF para **Mundo aberto**,
@@ -386,12 +386,12 @@ conforme pedido do usuário. Demais traduções e pendências da v056 preservada
 
 A v056 resolve as capturas de Lojas/meta financeira/aviso de saída: Qual loja?,
 Atual, Meta e 113 prefixos Mapa do mundo; revê o desenho de Tempo de jogo.
-Ver docs/interface-v056.md. Novos rótulos de navegação não aumentam a contagem
+Ver docs/historico/interface-v056.md. Novos rótulos de navegação não aumentam a contagem
 de diálogos. Confirmar apresentação e transição de saída no teste do usuário.
 
 A v055 corrige 14 rótulos de batalha em dois atlas comprimidos que não eram
 os de FBS_DATA. O log e a conferência da ISO confirmaram que o usuário usou
-corretamente o iniciador v054; não era um save state. Ver docs/interface-v055.md.
+corretamente o iniciador v054; não era um save state. Ver docs/historico/interface-v055.md.
 Testes visuais da correção ficam pendentes do usuário.
 
 Revisão histórica de 175 registros de armas e anexo de 15 munições em
@@ -465,7 +465,7 @@ de até 19 bytes da v054 têm conferência visual pendente, apesar dos testes
 binários e de métricas já concluídos.
 
 O pacote local foi preparado e reconstruído com hash idêntico à v054; ver
-docs/patch-local-v001.md. Isso adianta a infraestrutura de entrega, mas a
+docs/historico/patch-local-v001.md. Isso adianta a infraestrutura de entrega, mas a
 publicação de uma versão final depende da revisão de jogo e das limitações
 documentadas. Não houve publicação do pacote nesta rodada.
 

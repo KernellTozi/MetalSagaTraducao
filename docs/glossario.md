@@ -432,7 +432,7 @@ inimigos e instalações mesmo quando contêm palavras de nomes traduzidos.
 ## Resolução das 14 pendências — v045
 
 Sob o pedido do usuário para resolver as pendências, foram escolhidos os
-rótulos compactos em `docs/interface-v045.md`: Presa/Presa grande, Peça
+rótulos compactos em `docs/historico/interface-v045.md`: Presa/Presa grande, Peça
 cilíndr., Lâm. de espada, Placa de ônibus, Sucata cibern., Jarro de porcel.,
 Guaxinim, Máq. de vendas, Roupeiro orient., Geladeira comum, Vest. garçonete,
 Mira infraverm. e Cinturão. Não atribuir aprovação humana individual nova.
@@ -582,7 +582,7 @@ usuário continuam intactas, inclusive as 16 ainda bloqueadas tecnicamente.
 - Explicações e comandos comuns permanecem em português: manter/trocar
   cartas, dobrar, receber, parar, dividir e seguro. Não introduzir ações de
   outras modalidades por associação ao poker. Referências em
-  `docs/interface-v069.md`.
+  `docs/historico/interface-v069.md`.
 
 ## Revisão final v070
 

@@ -52,10 +52,10 @@ python -m unittest discover -s tests -p test_public_patch_applier.py -v
 A saída deve ser uma pasta nova. O cache oficial já conferido é reutilizado.
 Xdelta 3.2.2, VCDIFF com `-a -A= -S none`, decoder oficial Apache-2.0;
 licenças das dependências acompanham o ZIP. Procedimento e referências
-históricas em `docs/publicacao-patch-v070.md`.
+históricas em `docs/historico/publicacao-patch-v070.md`.
 
 Compartilhe somente o ZIP do patch: contém delta, aplicadores, decoder,
 manifesto, instruções e licenças, sem ISO, BIOS, saves ou recursos originais.
-Não houve upload automático a sites/Releases. ZIP e binários ficam fora do
-Git; ferramentas e documentos próprios são versionados. As cópias de
+O ZIP foi publicado em Releases em 29/12/2026, por ordem do autor. ZIP e binários
+ficam fora do Git; ferramentas e documentos próprios são versionados. As cópias de
 manutenção e da Área de Trabalho continuam v070.

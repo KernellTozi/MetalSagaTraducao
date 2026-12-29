@@ -1,81 +1,78 @@
 # Metal Saga — Tradução PT-BR
 
-Tradução independente de **Metal Saga para PlayStation 2**, por **Kernell Tozi**.
-O projeto adapta textos, menus e recursos gráficos para português brasileiro,
-preservando nomes próprios e a identidade do jogo.
+![Capa da tradução](imagens/capa.jpg)
 
-**Versão atual: v071 — candidata para revisão em partida.**
-Testada em amostras no PCSX2, com verificações automatizadas de integridade.
-A tradução ainda pode apresentar lacunas e ajustes de contexto; não afirmamos
-cobertura de 100% nem aprovação visual de todas as telas.
+Tradução independente de **Metal Saga** (PlayStation 2) para português brasileiro, feita a partir da versão americana do jogo.
 
-## Aplicar a tradução
+## Download
 
-O projeto distribui um **patch de diferenças**, sem ISO, BIOS ou emulador.
-Você precisa fornecer sua própria ISO original compatível.
+**[Baixar a versão mais recente](https://github.com/KernellTozi/MetalSagaTraducao/releases/latest)**
 
-1. Obtenha o pacote `MetalSaga-PTBR-v071-Patch.zip`, quando disponibilizado
-   pelo autor. Não há download do ZIP versionado neste repositório.
-2. Extraia todos os arquivos e abra **Aplicar-Patch.cmd** no Windows 11 x64.
-3. Selecione a ISO original americana e aguarde a criação de uma nova ISO.
-4. Abra a imagem traduzida no PCSX2.
+Baixe o arquivo `MetalSaga-PTBR-v071-Patch.zip` (1,2 MB). Ele traz o patch e um aplicador para Windows, que cria a ISO em português a partir da sua. **O jogo não está incluído.**
 
-O aplicador funciona offline, preserva a original e confere a imagem gerada.
-Não aplique sobre outra tradução, uma ISO modificada ou um CHD.
+## Imagens
 
-| Origem exigida | Valor |
-|---|---|
-| Edição | USA / NTSC-U |
-| Serial | SLUS-21293 |
+![Diálogo com Nina em português](imagens/01_dialogo.jpg)
+
+![Lista de procurados em português](imagens/02_procurados.jpg)
+
+## Instalação
+
+Você precisa de Windows de 64 bits, do emulador [PCSX2](https://pcsx2.net/) já configurado e da sua própria ISO americana original.
+
+1. Extraia **todos** os arquivos do ZIP para uma pasta.
+2. Abra `Aplicar-Patch.cmd` e escolha a ISO americana original.
+3. Aguarde. O aplicador confere a sua ISO e cria `MetalSaga-PTBR-v071.iso` na mesma pasta dela. Deixe pelo menos 2 GB livres ali.
+4. Abra a ISO nova no PCSX2.
+
+Funciona sem internet, e a sua ISO original não é alterada. Dúvidas, outros sistemas e como atualizar: [guia de instalação](docs/INSTALACAO.md).
+
+## A ISO certa
+
+| | |
+| --- | --- |
+| Jogo | Metal Saga (USA / NTSC-U), código SLUS-21293 |
 | Tamanho | 1.704.427.520 bytes |
+| CRC32 | `34965413` |
 | SHA-256 | `ef8405bf9e34bffd7846bcf3386a73464864823e20cd46ee9dacec514028b403` |
 
-[Instruções completas, hashes e conteúdo do pacote v071](docs/publicacao-patch-v071.md).
+ISOs já traduzidas, modificadas ou convertidas para CHD não servem.
 
-## O que foi trabalhado
+## O que foi traduzido
 
-- Diálogos e referências de falantes identificados no catálogo técnico.
-- Menus, Satcom, diário, ajuda, lojas e mensagens de sistema.
-- Itens, equipamentos, habilidades e mensagens de uso de itens.
-- Fontes com caracteres PT-BR e recursos gráficos de interface/minigames.
+- História, diálogos, conversas com NPCs e missões.
+- Menus, batalha, lojas, itens, equipamentos, habilidades, diário e Satcom.
+- Minijogos, com regras, comandos e resultados.
+- Gráficos com texto, como menus, botões e painéis.
 
-A v071 acrescenta mensagens de cura, ração, reparo e outros efeitos de itens,
-além dos avisos de Montanha de Sucata/Monte Macaco e uma pergunta da ajuda.
-Treze rótulos curtos de falantes continuam bloqueados por limitações técnicas.
-Dummy, UP, DOWN e Damage Override foram preservados por decisão contextual.
-Nomes próprios e termos como Hunter, Soldier, MAIN, SUB e SE são intencionais.
+Ficaram em inglês, de propósito, os nomes de personagens, tanques, cidades, inimigos e procurados, além de termos como Hunter, Soldier, MAIN, SUB e SE. Isso preserva a identidade do jogo e ajuda quem procura detonados. As escolhas estão no [glossário](docs/glossario.md).
 
-[Correções v071](docs/interface-v071.md) ·
-[Pendências e validação](docs/pendencias-atuais.md) ·
-[Glossário](docs/glossario.md)
+## Bom saber
 
-## Encontrou um problema?
+- A tradução foi testada no PCSX2, com o jogo terminado, todos os procurados derrotados e todas as missões secundárias completas. Outros emuladores e o console não foram testados.
+- Treze rótulos curtos com o nome de quem fala, como Worker e Man, continuam em inglês por uma limitação técnica.
 
-Abra um [relato no GitHub](https://github.com/KernellTozi/MetalSagaTraducao/issues/new/choose)
-com a versão da tradução, local da cena, texto observado e uma captura de tela.
-Informe se iniciou pelo memory card ou restaurou um save state.
-Não envie ISO, BIOS, dados pessoais ou arquivos proprietários.
+Achou um erro de texto ou um problema? [Abra uma issue](https://github.com/KernellTozi/MetalSagaTraducao/issues/new/choose), de preferência com uma captura de tela. Não envie ISO, BIOS nem saves.
 
-## Ferramentas e documentação
+## O que há neste repositório
 
-Este repositório reúne ferramentas próprias em Python, receitas de tradução,
-testes e evidências técnicas. A extração e a reinserção funcionam localmente,
-sem IA ou APIs. Construir a ISO exige os recursos originais locais, que não
-acompanham o repositório. O projeto é independente de recompilação nativa.
+Para jogar, basta o download acima. As pastas guardam o trabalho por trás da tradução:
 
-| Pasta | Conteúdo |
-|---|---|
-| `tools/` | Extração, análise, reinserção, construção e verificação |
-| `tests/` | Testes automatizados |
-| `translations/` | Receitas e decisões de tradução |
-| `docs/` | Manuais, descobertas e histórico |
-| `reports/` | Evidências e relatórios reproduzíveis |
-| `release/` | Aplicadores do patch |
+| Pasta | O que tem |
+| --- | --- |
+| [`docs/`](docs) | Guia de instalação, glossário e documentação técnica |
+| [`imagens/`](imagens) | Capa e capturas de tela |
+| [`release/`](release) | Código do aplicador do patch |
+| [`translations/`](translations) | Textos e decisões de tradução |
+| [`tools/`](tools) | Ferramentas em Python para extrair, reinserir e conferir os textos |
+| [`tests/`](tests) | Testes automáticos das ferramentas |
+| [`reports/`](reports) | Relatórios de conferência de cada versão |
+| [`atalhos/`](atalhos) | Atalhos de quem desenvolve. Não servem para instalar a tradução |
 
-[Índice da documentação](docs/README.md) ·
-[Guia local e atalhos](docs/guia-projeto.md) ·
-[Como contribuir](CONTRIBUTING.md) ·
-[Autoria e distribuição](AVISOS.md)
+[Documentação](docs/README.md) · [Como contribuir](CONTRIBUTING.md) · [Autoria e distribuição](AVISOS.md)
 
-ISO, BIOS, emulador, saves, anexos privados e recursos extraídos ficam fora
-do Git. Não solicite ou publique esses arquivos nas issues.
+## Créditos
+
+Kernell Tozi: coordenação, escolhas de tradução e testes. Tradução dos textos, modificações técnicas e ferramentas feitas com inteligência artificial, principalmente o Codex (OpenAI). O patch usa o [xdelta3](https://github.com/jmacd/xdelta), de Joshua MacDonald. O [PCSX2](https://pcsx2.net/) é mantido por sua própria equipe.
+
+Tradução sem fins lucrativos, feita por fã. Metal Saga pertence aos seus donos. Não venda nem distribua junto com a ISO.
